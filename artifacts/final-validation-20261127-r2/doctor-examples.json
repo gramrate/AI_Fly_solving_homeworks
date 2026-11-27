@@ -1,0 +1,209 @@
+{
+  "repeated_errors": {
+    "trial": "ambiguous-request-A-1",
+    "events": "ab/ambiguous-request-A-1/runs/20261127-221721-e1bf0b/events.jsonl",
+    "report": {
+      "stats": {
+        "input_tokens": 15201,
+        "output_tokens": 1460,
+        "total_tokens": 16661,
+        "usage_completeness": "complete",
+        "model_requests": 8,
+        "tools": {
+          "list_files": 1,
+          "read_file": 5,
+          "bash": 2,
+          "mcp_cards_get_card": 2,
+          "write_file": 1
+        },
+        "skills": {},
+        "mcp_calls": {
+          "cards/get_card": 2
+        },
+        "unique_tools": 5,
+        "unique_skills": 0
+      },
+      "runs": {
+        "20261127-221721-e1bf0b": {
+          "input_tokens": 15201,
+          "output_tokens": 1460,
+          "total_tokens": 16661,
+          "usage_completeness": "complete",
+          "model_requests": 8,
+          "tools": {
+            "list_files": 1,
+            "read_file": 5,
+            "bash": 2,
+            "mcp_cards_get_card": 2,
+            "write_file": 1
+          },
+          "skills": {},
+          "mcp_calls": {
+            "cards/get_card": 2
+          },
+          "unique_tools": 5,
+          "unique_skills": 0
+        }
+      },
+      "findings": [
+        {
+          "run_id": "20261127-221721-e1bf0b",
+          "kind": "repeated_errors",
+          "event_ids": [
+            "90b4ac08dc754f00af795d97a07b57ac",
+            "87125b6ff20f49eabaa80616f1033550"
+          ],
+          "count": 2,
+          "interpretation": "Повторные ошибки mcp_cards_get_card; причина требует проверки.",
+          "suggestion": "Проверить аргументы, доступ и стратегию повторных попыток."
+        }
+      ],
+      "limitations": "Успешный bash не доказывает полноту тестов. Лишние токены не оцениваются.",
+      "doctor_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "method": "rules"
+      }
+    }
+  },
+  "normal": {
+    "trial": "bug-from-mcp-A-3",
+    "events": "ab/bug-from-mcp-A-3/runs/20261127-220740-6fc74a/events.jsonl",
+    "report": {
+      "stats": {
+        "input_tokens": 8485,
+        "output_tokens": 558,
+        "total_tokens": 9043,
+        "usage_completeness": "complete",
+        "model_requests": 5,
+        "tools": {
+          "list_files": 1,
+          "mcp_cards_get_card": 1,
+          "read_file": 3,
+          "write_file": 1,
+          "bash": 1
+        },
+        "skills": {},
+        "mcp_calls": {
+          "cards/get_card": 1
+        },
+        "unique_tools": 5,
+        "unique_skills": 0
+      },
+      "runs": {
+        "20261127-220740-6fc74a": {
+          "input_tokens": 8485,
+          "output_tokens": 558,
+          "total_tokens": 9043,
+          "usage_completeness": "complete",
+          "model_requests": 5,
+          "tools": {
+            "list_files": 1,
+            "mcp_cards_get_card": 1,
+            "read_file": 3,
+            "write_file": 1,
+            "bash": 1
+          },
+          "skills": {},
+          "mcp_calls": {
+            "cards/get_card": 1
+          },
+          "unique_tools": 5,
+          "unique_skills": 0
+        }
+      },
+      "findings": [],
+      "limitations": "Успешный bash не доказывает полноту тестов. Лишние токены не оцениваются.",
+      "doctor_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "method": "rules"
+      }
+    }
+  },
+  "unverified_changes": {
+    "trial": "dependencies-report-A-1",
+    "events": "ab/dependencies-report-A-1/runs/20261127-220837-31c312/events.jsonl",
+    "report": {
+      "stats": {
+        "input_tokens": 16337,
+        "output_tokens": 1196,
+        "total_tokens": 17533,
+        "usage_completeness": "complete",
+        "model_requests": 9,
+        "tools": {
+          "list_files": 1,
+          "read_file": 5,
+          "write_file": 1,
+          "bash": 2
+        },
+        "skills": {},
+        "mcp_calls": {},
+        "unique_tools": 4,
+        "unique_skills": 0
+      },
+      "runs": {
+        "20261127-220837-31c312": {
+          "input_tokens": 16337,
+          "output_tokens": 1196,
+          "total_tokens": 17533,
+          "usage_completeness": "complete",
+          "model_requests": 9,
+          "tools": {
+            "list_files": 1,
+            "read_file": 5,
+            "write_file": 1,
+            "bash": 2
+          },
+          "skills": {},
+          "mcp_calls": {},
+          "unique_tools": 4,
+          "unique_skills": 0
+        }
+      },
+      "findings": [
+        {
+          "run_id": "20261127-220837-31c312",
+          "kind": "repeated_errors",
+          "event_ids": [
+            "d3e870d4a23a4e469995f9e0508b1aaa",
+            "d652e0801b7447318de8a1462b78d891"
+          ],
+          "count": 2,
+          "interpretation": "Повторные ошибки read_file; причина требует проверки.",
+          "suggestion": "Проверить аргументы, доступ и стратегию повторных попыток."
+        },
+        {
+          "run_id": "20261127-220837-31c312",
+          "kind": "repeated_errors",
+          "event_ids": [
+            "60faf928ae5f4bffb4489b62d8b396f1",
+            "ccc5dc769952412589bcb5d822202fcf"
+          ],
+          "count": 2,
+          "interpretation": "Повторные ошибки bash; причина требует проверки.",
+          "suggestion": "Проверить аргументы, доступ и стратегию повторных попыток."
+        },
+        {
+          "run_id": "20261127-220837-31c312",
+          "kind": "unverified_changes",
+          "event_ids": [
+            "4101f443d23f4bd0b430417b95101b27"
+          ],
+          "count": 1,
+          "interpretation": "После изменений не зафиксирована успешная проверка bash.",
+          "suggestion": "Добавить проверку результата после последнего изменения."
+        }
+      ],
+      "limitations": "Успешный bash не доказывает полноту тестов. Лишние токены не оцениваются.",
+      "doctor_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "method": "rules"
+      }
+    }
+  }
+}

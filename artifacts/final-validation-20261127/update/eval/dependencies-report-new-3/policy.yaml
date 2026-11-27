@@ -1,0 +1,7 @@
+commands:
+  allow:
+  - python3 -m unittest -v
+directories:
+  allow:
+  - .
+workspace: workspace

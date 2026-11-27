@@ -3,6 +3,7 @@
 The executor never decides *whether* to run: it receives paths already canonicalized by the policy.
 """
 import os
+import hashlib
 import subprocess
 from dataclasses import dataclass
 from pathlib import Path
@@ -47,6 +48,7 @@ STEP = obj({
 
 # Retry rationale: write_file writes the full content, so a second run gives the same file;
 # delete_file either deletes or reports "not found" without touching anything else;
+# copy_file depends on a source that may change, so an uncertain copy is not blindly retried;
 # bash runs an arbitrary (if allowed) program whose effects we cannot reason about, so no blind retry.
 TOOLS = {t.name: t for t in [
     Tool("list_files", "read", "Recursively list files under a workspace directory (default: workspace root).",
@@ -55,6 +57,8 @@ TOOLS = {t.name: t for t in [
          obj({"path": S}, ["path"]), True),
     Tool("write_file", "write", "Create or overwrite a file with the full new content.",
          obj({"path": S, "content": S}, ["path", "content"]), True),
+    Tool("copy_file", "write", "Copy an existing workspace file byte for byte from source to path, preserving all whitespace, newlines and binary data. Use for exact copies instead of rewriting content.",
+         obj({"source": S, "path": S}, ["source", "path"]), False),
     Tool("delete_file", "delete", "Delete a file in the workspace.",
          obj({"path": S}, ["path"]), True),
     Tool("bash", "bash", "Run one allowed shell command in a workspace directory (cwd relative to the workspace, "
@@ -73,26 +77,11 @@ TYPES = {"object": dict, "string": str, "array": list, "boolean": bool, "integer
 
 def validate(schema: dict, value, where: str = "arguments") -> None:
     """Minimal JSON Schema check for the subset used above. Raises ValueError."""
-    t = schema.get("type")
-    if t and (not isinstance(value, TYPES[t]) or (t == "integer" and isinstance(value, bool))):
-        raise ValueError(f"{where}: expected {t}")
-    if "enum" in schema and value not in schema["enum"]:
-        raise ValueError(f"{where}: must be one of {schema['enum']}")
-    if t == "object":
-        props = schema.get("properties", {})
-        for key in schema.get("required", []):
-            if key not in value:
-                raise ValueError(f"{where}: missing required field '{key}'")
-        for key, item in value.items():
-            if key in props:
-                validate(props[key], item, f"{where}.{key}")
-            elif schema.get("additionalProperties") is False:
-                raise ValueError(f"{where}: unexpected field '{key}'")
-    if t == "array":
-        if len(value) < schema.get("minItems", 0):
-            raise ValueError(f"{where}: needs at least {schema['minItems']} item(s)")
-        for i, item in enumerate(value):
-            validate(schema["items"], item, f"{where}[{i}]")
+    from jsonschema import Draft202012Validator
+    errors = list(Draft202012Validator(schema).iter_errors(value))
+    if errors:
+        message = "unexpected field: " + errors[0].message if errors[0].validator == "additionalProperties" else errors[0].message
+        raise ValueError(f"{where}: {message}")
 
 
 def clip(text: str, limit: int) -> tuple[str, bool]:
@@ -142,6 +131,17 @@ class Executor:
         p.write_text(args["content"])
         return {"path": args["path"], "written_chars": len(args["content"])}
 
+    def copy_file(self, args, paths, max_output):
+        source = Path(paths["source"])
+        if not source.is_file():
+            return {"error": f"file not found: {args['source']}"}
+        content = source.read_bytes()
+        target = Path(paths["path"])
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(content)
+        return {"source": args["source"], "path": args["path"], "copied_bytes": len(content),
+                "sha256": hashlib.sha256(content).hexdigest()}
+
     def delete_file(self, args, paths, max_output):
         p = paths["path"]
         if not os.path.isfile(p):
@@ -150,7 +150,8 @@ class Executor:
         return {"path": args["path"], "deleted": True}
 
     def bash(self, args, paths, max_output):
-        env = {**os.environ, "PYTHONDONTWRITEBYTECODE": "1"}
+        env = {k: os.environ[k] for k in ("PATH", "LANG", "LC_ALL") if k in os.environ}
+        env["PYTHONDONTWRITEBYTECODE"] = "1"
         try:
             proc = subprocess.run(["bash", "-c", args["command"]], cwd=paths["cwd"], env=env,
                                   capture_output=True, text=True, errors="replace", timeout=self.bash_timeout)

@@ -1,0 +1,8 @@
+{
+ "name": "ponytail",
+ "description": "Implement a small feature with minimal changes; avoid unnecessary refactoring.",
+ "version": "1",
+ "path": "ponytail",
+ "sha256": "3d07096e73e0d748c75318ecfd88810b8732deb4ddd24288392f68ae1077bd61",
+ "source": "/home/mishmish/PycharmProjects/hw1AI/marketplace/v2"
+}

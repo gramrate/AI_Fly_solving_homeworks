@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f5f7fa" />
+    <title>Рабочее место агента</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к диалогу</a>
+    <header>
+      <strong>Рабочее место агента</strong
+      ><button id="theme" type="button">Сменить тему</button>
+    </header>
+    <nav class="sections" aria-label="Разделы приложения">
+      <a href="#main">Диалог</a><a href="#skills-section">Скиллы</a
+      ><a href="#eval-section">Оценка</a
+      ><a href="#updates-section">Обновления</a
+      ><a href="#settings-section">Настройки и MCP</a>
+    </nav>
+    <div class="layout">
+      <aside aria-label="История">
+        <h2>Сессии</h2>
+        <button id="new" type="button">Новая сессия</button>
+        <nav id="sessions" aria-label="Сохранённые сессии"></nav>
+      </aside>
+      <main id="main">
+        <h1>Диалог с агентом</h1>
+        <p id="status" role="status">Загрузка…</p>
+        <p id="error" role="alert"></p>
+        <button id="resume" type="button" hidden>Продолжить запуск</button>
+        <div id="messages"><p>Создайте сессию, чтобы поставить задачу.</p></div>
+        <div id="confirmation" hidden>
+          <h2>Требуется решение</h2>
+          <pre id="pending"></pre>
+          <button id="approve">Разрешить</button
+          ><button id="deny">Отклонить</button>
+        </div>
+        <form id="composer">
+          <label for="model">Модель и коэффициент</label
+          ><select id="model" name="model"></select
+          ><label for="prompt">Задача или уточнение</label
+          ><textarea
+            id="prompt"
+            name="prompt"
+            rows="4"
+            required
+            placeholder="Например, исправь расчёт скидки…"
+          ></textarea
+          ><button id="send" type="submit">Отправить</button>
+        </form>
+        <section id="skills-section">
+          <h2>Скиллы и маркет</h2>
+          <p id="market-error" role="alert"></p>
+          <label for="skill-search">Найти скилл</label
+          ><input
+            id="skill-search"
+            type="search"
+            autocomplete="off"
+            placeholder="Название или назначение"
+          />
+          <div id="skills"></div>
+          <button id="market-check" type="button">Проверить маркет</button>
+        </section>
+        <section id="eval-section">
+          <h2>Оценка</h2>
+          <button id="eval" type="button">
+            Запустить или продолжить A/B (30 попыток)
+          </button>
+          <p id="eval-progress" role="status"></p>
+          <div id="evaluations"></div>
+        </section>
+        <section id="updates-section">
+          <h2>Обновления</h2>
+          <div id="updates"></div>
+        </section>
+        <section id="settings-section">
+          <h2>Настройки</h2>
+          <p id="provider"></p>
+          <form id="settings">
+            <label for="source">Каталог скиллов</label
+            ><select id="source">
+              <option value="v1">Версия 1</option>
+              <option value="v2">
+                Версия 2: обновление и новый скилл
+              </option></select
+            ><label
+              ><input type="checkbox" id="market-enabled" /> Проверять маркет
+              автоматически</label
+            ><label
+              ><input type="checkbox" id="auto-update" /> Проверять обновления
+              через eval и применять прошедшие</label
+            ><label for="mcp-config"
+              >MCP-серверы (JSON: command, args, allow_tools,
+              read_only_tools)</label
+            ><textarea id="mcp-config" rows="8" spellcheck="false"></textarea
+            ><label for="disabled-skills"
+              >Отключённые скиллы, через запятую</label
+            ><input
+              id="disabled-skills"
+              type="text"
+              autocomplete="off"
+            /><button type="submit">Сохранить настройки и модель</button>
+          </form>
+          <h3>MCP-серверы</h3>
+          <pre id="mcp"></pre>
+        </section>
+      </main>
+      <aside aria-label="Наблюдение">
+        <h2>Расход сессии</h2>
+        <dl id="stats"></dl>
+        <p class="note">
+          Токены из API usage. Коэффициент модели не равен списанию в кабинете.
+        </p>
+        <details>
+          <summary>Вызовы инструментов и скиллов</summary>
+          <pre id="calls"></pre>
+        </details>
+        <details open>
+          <summary>События</summary>
+          <div id="events"></div>
+        </details>
+        <details>
+          <summary>Доктор</summary>
+          <div id="doctor"></div>
+        </details>
+      </aside>
+    </div>
+  </body>
+</html>

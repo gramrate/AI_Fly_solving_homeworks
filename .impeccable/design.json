@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T19:33:40.665375+00:00",
+  "title": "Design System: Coding Agent Workbench",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Рабочий синий"
+      },
+      "accent-dark": {
+        "role": "primary",
+        "displayName": "Рабочий синий тёмной темы"
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Основная светлая поверхность"
+      },
+      "bg-dark": {
+        "role": "neutral",
+        "displayName": "Основная тёмная поверхность"
+      },
+      "code-bg": {
+        "role": "neutral",
+        "displayName": "Графитовая поверхность кода"
+      }
+    },
+    "typographyMeta": {
+      "body": {
+        "displayName": "Основной текст",
+        "purpose": "Русский текст интерфейса."
+      },
+      "message": {
+        "displayName": "Сообщение",
+        "purpose": "Ответы агента и текст пользователя."
+      },
+      "code": {
+        "displayName": "Код",
+        "purpose": "Программный код и JSON."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dialog",
+        "value": "0 24px 80px #0005",
+        "purpose": "Модальное окно кода."
+      },
+      {
+        "name": "mobile-sidebar",
+        "value": "14px 0 40px #0002",
+        "purpose": "Открытое меню на мобильном."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-transition",
+        "value": "background-color 0.16s, color 0.16s",
+        "purpose": "Изменение состояния кнопки; отключено при reduced motion."
+      },
+      {
+        "name": "chat-scroll",
+        "value": "smooth",
+        "purpose": "Прокрутка чата; auto при reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1100px"
+      },
+      {
+        "name": "mobile",
+        "value": "700px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Главная кнопка",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Сохранить настройки",
+      "html": "<button type=\"button\" class=\"ds-button-primary\">Сохранить настройки</button>",
+      "css": ".ds-button-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 14px;border:1px solid var(--line,#dce2e9);border-radius:8px;font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;font-size:14px;font-weight:550;cursor:pointer;transition:background-color .16s,color .16s;background:var(--accent,#2458cf);color:var(--on-accent,#fff);border-color:transparent;}.ds-button-primary:hover:not(:disabled){background:color-mix(in srgb,var(--accent,#2458cf) 86%,#000);}.ds-button-primary:focus-visible{outline:3px solid var(--ring,#3266dc);outline-offset:3px;}.ds-button-primary:disabled{opacity:.48;cursor:not-allowed;}@media(max-width:700px){.ds-button-primary{min-height:44px;}}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none;}}"
+    },
+    {
+      "name": "Обычная кнопка",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Копировать",
+      "html": "<button type=\"button\" class=\"ds-button-secondary\">Копировать</button>",
+      "css": ".ds-button-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 14px;border:1px solid var(--line,#dce2e9);border-radius:8px;font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;font-size:14px;font-weight:550;cursor:pointer;transition:background-color .16s,color .16s;background:var(--bg,#fff);color:var(--text,#202634);border-color:var(--line,#dce2e9);}.ds-button-secondary:hover:not(:disabled){background:var(--hover,#e9edf3);}.ds-button-secondary:focus-visible{outline:3px solid var(--ring,#3266dc);outline-offset:3px;}.ds-button-secondary:disabled{opacity:.48;cursor:not-allowed;}@media(max-width:700px){.ds-button-secondary{min-height:44px;}}@media(prefers-reduced-motion:reduce){.ds-button-secondary{transition:none;}}"
+    },
+    {
+      "name": "Тихая кнопка",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Тёмная тема",
+      "html": "<button type=\"button\" class=\"ds-button-quiet\">Тёмная тема</button>",
+      "css": ".ds-button-quiet{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 14px;border:1px solid var(--line,#dce2e9);border-radius:8px;font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;font-size:14px;font-weight:550;cursor:pointer;transition:background-color .16s,color .16s;background:transparent;color:var(--muted,#596579);border-color:transparent;}.ds-button-quiet:hover:not(:disabled){background:var(--hover,#e9edf3);}.ds-button-quiet:focus-visible{outline:3px solid var(--ring,#3266dc);outline-offset:3px;}.ds-button-quiet:disabled{opacity:.48;cursor:not-allowed;}@media(max-width:700px){.ds-button-quiet{min-height:44px;}}@media(prefers-reduced-motion:reduce){.ds-button-quiet{transition:none;}}"
+    },
+    {
+      "name": "Поле настройки",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Подпись остаётся видимой над полем.",
+      "html": "<label class=\"ds-field\">Отключённые скиллы<input class=\"ds-input\" placeholder=\"Названия через запятую…\" autocomplete=\"off\"></label>",
+      "css": ".ds-field{display:block;font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;font-size:13px;font-weight:550;color:var(--text,#202634)}.ds-input{display:block;width:100%;margin-top:8px;padding:11px 12px;border:1px solid var(--line,#dce2e9);border-radius:8px;background:var(--bg,#fff);color:var(--text,#202634);font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;font-size:15px;caret-color:var(--accent,#2458cf)}.ds-input::placeholder{color:var(--muted,#596579);opacity:1}.ds-input:focus-visible{outline:3px solid var(--ring,#3266dc);outline-offset:3px;}"
+    },
+    {
+      "name": "Основная навигация",
+      "kind": "nav",
+      "refersTo": "navigation-active",
+      "description": "Текущий раздел определяется aria-current.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Разделы приложения\"><a href=\"#chat\" aria-current=\"page\">Чат</a><a href=\"#settings\">Настройки</a></nav>",
+      "css": ".ds-nav{display:grid;gap:5px;padding:16px;background:var(--sidebar,#f3f5f8);font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif}.ds-nav a{display:flex;gap:12px;padding:11px 12px;border-radius:8px;font-size:14px;font-weight:550;text-decoration:none;color:var(--muted,#596579)}.ds-nav a:hover{background:var(--hover,#e9edf3);color:var(--text,#202634)}.ds-nav a[aria-current]{background:var(--accent-soft,#e5edff);color:var(--accent-text,#1948b1)}.ds-nav a:focus-visible{outline:3px solid var(--ring,#3266dc);outline-offset:3px;}"
+    },
+    {
+      "name": "Подменю",
+      "kind": "nav",
+      "refersTo": "subnavigation-active",
+      "description": "Ссылка текущей вкладки подчёркнута.",
+      "html": "<nav class=\"ds-subnav\" aria-label=\"Разделы настроек\"><a href=\"#general\" aria-current=\"page\">Общие</a><a href=\"#mcp\">MCP-серверы</a></nav>",
+      "css": ".ds-subnav{display:flex;gap:24px;border-bottom:1px solid var(--line,#dce2e9);overflow:auto;font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif}.ds-subnav a{display:block;white-space:nowrap;text-decoration:none;color:var(--muted,#596579);font-size:14px;padding:12px 0;border-bottom:2px solid transparent}.ds-subnav a:hover{color:var(--accent,#2458cf)}.ds-subnav a[aria-current]{border-bottom-color:var(--accent,#2458cf);color:var(--accent-text,#1948b1);font-weight:600}.ds-subnav a:focus-visible{outline:3px solid var(--ring,#3266dc);outline-offset:3px;}"
+    },
+    {
+      "name": "Панель подтверждения",
+      "kind": "card",
+      "refersTo": "confirmation",
+      "description": "Оформление контейнера решения пользователя.",
+      "html": "<section class=\"ds-confirmation\"><h2>Нужно ваше решение</h2><p>Проверьте действие перед подтверждением.</p></section>",
+      "css": ".ds-confirmation{background:var(--surface,#f7f8fa);color:var(--text,#202634);border:1px solid var(--line,#dce2e9);border-radius:12px;padding:20px;font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;font-size:15px;line-height:1.55}.ds-confirmation h2{margin:0;font-size:18px;line-height:1.25;letter-spacing:-.025em}.ds-confirmation p{margin:12px 0 0}"
+    },
+    {
+      "name": "Блок кода",
+      "kind": "custom",
+      "refersTo": "code-block",
+      "description": "Графитовая поверхность одинакова в обеих темах.",
+      "html": "<section class=\"ds-code\"><header class=\"ds-code-heading\"><span>Python</span><button type=\"button\">Копировать</button></header><pre><code><span class=\"ds-keyword\">print</span>(<span class=\"ds-string\">\"Привет\"</span>)</code></pre></section>",
+      "css": ".ds-code{background:var(--code-bg,#171e2b);color:var(--code-text,#e1e7f0);border-radius:12px;overflow:hidden;font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif}.ds-code-heading{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid #344054;color:var(--code-muted,#b4bfd3);font-size:11px}.ds-code-heading span{margin-right:auto;font-weight:600}.ds-code-heading button{border:0;border-radius:8px;background:transparent;color:var(--code-text,#e1e7f0);min-height:34px;padding:6px 9px;font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;font-size:11px;font-weight:550;cursor:pointer}.ds-code-heading button:hover{background:#344054}.ds-code-heading button:focus-visible{outline:3px solid var(--ring,#3266dc);outline-offset:3px;}.ds-code pre{margin:0;padding:18px;max-height:480px;overflow:auto;white-space:pre;font-family:ui-monospace, SFMono-Regular, Consolas, \"Liberation Mono\", monospace;font-size:13px;line-height:1.7}.ds-code code{font-family:inherit}.ds-keyword{color:var(--keyword,#bbabff)}.ds-string{color:var(--string,#a2d8b1)}"
+    },
+    {
+      "name": "Окно кода",
+      "kind": "custom",
+      "refersTo": "code-dialog",
+      "description": "Статический образец нативного окна. Просмотр ответа не меняет черновик вставки; черновик хранит код и язык до добавления в сообщение.",
+      "html": "<section role=\"dialog\" aria-labelledby=\"ds-code-title\" class=\"ds-dialog\"><div class=\"ds-dialog-heading\"><h2 id=\"ds-code-title\">Просмотр кода</h2><button type=\"button\">Закрыть</button></div><p>Код из ответа агента.</p></section>",
+      "css": ".ds-dialog{background:var(--bg,#fff);color:var(--text,#202634);border:0;border-radius:16px;max-width:960px;padding:24px;box-shadow:0 24px 80px #0005;font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif}.ds-dialog-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:20px}.ds-dialog h2{margin:0;font-size:21px;line-height:1.25;letter-spacing:-.025em}.ds-dialog p{font-size:13px;color:var(--muted,#596579);margin:6px 0 0}.ds-dialog button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 14px;border:1px solid var(--line,#dce2e9);border-radius:8px;font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;font-size:14px;font-weight:550;cursor:pointer;transition:background-color .16s,color .16s;background:var(--bg,#fff);color:var(--text,#202634)}.ds-dialog button:hover{background:var(--hover,#e9edf3)}.ds-dialog button:focus-visible{outline:3px solid var(--ring,#3266dc);outline-offset:3px;}"
+    },
+    {
+      "name": "К новым сообщениям",
+      "kind": "button",
+      "refersTo": "button-new-replies",
+      "description": "Появляется при новых сообщениях, если пользователь читает выше; возвращает к концу переписки.",
+      "html": "<button type=\"button\" class=\"ds-button-new-replies\">К новым сообщениям</button>",
+      "css": ".ds-button-new-replies{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 14px;border:1px solid var(--line,#dce2e9);border-radius:8px;font-family:system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;font-size:14px;font-weight:550;cursor:pointer;transition:background-color .16s,color .16s;background:var(--bg,#fff);color:var(--text,#202634);border-color:var(--line,#dce2e9);}.ds-button-new-replies:hover:not(:disabled){background:var(--hover,#e9edf3);}.ds-button-new-replies:focus-visible{outline:3px solid var(--ring,#3266dc);outline-offset:3px;}.ds-button-new-replies:disabled{opacity:.48;cursor:not-allowed;}@media(max-width:700px){.ds-button-new-replies{min-height:44px;}}@media(prefers-reduced-motion:reduce){.ds-button-new-replies{transition:none;}} .ds-button-new-replies{align-self:center;flex-shrink:0;margin:8px 16px 0;color:var(--accent-text,#1948b1);background:var(--accent-soft,#e5edff);}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Рабочий стол агента",
+    "overview": "Холодные нейтральные поверхности, синий акцент действия и графитовая область кода. Плотность задают компактные строки, тонкие разделители и свободное место вокруг содержимого.\n\nСистемный шрифт поддерживает русский интерфейс. Светлая и тёмная темы используют одинаковые роли цветов; код сохраняет свою палитру в обеих темах. Глубина обозначает наложение окна или мобильного меню.",
+    "keyCharacteristics": [
+      "Синий акцент выделяет главное действие и текущий раздел.",
+      "Рабочие поверхности разделены границами; тени обозначают наложение.",
+      "Код набран моноширинным шрифтом на графитовом фоне."
+    ],
+    "rules": [],
+    "dos": [
+      "Do Использовать семантические CSS-переменные для обеих тем.",
+      "Do Сохранять видимый фокус, подписи полей и текстовые сообщения об ошибках.",
+      "Do Использовать ссылки для разделов, кнопки для действий и нативный dialog для окна кода.",
+      "Do Учитывать prefers-reduced-motion и сохранять читаемость длинного кода."
+    ],
+    "donts": [
+      "Don't Подменять системный шрифт внешним веб-шрифтом.",
+      "Don't Использовать моноширинный шрифт для обычного текста интерфейса.",
+      "Don't Превращать рабочие списки в декоративную сетку карточек.",
+      "Don't Передавать выбранное состояние или ошибку одним цветом без семантики и текста."
+    ]
+  }
+}

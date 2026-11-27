@@ -1,0 +1,33 @@
+{
+  "files": {
+    "agent/static/index.html": "235d160bce8aef2cd5e88ec6965c7e197fdb967b665bd45468c1419bde5525a2",
+    "agent/static/style.css": "9fd59b16804cbcb491913333a98d936402022e67f7df28980d141f49b20db750",
+    "agent/static/app.js": "964b633e0ebc3f837b859c540123e16ae533cc143835f3ee209cbc7778cfbd73",
+    "tests/ui.test.cjs": "face8dcd8fc454b7d8751f181faef491049e55de90e9bc4aa62a7239b5a07e4e",
+    "scripts/ui_fixture.py": "9c980ae1d017c3ba0d5dc0bdbdfb39200eb1e9967000ccb2db22fcb7802d963d",
+    "DESIGN.md": "22854e706a0459695e2f5596dca815876a801cbf47f50d11dd87f978834524d2",
+    ".impeccable/design.json": "b61fede3d0dc73b460a945f43b65a378c287380bca7837606afe85295108250f"
+  },
+  "checks": {
+    "python_tests": 59,
+    "node_tests": 9,
+    "mypy_files": 19,
+    "ruff_rules": [
+      "E4",
+      "E7",
+      "E9",
+      "F"
+    ],
+    "node_syntax": true
+  },
+  "real_smoke": {
+    "session_id": "e06d1d4a595842b8bd9c4194578afdf6",
+    "known_tokens": 5565,
+    "usage": "complete"
+  },
+  "review": {
+    "disposition": "ship",
+    "draft_preservation": "resolved",
+    "transcript_scrolling": "resolved"
+  }
+}

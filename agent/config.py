@@ -16,7 +16,11 @@ def load_config(path: str) -> dict:
             llm[key] = os.environ[env]
     cfg["policy"] = str(cfg_path.parent / cfg.get("policy", "policy.yaml"))
     cfg["runs_dir"] = str(cfg_path.parent / cfg.get("runs_dir", "runs"))
-    cfg.setdefault("mode", "safe")
+    if cfg.get("skills_dir"):
+        cfg["skills_dir"] = str(cfg_path.parent / cfg["skills_dir"])
+    if cfg.get("market", {}).get("source"):
+        cfg["market"]["source"] = str(cfg_path.parent / cfg["market"]["source"])
+    cfg.setdefault("mode", "auto")
     cfg.setdefault("limits", {}).setdefault("bash_timeout", 30)
     cfg["limits"].setdefault("max_output", 8000)
     return cfg

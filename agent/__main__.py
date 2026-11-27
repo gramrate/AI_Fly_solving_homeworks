@@ -9,6 +9,8 @@ from .policy import Policy
 from .runtime import Agent, SimulatedCrash, UserError
 from .journal import ConflictError
 from .store import Store
+from .sessions import Sessions
+from .events import summarize, redact
 
 
 def deps(cfg: dict) -> dict:
@@ -17,10 +19,12 @@ def deps(cfg: dict) -> dict:
 
 
 def report(agent: Agent) -> None:
-    s = agent.state
+    s = redact(agent.state, agent.secrets())
     print(f"\nrun_id: {s['run_id']}  status: {s['status']}  mode: {s['mode']}  phase: {s['phase']}")
     used, limits = s["budget"]["used"], s["budget"]["limits"]
     print("budget: " + ", ".join(f"{k} {used[k]}/{limits[k]}" for k in limits))
+    usage = summarize(s.get("events", []))
+    print("usage: " + ", ".join(f"{k}={usage[k]}" for k in ("input_tokens", "output_tokens", "total_tokens", "usage_completeness")))
     rid = s["run_id"]
     if s["status"] == "awaiting_confirmation":
         c = next(c for c in s["calls"].values() if c["status"] == "awaiting_confirmation")
@@ -109,13 +113,86 @@ def main(argv=None) -> int:
             sp.add_argument("choice", choices=["retry", "fail", "abort"])
             sp.add_argument("--attribute", choices=["yes", "no"],
                             help="whether workspace changes found after the crash belong to this run")
+    chat = sub.add_parser("chat", help="persistent interactive dialogue")
+    chat.add_argument("--session")
+    stat = sub.add_parser("stats", help="session usage and tool statistics")
+    stat.add_argument("session_id")
+    doctor = sub.add_parser("doctor", help="diagnose saved session")
+    doctor.add_argument("session_id")
+    sub.add_parser("sessions", help="list saved dialogues")
+    market = sub.add_parser("market", help="manage local skill marketplace")
+    market.add_argument("action", choices=["list", "install", "check", "rollback"])
+    market.add_argument("name", nargs="?")
     sub.add_parser("list")
     sub.add_parser("models", help="list model ids available at llm.base_url")
     a = p.parse_args(argv)
-    sys.stdout.reconfigure(line_buffering=True)  # live progress even when piped
+    getattr(sys.stdout, "reconfigure", lambda **_: None)(line_buffering=True)  # live progress even when piped
 
     cfg = load_config(a.config)
     d = deps(cfg)
+    sessions = Sessions(d)
+    if a.cmd == "market":
+        from .market import Market
+        from .updates import check_market
+        market_service = Market(cfg['market']['source'],cfg['skills_dir'])
+        if a.action == 'list':
+            result = market_service.status()
+        elif a.action == 'check':
+            result = check_market(cfg)
+        elif a.action == 'install':
+            if not a.name:
+                raise ValueError('Укажите имя скилла')
+            if (market_service.installed/a.name/'SKILL.md').exists():
+                raise ValueError('Для обновления используйте market check')
+            result = market_service.install(a.name)
+        else:
+            if not a.name:
+                raise ValueError('Укажите имя скилла')
+            market_service.rollback(a.name)
+            result = {'rolled_back':a.name}
+        print(json.dumps(result,ensure_ascii=False,indent=2))
+        return 0
+    if a.cmd == "doctor":
+        from .doctor import diagnose
+        print(json.dumps(diagnose(sessions.events(a.session_id)), ensure_ascii=False, indent=2))
+        return 0
+    if a.cmd == "sessions":
+        print(json.dumps(sessions.list(), ensure_ascii=False, indent=2))
+        return 0
+    if a.cmd == "stats":
+        print(json.dumps(sessions.stats(a.session_id), ensure_ascii=False, indent=2))
+        return 0
+    if a.cmd in {"run", "chat"} and cfg.get("market", {}).get("enabled"):
+        from .updates import check_market
+        check_market(cfg)
+    if a.cmd == "chat":
+        sid = a.session or sessions.create()["session_id"]
+        print(f"Сессия: {sid}. /stats — статистика; /exit — выход.")
+        saved = sessions.get(sid)
+        if saved["runs"]:
+            active = Agent.load(saved["runs"][-1], **d)
+            if active.state["status"] == "running":
+                active.run()
+            interact(active)
+        while True:
+            try:
+                prompt = input("Вы: ").strip()
+                if prompt == "/exit":
+                    return 0
+                if prompt == "/stats":
+                    print(json.dumps(sessions.stats(sid), ensure_ascii=False, indent=2))
+                    continue
+                if not prompt:
+                    continue
+                agent = sessions.start(sid, prompt)
+                agent.run()
+                interact(agent)
+                report(agent)
+            except (EOFError, KeyboardInterrupt):
+                print(f"\nСессия сохранена: {sid}")
+                return 0
+            except (ValueError, LLMError, UserError) as exc:
+                print(f"Ошибка: {exc}")
     if a.cmd == "models":
         try:
             print("\n".join(d["llm"].models()))
@@ -136,12 +213,14 @@ def main(argv=None) -> int:
             agent = Agent.load(a.run_id, **d)
         s = agent.state
         if a.cmd == "status":
-            return report(agent) or 0
+            report(agent)
+            return 0
         if a.cmd == "plan":
             print(json.dumps({"plan": s["plan"], "plan_status": s["plan_status"]}, ensure_ascii=False, indent=2))
             return 0
         if a.cmd == "tasks":
-            return show_tasks(s) or 0
+            show_tasks(s)
+            return 0
         if a.cmd == "diff":
             print(agent.journal.diff() or "no changes recorded for this run")
             return 0

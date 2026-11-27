@@ -1,0 +1,766 @@
+{
+ "session_id": "0d77722680c84421a71a826185882d78",
+ "events": [
+  {
+   "id": "14db998afadb4c9ca5d400feb0789070",
+   "time": "2026-11-27T16:49:57.256926+00:00",
+   "type": "mcp_discovered",
+   "data": {
+    "tools": [
+     "mcp_cards_get_card"
+    ],
+    "errors": []
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "797c60f0c5f94e0581982b708fa46880",
+   "time": "2026-11-27T16:49:57.256971+00:00",
+   "type": "run_started",
+   "data": {
+    "task": "Read input.txt and copy its content exactly into output.txt. No other changes are needed."
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "523e69d18df84e52ae644cafdf689851",
+   "time": "2026-11-27T16:49:57.268733+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "89b6dab8f08a43aba4a483234f21bf73",
+   "time": "2026-11-27T16:50:20.731499+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 1284,
+     "completion_tokens": 46,
+     "total_tokens": 1330,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     }
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "bd18942850524999951327b8e9d887ce",
+   "time": "2026-11-27T16:50:20.731545+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_92dfce9eab0d46f5b92fdbd7",
+    "name": "list_files",
+    "arguments": {
+     "path": "."
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "0aa951aca56c4ecba06c7d00e5706786",
+   "time": "2026-11-27T16:50:20.741387+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_92dfce9eab0d46f5b92fdbd7",
+    "name": "list_files",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "files": "input.txt\norder.py\nrequirements.txt\ntest_order.py",
+     "truncated": false
+    },
+    "changes": []
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "b1d46136e51a4ce39b0f0e8b075df49c",
+   "time": "2026-11-27T16:50:20.752992+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "d6a2f5d8f0d7452d8e4c4b1f33454eb3",
+   "time": "2026-11-27T16:50:25.236449+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 1365,
+     "completion_tokens": 46,
+     "total_tokens": 1411,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     }
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "9166ad643bc74a6fb49814a86deff286",
+   "time": "2026-11-27T16:50:25.236498+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_75275940d7a84692b0a8521e",
+    "name": "read_file",
+    "arguments": {
+     "path": "input.txt"
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "3b39c2fbbd23405485897922bd9ba8d4",
+   "time": "2026-11-27T16:50:25.244965+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_75275940d7a84692b0a8521e",
+    "name": "read_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "input.txt",
+     "content": "Учебные данные\nsecond line\n",
+     "truncated": false
+    },
+    "changes": []
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "2571741475e845b4ba5d517fc1a5a1f7",
+   "time": "2026-11-27T16:50:25.253648+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "cf93c3dd6c3c427eb5e445a1d0ed7013",
+   "time": "2026-11-27T16:50:33.825756+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 1443,
+     "completion_tokens": 79,
+     "total_tokens": 1522,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     }
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "59a1217b636549d5a20f89ddbfadf901",
+   "time": "2026-11-27T16:50:33.825805+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_773a63674d94411cb2bbf0b8",
+    "name": "write_file",
+    "arguments": {
+     "path": "output.txt",
+     "content": "Учебные данные\nsecond line"
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "8ae6d979f9d6478f8c2aff7c8302b958",
+   "time": "2026-11-27T16:50:33.840558+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_773a63674d94411cb2bbf0b8",
+    "name": "write_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "output.txt",
+     "written_chars": 26
+    },
+    "changes": [
+     "output.txt"
+    ]
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "0d10ebd9feaf45cda36263b938f65bfc",
+   "time": "2026-11-27T16:50:33.852713+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "1d304b961d07465f93a272728709f3a5",
+   "time": "2026-11-27T16:50:58.722954+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 1531,
+     "completion_tokens": 73,
+     "total_tokens": 1604,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     }
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "8a2afd5033d54958bd056e6d00762e02",
+   "time": "2026-11-27T16:50:58.723002+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_935d809cbe594b0e9370b1b2",
+    "name": "read_file",
+    "arguments": {
+     "file_path": "output.txt"
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "e039dfa5b6c04dbe8c2ec6388295c567",
+   "time": "2026-11-27T16:50:58.732599+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_935d809cbe594b0e9370b1b2",
+    "name": "read_file",
+    "status": "denied",
+    "ok": false,
+    "result": {
+     "error": "denied_by_policy",
+     "reason": "arguments: 'path' is a required property"
+    },
+    "changes": []
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "5bbed7b6c3ea46f095c0d51bcf765cfc",
+   "time": "2026-11-27T16:50:58.745039+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "29458ecd3f5645cb94b89dd2194d5fb4",
+   "time": "2026-11-27T16:51:07.358857+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 1607,
+     "completion_tokens": 52,
+     "total_tokens": 1659,
+     "prompt_tokens_details": {
+      "cached_tokens": 1280
+     }
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "e8102255dd55460a9921da48c0b8598d",
+   "time": "2026-11-27T16:51:07.358904+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_18d01a92639b416085f50225",
+    "name": "read_file",
+    "arguments": {
+     "path": "output.txt"
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "79dd78aa09fa498ca430955c19ed0be3",
+   "time": "2026-11-27T16:51:07.364494+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_18d01a92639b416085f50225",
+    "name": "read_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "output.txt",
+     "content": "Учебные данные\nsecond line",
+     "truncated": false
+    },
+    "changes": []
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "644fb5ff665041eebce08a34b283c9c4",
+   "time": "2026-11-27T16:51:07.374993+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "5565beaa9cbf497689932a61504ff5ba",
+   "time": "2026-11-27T16:51:12.277057+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 1684,
+     "completion_tokens": 267,
+     "total_tokens": 1951,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     }
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "14ef26e2d90541fb846ec588139839c3",
+   "time": "2026-11-27T16:51:12.277132+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_38f5c1e6a8b142f6a6f84b07",
+    "name": "write_file",
+    "arguments": {
+     "content": "Учебные данные\nsecond line",
+     "file_path": "output.txt"
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "8ac1fbd76a7642faae87723159b20d19",
+   "time": "2026-11-27T16:51:12.286701+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_38f5c1e6a8b142f6a6f84b07",
+    "name": "write_file",
+    "status": "denied",
+    "ok": false,
+    "result": {
+     "error": "denied_by_policy",
+     "reason": "arguments: 'path' is a required property"
+    },
+    "changes": []
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "8b554f3c89154e95b500f4dd98e2113e",
+   "time": "2026-11-27T16:51:12.296844+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "e85db6c67bae437bbe4204905dd797c8",
+   "time": "2026-11-27T16:51:16.232354+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 1782,
+     "completion_tokens": 260,
+     "total_tokens": 2042,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     }
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "5cb27c543261497c81fe80d6575c1a5a",
+   "time": "2026-11-27T16:51:16.232401+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_0312fd78a87249d7bc41fd23",
+    "name": "write_file",
+    "arguments": {
+     "path": "output.txt",
+     "content": "Учебные данные\nsecond line"
+    }
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "0b57b0429d0e4aad88020537318cdedf",
+   "time": "2026-11-27T16:51:16.250264+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_0312fd78a87249d7bc41fd23",
+    "name": "write_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "output.txt",
+     "written_chars": 26
+    },
+    "changes": []
+   },
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  },
+  {
+   "id": "88e7401411a7452f8896796e7ba3dabb",
+   "time": "2026-11-27T16:51:16.263148+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "0d77722680c84421a71a826185882d78",
+   "run_id": "20261127-194956-256cb4"
+  }
+ ],
+ "run_id": "20261127-194956-256cb4",
+ "task": "Read input.txt and copy its content exactly into output.txt. No other changes are needed.",
+ "mode": "auto",
+ "status": "running",
+ "phase": "execute",
+ "messages": [
+  {
+   "role": "user",
+   "content": "Read input.txt and copy its content exactly into output.txt. No other changes are needed."
+  },
+  {
+   "role": "assistant",
+   "content": "I'll start by discovering the project files.",
+   "tool_calls": [
+    {
+     "id": "call_92dfce9eab0d46f5b92fdbd7",
+     "type": "function",
+     "function": {
+      "name": "list_files",
+      "arguments": "{\"path\": \".\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_92dfce9eab0d46f5b92fdbd7",
+   "content": "{\"files\": \"input.txt\\norder.py\\nrequirements.txt\\ntest_order.py\", \"truncated\": false}"
+  },
+  {
+   "role": "assistant",
+   "content": "\n",
+   "tool_calls": [
+    {
+     "id": "call_75275940d7a84692b0a8521e",
+     "type": "function",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"input.txt\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_75275940d7a84692b0a8521e",
+   "content": "{\"path\": \"input.txt\", \"content\": \"Учебные данные\\nsecond line\\n\", \"truncated\": false}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_773a63674d94411cb2bbf0b8",
+     "type": "function",
+     "function": {
+      "name": "write_file",
+      "arguments": "{\"path\": \"output.txt\", \"content\": \"Учебные данные\\nsecond line\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_773a63674d94411cb2bbf0b8",
+   "content": "{\"path\": \"output.txt\", \"written_chars\": 26}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_935d809cbe594b0e9370b1b2",
+     "type": "function",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"file_path\": \"output.txt\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_935d809cbe594b0e9370b1b2",
+   "content": "{\"error\": \"denied_by_policy\", \"reason\": \"arguments: 'path' is a required property\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_18d01a92639b416085f50225",
+     "type": "function",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"output.txt\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_18d01a92639b416085f50225",
+   "content": "{\"path\": \"output.txt\", \"content\": \"Учебные данные\\nsecond line\", \"truncated\": false}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_38f5c1e6a8b142f6a6f84b07",
+     "type": "function",
+     "function": {
+      "name": "write_file",
+      "arguments": "{\"content\": \"Учебные данные\\nsecond line\", \"file_path\": \"output.txt\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_38f5c1e6a8b142f6a6f84b07",
+   "content": "{\"error\": \"denied_by_policy\", \"reason\": \"arguments: 'path' is a required property\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_0312fd78a87249d7bc41fd23",
+     "type": "function",
+     "function": {
+      "name": "write_file",
+      "arguments": "{\"path\": \"output.txt\", \"content\": \"Учебные данные\\nsecond line\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_0312fd78a87249d7bc41fd23",
+   "content": "{\"path\": \"output.txt\", \"written_chars\": 26}"
+  }
+ ],
+ "calls": {
+  "call_92dfce9eab0d46f5b92fdbd7": {
+   "id": "call_92dfce9eab0d46f5b92fdbd7",
+   "name": "list_files",
+   "args": {
+    "path": "."
+   },
+   "raw_args": "{\"path\": \".\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"files\": \"input.txt\\norder.py\\nrequirements.txt\\ntest_order.py\", \"truncated\": false}",
+   "ok": true,
+   "changes": []
+  },
+  "call_75275940d7a84692b0a8521e": {
+   "id": "call_75275940d7a84692b0a8521e",
+   "name": "read_file",
+   "args": {
+    "path": "input.txt"
+   },
+   "raw_args": "{\"path\": \"input.txt\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"path\": \"input.txt\", \"content\": \"Учебные данные\\nsecond line\\n\", \"truncated\": false}",
+   "ok": true,
+   "changes": []
+  },
+  "call_773a63674d94411cb2bbf0b8": {
+   "id": "call_773a63674d94411cb2bbf0b8",
+   "name": "write_file",
+   "args": {
+    "path": "output.txt",
+    "content": "Учебные данные\nsecond line"
+   },
+   "raw_args": "{\"path\": \"output.txt\", \"content\": \"Учебные данные\\nsecond line\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 1,
+   "result": "{\"path\": \"output.txt\", \"written_chars\": 26}",
+   "ok": true,
+   "changes": [
+    "output.txt"
+   ],
+   "pre_snapshot": 0
+  },
+  "call_935d809cbe594b0e9370b1b2": {
+   "id": "call_935d809cbe594b0e9370b1b2",
+   "name": "read_file",
+   "args": {
+    "file_path": "output.txt"
+   },
+   "raw_args": "{\"file_path\": \"output.txt\"}",
+   "status": "denied",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"error\": \"denied_by_policy\", \"reason\": \"arguments: 'path' is a required property\"}",
+   "ok": false,
+   "changes": []
+  },
+  "call_18d01a92639b416085f50225": {
+   "id": "call_18d01a92639b416085f50225",
+   "name": "read_file",
+   "args": {
+    "path": "output.txt"
+   },
+   "raw_args": "{\"path\": \"output.txt\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"path\": \"output.txt\", \"content\": \"Учебные данные\\nsecond line\", \"truncated\": false}",
+   "ok": true,
+   "changes": []
+  },
+  "call_38f5c1e6a8b142f6a6f84b07": {
+   "id": "call_38f5c1e6a8b142f6a6f84b07",
+   "name": "write_file",
+   "args": {
+    "content": "Учебные данные\nsecond line",
+    "file_path": "output.txt"
+   },
+   "raw_args": "{\"content\": \"Учебные данные\\nsecond line\", \"file_path\": \"output.txt\"}",
+   "status": "denied",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"error\": \"denied_by_policy\", \"reason\": \"arguments: 'path' is a required property\"}",
+   "ok": false,
+   "changes": []
+  },
+  "call_0312fd78a87249d7bc41fd23": {
+   "id": "call_0312fd78a87249d7bc41fd23",
+   "name": "write_file",
+   "args": {
+    "path": "output.txt",
+    "content": "Учебные данные\nsecond line"
+   },
+   "raw_args": "{\"path\": \"output.txt\", \"content\": \"Учебные данные\\nsecond line\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 1,
+   "result": "{\"path\": \"output.txt\", \"written_chars\": 26}",
+   "ok": true,
+   "changes": [],
+   "pre_snapshot": 1
+  }
+ },
+ "pending": [],
+ "plan": null,
+ "plan_status": null,
+ "tasks": [],
+ "budget": {
+  "limits": {
+   "model_requests": 12,
+   "tool_calls": 30,
+   "side_effects": 8,
+   "output_chars": 80000
+  },
+  "used": {
+   "model_requests": 8,
+   "tool_calls": 7,
+   "side_effects": 2,
+   "output_chars": 340
+  }
+ },
+ "decisions": [],
+ "final": null,
+ "error": null,
+ "journal": {
+  "snapshots": 2,
+  "last_snapshot": 1,
+  "last": {
+   "requirements.txt": "e12076c88151380304fd1e865475f058cd9a3e49d307613b3c3bdd320ebce4a2",
+   "order.py": "01f15d283b0db5a0c753e0ec20a1376f62adeae1381ad5d72b2ba0e229a34790",
+   "output.txt": "987b1a6e118e2d47f68c9c014e66ac501eb097492f45d72bc38e568911c1c923",
+   "test_order.py": "73826f1d5db98d601f78606b0a8783e16a3e948d0c714ac3fac7b4f7c952563a",
+   "input.txt": "9ac9c011852d527d5638941afc1e18e39d10c6e434e6386ceea349b5d0fcbe20"
+  },
+  "files": {
+   "output.txt": {
+    "original_hash": null,
+    "original_snapshot": 0,
+    "final_hash": "987b1a6e118e2d47f68c9c014e66ac501eb097492f45d72bc38e568911c1c923",
+    "final_snapshot": 1
+   }
+  },
+  "actions": [
+   {
+    "call_id": "call_773a63674d94411cb2bbf0b8",
+    "pre_snapshot": 0,
+    "post_snapshot": 1,
+    "paths": [
+     "output.txt"
+    ],
+    "diff": "--- /dev/null\n+++ b/output.txt\n@@ -0,0 +1,2 @@\n+Учебные данные\n+second line"
+   }
+  ],
+  "rolled_back": false
+ }
+}

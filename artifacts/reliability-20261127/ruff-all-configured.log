@@ -1,0 +1,26 @@
+agent/__main__.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+agent/evals.py:79:17: PLW1510 `subprocess.run` without explicit `check` argument
+agent/evals.py:200:9: PLC0206 Extracting value from dictionary without calling `.items()`
+agent/evals.py:253:24: BLE001 Do not catch blind exception: `Exception`
+agent/llm.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+agent/market.py:26:13: TRY004 Prefer `TypeError` exception for invalid type
+agent/mcp_client.py:78:20: BLE001 Do not catch blind exception: `Exception`
+agent/mcp_client.py:89:16: BLE001 Do not catch blind exception: `Exception`
+agent/runtime.py:10:1: I001 [*] Import block is un-sorted or un-formatted
+agent/runtime.py:294:50: FLY002 Consider f-string instead of string join
+agent/sessions.py:3:1: I001 [*] Import block is un-sorted or un-formatted
+agent/skills.py:24:17: TRY004 Prefer `TypeError` exception for invalid type
+agent/tools.py:5:1: I001 [*] Import block is un-sorted or un-formatted
+agent/tools.py:156:20: PLW1510 `subprocess.run` without explicit `check` argument
+agent/web.py:44:20: BLE001 Do not catch blind exception: `Exception`
+agent/web.py:202:29: TRY004 Prefer `TypeError` exception for invalid type
+tests/test_agent.py:117:26: PLW1510 `subprocess.run` without explicit `check` argument
+tests/test_market.py:196:9: I001 [*] Import block is un-sorted or un-formatted
+tests/test_market.py:228:9: I001 [*] Import block is un-sorted or un-formatted
+tests/test_reliability.py:3:1: I001 [*] Import block is un-sorted or un-formatted
+tests/test_sessions.py:103:9: I001 [*] Import block is un-sorted or un-formatted
+tests/test_sessions.py:137:9: I001 [*] Import block is un-sorted or un-formatted
+tests/test_web.py:74:9: I001 [*] Import block is un-sorted or un-formatted
+tests/test_web.py:122:9: I001 [*] Import block is un-sorted or un-formatted
+Found 24 errors.
+[*] 12 fixable with `--fix` (1 unsafe fix available with `--fix --unsafe-fixes`).

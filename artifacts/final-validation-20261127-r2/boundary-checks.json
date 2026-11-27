@@ -1,0 +1,35 @@
+{
+  "mcp_timeout": {
+    "tools": [],
+    "errors": [
+      {
+        "server": "stall",
+        "error": "TimeoutError"
+      }
+    ],
+    "elapsed_seconds": 2.205
+  },
+  "mcp_path_as_id": {
+    "denied": true,
+    "result": {
+      "meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Error executing tool get_card: Unknown card",
+          "annotations": null,
+          "meta": null
+        }
+      ],
+      "structuredContent": null,
+      "isError": true,
+      "error": "MCP tool returned an error"
+    }
+  },
+  "invalid_skill_isolation": {
+    "discovered": [
+      "good"
+    ],
+    "error_count": 1
+  }
+}

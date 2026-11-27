@@ -1,0 +1,191 @@
+[
+  {
+    "case_id": "bug-from-mcp",
+    "variant": "A",
+    "trial": 1,
+    "session_id": "e87408239bb8485db52830a874267b2b",
+    "run_id": "20261127-225346-9c3c45",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 11786,
+    "output_tokens": 842,
+    "total_tokens": 12628,
+    "usage_completeness": "complete",
+    "model_requests": 6,
+    "tools": {
+      "mcp_cards_get_card": 1,
+      "list_files": 1,
+      "read_file": 4,
+      "write_file": 1,
+      "bash": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 5,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "bug-from-mcp-A-1/runs/20261127-225346-9c3c45/events.jsonl"
+  },
+  {
+    "case_id": "bug-from-mcp",
+    "variant": "B",
+    "trial": 1,
+    "session_id": "8213af79534f4b568b36fce00c41636c",
+    "run_id": "20261127-225422-a0b351",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 16694,
+    "output_tokens": 907,
+    "total_tokens": 17601,
+    "usage_completeness": "complete",
+    "model_requests": 7,
+    "tools": {
+      "mcp_cards_get_card": 1,
+      "list_files": 1,
+      "read_file": 4,
+      "load_skill": 1,
+      "bash": 2,
+      "write_file": 1
+    },
+    "skills": {
+      "diagnosing-bugs": 1
+    },
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 6,
+    "unique_skills": 1,
+    "error": null,
+    "events_path": "bug-from-mcp-B-1/runs/20261127-225422-a0b351/events.jsonl"
+  },
+  {
+    "case_id": "bug-from-mcp",
+    "variant": "A",
+    "trial": 2,
+    "session_id": "7cf056383f5f4169bc5460ffd62a32f3",
+    "run_id": "20261127-225529-5fb2ae",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 14490,
+    "output_tokens": 930,
+    "total_tokens": 15420,
+    "usage_completeness": "partial",
+    "model_requests": 8,
+    "tools": {
+      "mcp_cards_get_card": 1,
+      "list_files": 1,
+      "read_file": 7,
+      "write_file": 1,
+      "bash": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 5,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "bug-from-mcp-A-2/runs/20261127-225529-5fb2ae/events.jsonl"
+  },
+  {
+    "case_id": "bug-from-mcp",
+    "variant": "B",
+    "trial": 2,
+    "session_id": "2ee50152b342458b81c07f8351be205a",
+    "run_id": "20261127-225600-553089",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 16710,
+    "output_tokens": 890,
+    "total_tokens": 17600,
+    "usage_completeness": "partial",
+    "model_requests": 12,
+    "tools": {
+      "mcp_cards_get_card": 1,
+      "list_files": 1,
+      "read_file": 7,
+      "load_skill": 1,
+      "bash": 2,
+      "write_file": 1
+    },
+    "skills": {
+      "diagnosing-bugs": 1
+    },
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 6,
+    "unique_skills": 1,
+    "error": "model_requests limit reached",
+    "events_path": "bug-from-mcp-B-2/runs/20261127-225600-553089/events.jsonl"
+  },
+  {
+    "case_id": "bug-from-mcp",
+    "variant": "A",
+    "trial": 3,
+    "session_id": "e80b7b2e7f9f4cb288c9b8d8d0bd7909",
+    "run_id": "20261127-225646-29def8",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 12114,
+    "output_tokens": 749,
+    "total_tokens": 12863,
+    "usage_completeness": "complete",
+    "model_requests": 6,
+    "tools": {
+      "mcp_cards_get_card": 1,
+      "list_files": 1,
+      "read_file": 5,
+      "write_file": 1,
+      "bash": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 5,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "bug-from-mcp-A-3/runs/20261127-225646-29def8/events.jsonl"
+  },
+  {
+    "case_id": "bug-from-mcp",
+    "variant": "B",
+    "trial": 3,
+    "session_id": "3e58a986677a4bf9ae5337acc64fe460",
+    "run_id": "20261127-225716-669d44",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 22425,
+    "output_tokens": 1306,
+    "total_tokens": 23731,
+    "usage_completeness": "partial",
+    "model_requests": 10,
+    "tools": {
+      "mcp_cards_get_card": 1,
+      "list_files": 1,
+      "read_file": 7,
+      "load_skill": 1,
+      "bash": 2,
+      "write_file": 1
+    },
+    "skills": {
+      "diagnosing-bugs": 1
+    },
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 6,
+    "unique_skills": 1,
+    "error": null,
+    "events_path": "bug-from-mcp-B-3/runs/20261127-225716-669d44/events.jsonl"
+  }
+]

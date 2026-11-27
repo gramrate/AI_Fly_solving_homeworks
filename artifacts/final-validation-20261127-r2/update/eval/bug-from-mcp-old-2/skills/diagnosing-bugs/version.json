@@ -1,0 +1,8 @@
+{
+ "name": "diagnosing-bugs",
+ "description": "Diagnose and fix a reported bug or failing test in Python code.",
+ "version": "1",
+ "path": "diagnosing-bugs",
+ "sha256": "83db3999a14afffaba6427b2787c5701c18cdd5ddf5cee3eab843210043f33cc",
+ "source": "/home/mishmish/PycharmProjects/hw1AI/marketplace/v1"
+}

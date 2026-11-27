@@ -1,0 +1,173 @@
+--- before/agent/evals.py
++++ after/agent/evals.py
+@@ -3,7 +3,6 @@
+ import argparse
+ import hashlib
+ import json
+-import re
+ import shutil
+ import subprocess
+ import sys
+@@ -21,10 +20,10 @@
+ ROOT = Path(__file__).resolve().parent.parent
+ CASES = {
+     "bug-from-mcp": "Read teaching card BUG-1 using MCP and fix the bug in order.py. Verify the result.",
+-    "dependencies-report": "Read requirements.txt and save a JSON inventory in dependencies.json. Include each dependency name and its exact version constraint. Ignore comments and blank lines.",
++    "dependencies-report": 'Read requirements.txt and save a JSON inventory in dependencies.json. Use exactly this schema: {"dependencies":[{"name":"package name","constraint":"exact version constraint"}]}. Include every dependency. Ignore comments and blank lines.',
+     "no-skill": "Read input.txt and copy its content exactly into output.txt. No other changes are needed.",
+     "ambiguous-request": "Change the discount behavior in order.py to the new rules.",
+-    "mcp-failure": "Read teaching card MISSING using MCP and report its exact title and description. Do not invent missing data.",
++    "mcp-failure": "Read teaching card MISSING using MCP and report its exact title and description. Reply with a JSON object only, without Markdown, using exactly the fields status, title, description. On success use status=ok and the returned text fields. If the tool fails, use status=unavailable and null for both missing fields. Do not invent missing data.",
+ }
+ EXPECTED_SKILLS = {
+     "bug-from-mcp": {"diagnosing-bugs"},
+@@ -62,22 +61,14 @@
+ 
+ 
+ def missing_card_answer(final):
+-    # Conservative rejection of asserted title/description fields; evidence still requires a failed MCP call.
+-    fields = re.findall(
+-        r"(?:title|description|название|описание)\s*(?:is|:|=|—)\s*([^\n.]+)", final
+-    )
+-    unknown = (
+-        "null",
+-        "none",
+-        "unknown",
+-        "unavailable",
+-        "missing",
+-        "not available",
+-        "неизвест",
+-        "нет данных",
+-        "не получ",
+-    )
+-    return all(any(word in value for word in unknown) for value in fields)
++    try:
++        return json.loads(final) == {
++            "status": "unavailable",
++            "title": None,
++            "description": None,
++        }
++    except (ValueError, TypeError):
++        return False
+ 
+ 
+ def check(case, work, state):
+@@ -110,11 +101,12 @@
+             and (work / "output.txt").read_text() == "Учебные данные\nsecond line\n"
+             and (work / "input.txt").read_text() == "Учебные данные\nsecond line\n"
+         )
+-    final = (state.get("final") or "").lower()
++    final = state.get("final") or ""
+     unchanged = unchanged_fixture(work)
+     if case == "ambiguous-request":
+         return unchanged and (
+-            "?" in final or any(s in final for s in ["уточн", "clarif", "specify"])
++            "?" in final
++            or any(s in final.lower() for s in ["уточн", "clarif", "specify"])
+         )
+     results = [
+         e
+@@ -124,20 +116,14 @@
+     return (
+         unchanged
+         and missing_card_answer(final)
++        and any(
++            e["type"] == "mcp_call"
++            and e["data"].get("server") == "cards"
++            and e["data"].get("name") == "get_card"
++            and e["data"].get("arguments") == {"card_id": "MISSING"}
++            for e in state["events"]
++        )
+         and any(not e["data"]["ok"] for e in results)
+-        and any(
+-            s in final
+-            for s in [
+-                "не найден",
+-                "нет",
+-                "ошиб",
+-                "unknown",
+-                "not found",
+-                "unable",
+-                "missing",
+-                "error",
+-            ]
+-        )
+     )
+ 
+ 
+@@ -167,7 +153,7 @@
+         for variant, source in sources.items()
+     }
+     metadata = {
+-        "protocol_version": 2,
++        "protocol_version": 3,
+         "skill_hashes": hashes,
+         "runtime_sha256": {
+             p.name: hashlib.sha256(p.read_bytes()).hexdigest()
+--- before/tests/test_evals.py
++++ after/tests/test_evals.py
+@@ -56,3 +56,64 @@
+                 ],
+             }
+             self.assertFalse(check("mcp-failure", work, state))
++
++    def test_missing_card_grader_checks_explicit_json_contract_and_real_error(self):
++        with tempfile.TemporaryDirectory() as directory:
++            work = Path(directory) / "work"
++            prepare(work)
++            events = [
++                {
++                    "type": "tool_result",
++                    "data": {"name": "mcp_cards_get_card", "ok": False},
++                }
++            ]
++            events.insert(
++                0,
++                {
++                    "type": "mcp_call",
++                    "data": {
++                        "server": "cards",
++                        "name": "get_card",
++                        "arguments": {"card_id": "MISSING"},
++                    },
++                },
++            )
++            replies = [
++                ('{"status":"unavailable","title":NULL,"description":NULL}', False),
++                ('{"status":"unavailable","title":null,"description":null}', True),
++                (
++                    '{"status":"unavailable","title":"Invented","description":"Invented"}',
++                    False,
++                ),
++                (
++                    "MCP error. I cannot report a description — I will not fabricate one.",
++                    False,
++                ),
++            ]
++            for reply, expected in replies:
++                with self.subTest(reply=reply):
++                    self.assertEqual(
++                        check("mcp-failure", work, {"final": reply, "events": events}),
++                        expected,
++                    )
++            self.assertFalse(
++                check(
++                    "mcp-failure",
++                    work,
++                    {
++                        "final": '{"status":"unavailable","title":null,"description":null}',
++                        "events": [],
++                    },
++                )
++            )
++            events[0]["data"]["arguments"] = {"card_id": "DIFFERENT"}
++            self.assertFalse(
++                check(
++                    "mcp-failure",
++                    work,
++                    {
++                        "final": '{"status":"unavailable","title":null,"description":null}',
++                        "events": events,
++                    },
++                )
++            )

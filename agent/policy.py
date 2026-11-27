@@ -30,6 +30,7 @@ def inside(path: str, root: str) -> bool:
 
 class Policy:
     def __init__(self, path: str):
+        self.tools = dict(TOOLS)
         self.path = os.path.realpath(path)
         data = yaml.safe_load(Path(self.path).read_text()) or {}
         base = os.path.dirname(self.path)
@@ -89,9 +90,9 @@ class Policy:
 
     def check(self, name: str, args, mode: str) -> Decision:
         """Re-run before every execution: schema, command, canonical paths, cwd and mode."""
-        tool = TOOLS.get(name)
+        tool = self.tools.get(name)
         if tool is None:
-            return Decision("deny", f"unknown tool {name!r}; available: {sorted(TOOLS)}")
+            return Decision("deny", f"unknown tool {name!r}; available: {sorted(self.tools)}")
         if mode not in MODES:
             return Decision("deny", f"unknown mode {mode!r}")
         try:
@@ -99,7 +100,9 @@ class Policy:
             paths = {}
             if name == "bash":
                 paths["cwd"] = self.check_command(args["command"], args.get("cwd", "."))
-            elif "path" in tool.params["properties"]:
+            elif name == "copy_file":
+                paths = {key: self.resolve(args[key]) for key in ("source", "path")}
+            elif not name.startswith("mcp_") and "path" in tool.params.get("properties", {}):
                 paths["path"] = self.resolve(args.get("path", "."))
         except (PolicyError, ValueError) as e:
             return Decision("deny", str(e))

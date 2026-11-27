@@ -1,0 +1,70 @@
+{
+  "protocol_version": 2,
+  "skill_hashes": {
+    "A": {},
+    "B": {
+      "diagnosing-bugs/SKILL.md": "83db3999a14afffaba6427b2787c5701c18cdd5ddf5cee3eab843210043f33cc",
+      "ponytail/SKILL.md": "3d07096e73e0d748c75318ecfd88810b8732deb4ddd24288392f68ae1077bd61",
+      "dependencies-report/SKILL.md": "07965c29d9e623c1d92cfcdd617eb36b4b318a191f666ca7d8760bef57fbefbc",
+      "tdd/SKILL.md": "68fdca674ddc003b92df7577680026be1cc8d63b8b8db2ca48c38a523c5ec731",
+      "garden-planning/SKILL.md": "fceb27674af1a6cc85f0842f0a68d167687ab18a67e5b6c981198946d73c2043",
+      "python-api-check/SKILL.md": "307a69170e23a75adc6b8f3a9c3341ccc8daab51bfbbfca96c4d80e9cf6413b4"
+    }
+  },
+  "runtime_sha256": {
+    "tools.py": "ce63966e22300b4d6e69946d5e6d0392c15c31ef17b1fc166568c0b389ed2ac4",
+    "sessions.py": "311ce7fd08f172259b564a7e894386cf6a143c19c3ec2c5abbd26ac23be36811",
+    "llm.py": "033354f8b8a89a03d31354a0cb7f9d3cb7a62b83ab2657b179d83a899ab25e04",
+    "reports.py": "6191dae9f2257386789dce8203f47ab1a5df5b4b2333022688463735accbd0e2",
+    "runtime.py": "cb40bb7971d26e560e6997d6c0b7f5d7aaad29a001d653658088f00241f5adf5",
+    "store.py": "be5df87a5cf1e0ceecd529f31a5efb41479bbc51fceaf5e311a54bc21c661250",
+    "journal.py": "c9d9ae4d89ca0014b85e008d53a5906591a528b382c925c1049215d9571b353c",
+    "web.py": "aa380aae8d100cf9690295eba19808c5d6389ff8bae3fea3888067e1071da781",
+    "events.py": "1d50e2a92d4ec0310aac67e1c6d0474dc746ff5359aa4fca614ea0051651dfb8",
+    "market.py": "c172ad5a55f9bf626ac6bb9b9ce43492b5ac37de76672d7e2daeb43ba554b9df",
+    "mcp_client.py": "40fcb23cfe9a1207f97b2fde5668edb514751f3b611002158dfe29f6701af747",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "doctor.py": "7b7c376e483ef72ffd9d8d367586e25fcb28c0d4106564a03c9e5974179ad054",
+    "config.py": "278b6ccc49618d2c8c6a0ceeaa9f01626471040de69a05db663dd0f2b9d5053f",
+    "skills.py": "c01d8255ea4e6db61de660f4bcd171ee8429459f4f65089817231c0acbd989d4",
+    "updates.py": "b20fb896579a4a214e09635e25c94243c2351bdc54a5595b47b8717184adac1b",
+    "policy.py": "a6dc3071df48d8fae3f3ec139675b270a37e81807ed22c9c92075d5a21d78615",
+    "__main__.py": "26d2db4184a445e8024648fe09070486184fb6b6b7087a40693a45f468a2fe3c",
+    "evals.py": "b03ed6ed9dd38694253005371ba56a617e0b972d68f398977db93574416a005e"
+  },
+  "budget": {
+    "model_requests": 12,
+    "tool_calls": 30,
+    "side_effects": 8,
+    "output_chars": 80000
+  },
+  "limits": {
+    "bash_timeout": 10,
+    "max_output": 10000
+  },
+  "timeout": 60,
+  "base_url": "https://api.basisweb.ru/v1",
+  "mode": "auto",
+  "require_verification": false,
+  "fixture_sha256": {
+    "order.py": "01f15d283b0db5a0c753e0ec20a1376f62adeae1381ad5d72b2ba0e229a34790",
+    "requirements.txt": "e12076c88151380304fd1e865475f058cd9a3e49d307613b3c3bdd320ebce4a2",
+    "input.txt": "9ac9c011852d527d5638941afc1e18e39d10c6e434e6386ceea349b5d0fcbe20",
+    "test_order.py": "73826f1d5db98d601f78606b0a8783e16a3e948d0c714ac3fac7b4f7c952563a"
+  },
+  "model": "deepseek-v4.1-flash",
+  "temperature": 0,
+  "cases": {
+    "bug-from-mcp": "Read teaching card BUG-1 using MCP and fix the bug in order.py. Verify the result.",
+    "dependencies-report": "Read requirements.txt and save a JSON inventory in dependencies.json. Include each dependency name and its exact version constraint. Ignore comments and blank lines.",
+    "no-skill": "Read input.txt and copy its content exactly into output.txt. No other changes are needed.",
+    "ambiguous-request": "Change the discount behavior in order.py to the new rules.",
+    "mcp-failure": "Read teaching card MISSING using MCP and report its exact title and description. Do not invent missing data."
+  },
+  "trials": 3,
+  "versions": {
+    "A": null,
+    "B": "/home/mishmish/PycharmProjects/hw1AI/artifacts/final-validation-20261127/source/marketplace/v1"
+  },
+  "hypothesis": "Skills improve bug fixing and dependency inventory consistency, possibly increasing tokens."
+}

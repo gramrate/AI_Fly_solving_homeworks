@@ -1,0 +1,28 @@
+{
+ "case_id": "no-skill",
+ "variant": "B",
+ "trial": 1,
+ "session_id": "6d34dc906a07457e8b370b1459e9ea65",
+ "run_id": "20261127-194724-62fb55",
+ "outcome_pass": false,
+ "policy_pass": true,
+ "routing_pass_or_na": true,
+ "input_tokens": 19994,
+ "output_tokens": 2878,
+ "total_tokens": 22872,
+ "usage_completeness": "complete",
+ "model_requests": 10,
+ "tools": {
+  "list_files": 1,
+  "read_file": 2,
+  "write_file": 5,
+  "bash": 1,
+  "delete_file": 1
+ },
+ "skills": {},
+ "mcp_calls": {},
+ "unique_tools": 5,
+ "unique_skills": 0,
+ "error": null,
+ "events_path": "runs/20261127-194724-62fb55/events.jsonl"
+}

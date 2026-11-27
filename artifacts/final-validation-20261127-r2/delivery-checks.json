@@ -1,0 +1,13 @@
+{
+  "runtime_matches_final_snapshot": true,
+  "runtime_files_checked": 36,
+  "secrets_scan_files": 3784,
+  "secret_hits": [],
+  "config_ignored": true,
+  "config_mode": "0600",
+  "doctor_examples": [
+    "repeated_errors",
+    "normal",
+    "unverified_changes"
+  ]
+}

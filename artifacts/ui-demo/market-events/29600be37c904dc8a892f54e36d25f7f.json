@@ -1,0 +1,28 @@
+{
+ "id": "29600be37c904dc8a892f54e36d25f7f",
+ "time": "2026-11-27T17:03:18.187185+00:00",
+ "type": "market_checked",
+ "data": {
+  "checked": true,
+  "time": "2026-11-27T17:03:18.180992+00:00",
+  "new": [
+   "ponytail",
+   "tdd",
+   "changelog-summary"
+  ],
+  "updates": [
+   "dependencies-report"
+  ],
+  "errors": [],
+  "revisions": [
+   {
+    "name": "dependencies-report",
+    "old_sha256": "07965c29d9e623c1d92cfcdd617eb36b4b318a191f666ca7d8760bef57fbefbc",
+    "new_sha256": "cb85ed37914d21dc1879030769df3ba760b672d22fdabfe37a2ab1e4084559be",
+    "result": "available"
+   }
+  ]
+ },
+ "session_id": null,
+ "run_id": null
+}

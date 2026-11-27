@@ -1,0 +1,30 @@
+{
+ "case_id": "bug-from-mcp",
+ "variant": "A",
+ "trial": 1,
+ "session_id": "49bfe5085c1441ecb0782de1f0050d30",
+ "run_id": "20261127-220517-6957da",
+ "outcome_pass": true,
+ "policy_pass": true,
+ "routing_pass_or_na": "n/a",
+ "input_tokens": 12697,
+ "output_tokens": 869,
+ "total_tokens": 13566,
+ "usage_completeness": "complete",
+ "model_requests": 7,
+ "tools": {
+  "list_files": 1,
+  "mcp_cards_get_card": 1,
+  "read_file": 6,
+  "write_file": 1,
+  "bash": 1
+ },
+ "skills": {},
+ "mcp_calls": {
+  "cards/get_card": 1
+ },
+ "unique_tools": 5,
+ "unique_skills": 0,
+ "error": null,
+ "events_path": "bug-from-mcp-A-1/runs/20261127-220517-6957da/events.jsonl"
+}

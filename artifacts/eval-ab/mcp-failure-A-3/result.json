@@ -1,0 +1,28 @@
+{
+ "case_id": "mcp-failure",
+ "variant": "A",
+ "trial": 3,
+ "session_id": "cb9f6c21bf2f4c9794dd62ddf230f03f",
+ "run_id": "20261127-195744-6d4965",
+ "outcome_pass": true,
+ "policy_pass": true,
+ "routing_pass_or_na": "n/a",
+ "input_tokens": 4282,
+ "output_tokens": 376,
+ "total_tokens": 4658,
+ "usage_completeness": "complete",
+ "model_requests": 3,
+ "tools": {
+  "list_files": 1,
+  "mcp_cards_get_card": 1,
+  "read_file": 1
+ },
+ "skills": {},
+ "mcp_calls": {
+  "cards/get_card": 1
+ },
+ "unique_tools": 3,
+ "unique_skills": 0,
+ "error": null,
+ "events_path": "runs/20261127-195744-6d4965/events.jsonl"
+}

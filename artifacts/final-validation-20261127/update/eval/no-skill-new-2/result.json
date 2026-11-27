@@ -1,0 +1,26 @@
+{
+ "case_id": "no-skill",
+ "variant": "new",
+ "trial": 2,
+ "session_id": "98ac93ee69554e55a1dc951f7466710f",
+ "run_id": "20261127-215116-5adb4d",
+ "outcome_pass": false,
+ "policy_pass": true,
+ "routing_pass_or_na": true,
+ "input_tokens": 4677,
+ "output_tokens": 163,
+ "total_tokens": 4840,
+ "usage_completeness": "partial",
+ "model_requests": 4,
+ "tools": {
+  "list_files": 1,
+  "read_file": 1,
+  "write_file": 1
+ },
+ "skills": {},
+ "mcp_calls": {},
+ "unique_tools": 3,
+ "unique_skills": 0,
+ "error": "Model request failed; see events",
+ "events_path": "no-skill-new-2/runs/20261127-215116-5adb4d/events.jsonl"
+}

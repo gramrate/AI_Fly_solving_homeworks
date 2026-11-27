@@ -95,8 +95,9 @@ need-run:
 
 # ---------- tests ----------
 
-test: ## Run the agent runtime tests (no model needed)
+test: ## Run Python and UI tests (no model needed)
 	$(PY) -m unittest discover -s tests -v
+	node --test tests/ui.test.cjs
 
 test-workspace: ## Run the control project's tests
 	cd workspace && $(PY) -m unittest -v
@@ -129,3 +130,20 @@ clean: ## Remove caches
 
 clean-runs: ## Delete all saved runs (state, snapshots, journal)
 	rm -rf runs
+
+.PHONY: chat ui eval typecheck
+chat: ## Start a persistent dialogue
+	$(AGENT) chat
+
+ui: ## Open the local web application server
+	$(PY) -m agent.web --config $(CONFIG)
+
+eval: ## Run the five-case real LLM A/B experiment
+	$(PY) -m agent.evals --config $(CONFIG)
+
+typecheck: ## Check Python types (requires requirements-dev.txt)
+	$(PY) -m mypy agent --check-untyped-defs --ignore-missing-imports
+
+.PHONY: test-ui
+test-ui: ## Run frontend text, code and navigation tests
+	node --test tests/ui.test.cjs

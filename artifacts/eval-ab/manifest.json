@@ -1,0 +1,17 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "temperature": 0,
+  "cases": {
+    "bug-from-mcp": "Read teaching card BUG-1 using MCP and fix the bug in order.py. Verify the result.",
+    "dependencies-report": "Read requirements.txt and save a JSON inventory in dependencies.json. Include each dependency name and its exact version constraint. Ignore comments and blank lines.",
+    "no-skill": "Read input.txt and copy its content exactly into output.txt. No other changes are needed.",
+    "ambiguous-request": "Change the discount behavior in order.py to the new rules.",
+    "mcp-failure": "Read teaching card MISSING using MCP and report its exact title and description. Do not invent missing data."
+  },
+  "trials": 3,
+  "versions": {
+    "A": null,
+    "B": "/home/mishmish/PycharmProjects/hw1AI/marketplace/v1"
+  },
+  "hypothesis": "Skills improve bug fixing and dependency inventory consistency, possibly increasing tokens."
+}

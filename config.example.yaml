@@ -4,13 +4,13 @@
 llm:
   base_url: https://api.basisweb.ru/v1
   api_key: ""                            # put your key here (config.yaml is git-ignored)
-  model: gpt-6-luna                      # list available ids: make models
+  model: deepseek-v4.1-flash                      # list available ids: make models
   temperature: 0
   timeout: 300                           # seconds per model request
 
 policy: policy.yaml                      # relative to this file, must live outside the workspace
 runs_dir: runs                           # run state, snapshots and journal
-mode: safe                               # default execution mode: safe | auto
+mode: auto                               # default execution mode: auto | auto
 require_verification: true               # final answer needs a successful bash run after the last file change
 max_finish_nudges: 2                     # how many times to send the model back before accepting its answer
 
@@ -24,3 +24,17 @@ budget:
   tool_calls: 60
   side_effects: 15
   output_chars: 200000                   # total size of tool results returned to the model
+
+# HW2: paths relative to this configuration file.
+skills_dir: skills
+market:
+  source: marketplace/v1
+  enabled: true
+  auto_update: false
+mcp_servers:
+  cards:
+    command: .venv/bin/python
+    args: [servers/cards.py]
+    allow_tools: [get_card, list_cards]
+    read_only_tools: [get_card, list_cards]
+    timeout: 15

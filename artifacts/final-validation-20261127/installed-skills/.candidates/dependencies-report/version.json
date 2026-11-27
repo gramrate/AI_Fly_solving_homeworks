@@ -1,0 +1,8 @@
+{
+ "name": "dependencies-report",
+ "description": "Produce a factual machine-readable inventory of project dependencies.",
+ "version": "2",
+ "path": "dependencies-report",
+ "sha256": "cb85ed37914d21dc1879030769df3ba760b672d22fdabfe37a2ab1e4084559be",
+ "source": "/home/mishmish/PycharmProjects/hw1AI/artifacts/final-validation-20261127/source/marketplace/v2"
+}

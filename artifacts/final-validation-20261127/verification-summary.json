@@ -1,0 +1,51 @@
+{
+  "summaries": {
+    "ab": {
+      "A": {
+        "success": 4,
+        "trials": 15,
+        "input_tokens": 234680,
+        "output_tokens": 23771,
+        "total_tokens": 258451,
+        "complete_usage": 15,
+        "routing_failures": 0
+      },
+      "B": {
+        "success": 9,
+        "trials": 15,
+        "input_tokens": 229790,
+        "output_tokens": 19881,
+        "total_tokens": 249671,
+        "complete_usage": 14,
+        "routing_failures": 3
+      }
+    },
+    "update": {
+      "new": {
+        "success": 9,
+        "trials": 15,
+        "input_tokens": 201855,
+        "output_tokens": 17201,
+        "total_tokens": 219056,
+        "complete_usage": 14,
+        "routing_failures": 3
+      },
+      "old": {
+        "success": 9,
+        "trials": 15,
+        "input_tokens": 220170,
+        "output_tokens": 19288,
+        "total_tokens": 239458,
+        "complete_usage": 15,
+        "routing_failures": 3
+      }
+    }
+  },
+  "decision": {
+    "accepted": false,
+    "reason": "incomplete usage",
+    "skill": "dependencies-report",
+    "candidate_sha256": "cb85ed37914d21dc1879030769df3ba760b672d22fdabfe37a2ab1e4084559be",
+    "applied": false
+  }
+}

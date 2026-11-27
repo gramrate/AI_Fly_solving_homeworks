@@ -1,0 +1,64 @@
+{
+  "stats": {
+    "input_tokens": 12805,
+    "output_tokens": 951,
+    "total_tokens": 13756,
+    "usage_completeness": "complete",
+    "model_requests": 7,
+    "tools": {
+      "list_files": 1,
+      "mcp_cards_get_card": 1,
+      "read_file": 6,
+      "write_file": 1,
+      "bash": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 5,
+    "unique_skills": 0
+  },
+  "runs": {
+    "20261127-193859-1f5baa": {
+      "input_tokens": 12805,
+      "output_tokens": 951,
+      "total_tokens": 13756,
+      "usage_completeness": "complete",
+      "model_requests": 7,
+      "tools": {
+        "list_files": 1,
+        "mcp_cards_get_card": 1,
+        "read_file": 6,
+        "write_file": 1,
+        "bash": 1
+      },
+      "skills": {},
+      "mcp_calls": {
+        "cards/get_card": 1
+      },
+      "unique_tools": 5,
+      "unique_skills": 0
+    }
+  },
+  "findings": [
+    {
+      "run_id": "20261127-193859-1f5baa",
+      "kind": "repeated_errors",
+      "event_ids": [
+        "1855446459be4d169cd797f07730d3f3",
+        "8cb1600cc80240faa0e42034f9aed502"
+      ],
+      "count": 2,
+      "interpretation": "Повторные ошибки read_file; причина требует проверки.",
+      "suggestion": "Проверить аргументы, доступ и стратегию повторных попыток."
+    }
+  ],
+  "limitations": "Успешный bash не доказывает полноту тестов. Лишние токены не оцениваются.",
+  "doctor_usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "method": "rules"
+  }
+}

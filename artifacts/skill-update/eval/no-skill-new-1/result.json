@@ -1,0 +1,26 @@
+{
+ "case_id": "no-skill",
+ "variant": "new",
+ "trial": 1,
+ "session_id": "3c69b0dd91b148019afce825c078c3b0",
+ "run_id": "20261127-194957-dd68d4",
+ "outcome_pass": false,
+ "policy_pass": true,
+ "routing_pass_or_na": true,
+ "input_tokens": 11842,
+ "output_tokens": 1101,
+ "total_tokens": 12943,
+ "usage_completeness": "partial",
+ "model_requests": 8,
+ "tools": {
+  "list_files": 1,
+  "read_file": 3,
+  "write_file": 3
+ },
+ "skills": {},
+ "mcp_calls": {},
+ "unique_tools": 3,
+ "unique_skills": 0,
+ "error": "RemoteDisconnected",
+ "events_path": "runs/20261127-194957-dd68d4/events.jsonl"
+}

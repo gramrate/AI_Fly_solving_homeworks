@@ -1,0 +1,2 @@
+.venv/bin/python -m mypy agent --check-untyped-defs --ignore-missing-imports
+Success: no issues found in 19 source files

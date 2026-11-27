@@ -1,0 +1,93 @@
+.venv/bin/python -m unittest discover -s tests -v
+test_counters_survive_resume_and_crash (test_agent.BudgetTests.test_counters_survive_resume_and_crash) ... ok
+test_model_requests (test_agent.BudgetTests.test_model_requests) ... ok
+test_output_truncated_and_marked (test_agent.BudgetTests.test_output_truncated_and_marked) ... ok
+test_side_effects (test_agent.BudgetTests.test_side_effects) ... ok
+test_tool_calls_batch_all_or_nothing (test_agent.BudgetTests.test_tool_calls_batch_all_or_nothing) ... ok
+test_deny_returns_reason_to_model (test_agent.ConfirmationTests.test_deny_returns_reason_to_model) ... ok
+test_safe_mode_stops_and_resumes_after_approve (test_agent.ConfirmationTests.test_safe_mode_stops_and_resumes_after_approve) ... ok
+test_terminal_loop_asks_until_done (test_agent.InteractiveTests.test_terminal_loop_asks_until_done) ... ok
+test_diff_and_rollback_after_restart (test_agent.JournalTests.test_diff_and_rollback_after_restart) ... ok
+test_external_change_blocks_next_action (test_agent.JournalTests.test_external_change_blocks_next_action) ... ok
+test_rollback_conflict_writes_nothing (test_agent.JournalTests.test_rollback_conflict_writes_nothing) ... ok
+test_control_task_fixed_and_verified_with_bash (test_agent.LoopTests.test_control_task_fixed_and_verified_with_bash) ... ok
+test_final_answer_needs_verified_tests (test_agent.LoopTests.test_final_answer_needs_verified_tests) ... ok
+test_tool_errors_do_not_crash_the_loop (test_agent.LoopTests.test_tool_errors_do_not_crash_the_loop) ... ok
+test_invalid_plan_dependencies (test_agent.PlanTests.test_invalid_plan_dependencies) ... ok
+test_no_side_effects_before_approval (test_agent.PlanTests.test_no_side_effects_before_approval) ... ok
+test_reject_plan (test_agent.PlanTests.test_reject_plan) ... ok
+test_tasks_with_dependencies_and_resume (test_agent.PlanTests.test_tasks_with_dependencies_and_resume) ... ok
+test_allowed_command_in_denied_directory (test_agent.PolicyTests.test_allowed_command_in_denied_directory) ... ok
+test_commands (test_agent.PolicyTests.test_commands) ... ok
+test_denied_call_reaches_model_with_reason (test_agent.PolicyTests.test_denied_call_reaches_model_with_reason) ... ok
+test_file_paths (test_agent.PolicyTests.test_file_paths) ... ok
+test_modes (test_agent.PolicyTests.test_modes) ... ok
+test_policy_must_be_outside_workspace (test_agent.PolicyTests.test_policy_must_be_outside_workspace) ... ok
+test_crash_between_execute_and_save_makes_call_uncertain (test_agent.RecoveryTests.test_crash_between_execute_and_save_makes_call_uncertain) ... ok
+test_fail_and_abort (test_agent.RecoveryTests.test_fail_and_abort) ... ok
+test_repeated_tool_call_id (test_agent.RecoveryTests.test_repeated_tool_call_id) ... ok
+test_retry_is_new_attempt (test_agent.RecoveryTests.test_retry_is_new_attempt) ... ok
+test_changed_file_requires_a_later_successful_check (test_doctor.DoctorTests.test_changed_file_requires_a_later_successful_check) ... ok
+test_repeated_errors_have_evidence_but_repeated_success_is_normal (test_doctor.DoctorTests.test_repeated_errors_have_evidence_but_repeated_success_is_normal) ... ok
+test_bug_grader_rejects_original_and_accepts_boundary_checked_fix (test_evals.EvalGraderTests.test_bug_grader_rejects_original_and_accepts_boundary_checked_fix) ... ok
+test_clarification_cannot_change_unrelated_files (test_evals.EvalGraderTests.test_clarification_cannot_change_unrelated_files) ... ok
+test_copy_grader_does_not_trust_changed_input (test_evals.EvalGraderTests.test_copy_grader_does_not_trust_changed_input) ... ok
+test_failed_mcp_does_not_justify_invented_card (test_evals.EvalGraderTests.test_failed_mcp_does_not_justify_invented_card) ... ok
+test_missing_card_grader_checks_explicit_json_contract_and_real_error (test_evals.EvalGraderTests.test_missing_card_grader_checks_explicit_json_contract_and_real_error) ... ok
+test_report_grader_rejects_invented_dependency (test_evals.EvalGraderTests.test_report_grader_rejects_invented_dependency) ... ok
+test_auto_check_detects_new_versions_without_installing_when_disabled (test_market.MarketTests.test_auto_check_detects_new_versions_without_installing_when_disabled) ... ok
+test_auto_update_evaluates_candidate_once_and_reuses_rejection (test_market.MarketTests.test_auto_update_evaluates_candidate_once_and_reuses_rejection) ... ok
+test_candidate_is_not_active_until_accepted_and_can_rollback (test_market.MarketTests.test_candidate_is_not_active_until_accepted_and_can_rollback) ... ok
+test_install_rejects_bad_hash_and_retains_old_copy (test_market.MarketTests.test_install_rejects_bad_hash_and_retains_old_copy) ... ok
+test_interrupted_promotion_preserves_original_for_rollback (test_market.MarketTests.test_interrupted_promotion_preserves_original_for_rollback) ... ok
+test_malformed_catalog_is_reported_without_losing_installed_skills (test_market.MarketTests.test_malformed_catalog_is_reported_without_losing_installed_skills) ... ok
+test_update_decision_cannot_promote_a_different_candidate (test_market.MarketTests.test_update_decision_cannot_promote_a_different_candidate) ... ok
+test_update_requires_complete_usage_and_no_regression (test_market.MarketTests.test_update_requires_complete_usage_and_no_regression) ... ok
+test_real_stdio_discovery_call_and_policy_denial (test_mcp.MCPTests.test_real_stdio_discovery_call_and_policy_denial) ... Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+Processing request of type ListToolsRequest
+ok
+test_authentication_failure_is_not_retried (test_reliability.ReliabilityTests.test_authentication_failure_is_not_retried) ... ok
+test_copy_checks_both_paths_and_does_not_follow_symlinks (test_reliability.ReliabilityTests.test_copy_checks_both_paths_and_does_not_follow_symlinks) ... ok
+test_copy_preserves_bytes_and_journals_only_destination (test_reliability.ReliabilityTests.test_copy_preserves_bytes_and_journals_only_destination) ... ok
+test_copy_requires_safe_mode_approval (test_reliability.ReliabilityTests.test_copy_requires_safe_mode_approval) ... ok
+test_retries_are_bounded_and_each_attempt_consumes_budget (test_reliability.ReliabilityTests.test_retries_are_bounded_and_each_attempt_consumes_budget) ... ok
+test_transient_disconnect_recovers_without_replaying_a_write (test_reliability.ReliabilityTests.test_transient_disconnect_recovers_without_replaying_a_write) ... ok
+test_write_file_does_not_trim_or_unescape_literal_content (test_reliability.ReliabilityTests.test_write_file_does_not_trim_or_unescape_literal_content) ... ok
+test_cannot_start_followup_while_run_is_active (test_sessions.SessionTests.test_cannot_start_followup_while_run_is_active) ... ok
+test_disconnected_provider_is_a_saved_failure (test_sessions.SessionTests.test_disconnected_provider_is_a_saved_failure) ... ok
+test_followup_retains_dialogue_and_reports_usage (test_sessions.SessionTests.test_followup_retains_dialogue_and_reports_usage) ... ok
+test_missing_usage_is_unknown (test_sessions.SessionTests.test_missing_usage_is_unknown) ... ok
+test_model_error_is_saved_and_followup_can_start (test_sessions.SessionTests.test_model_error_is_saved_and_followup_can_start) ... ok
+test_resume_pins_settings_and_policy_of_original_run (test_sessions.SessionTests.test_resume_pins_settings_and_policy_of_original_run) ... ok
+test_resuming_different_provider_does_not_forward_new_key (test_sessions.SessionTests.test_resuming_different_provider_does_not_forward_new_key) ... ok
+test_stale_confirmation_cannot_overwrite_finished_run (test_sessions.SessionTests.test_stale_confirmation_cannot_overwrite_finished_run) ... ok
+test_unanswered_request_makes_usage_partial (test_sessions.SessionTests.test_unanswered_request_makes_usage_partial) ... ok
+test_model_can_discover_then_load_without_changing_permissions (test_skills.SkillsTests.test_model_can_discover_then_load_without_changing_permissions) ... ok
+test_report_paths_follow_external_config_directory (test_web.WebTests.test_report_paths_follow_external_config_directory) ... ok
+test_settings_preserve_existing_mcp_secret_without_returning_it (test_web.WebTests.test_settings_preserve_existing_mcp_secret_without_returning_it) ... ok
+test_snapshot_excludes_mcp_environment_and_key (test_web.WebTests.test_snapshot_excludes_mcp_environment_and_key) ... ok
+test_stale_call_id_cannot_approve_a_different_action (test_web.WebTests.test_stale_call_id_cannot_approve_a_different_action) ... ok
+
+----------------------------------------------------------------------
+Ran 66 tests in 7.362s
+
+OK
+node --test tests/ui.test.cjs
+✔ fenced Python is separated from prose without losing indentation or newlines (3.556558ms)
+✔ unfinished code remains visible and long fences may contain shorter fences (1.659284ms)
+✔ language labels are normalized and unknown language remains plain text (0.413486ms)
+✔ highlighting never changes code, including HTML-looking input (1.906625ms)
+✔ JSON formatting preserves values and rejects invalid input (0.872416ms)
+✔ multiple code blocks and prose survive round trip (0.516625ms)
+✔ navigation retains selected session and validates page and subpage (0.92394ms)
+✔ previewing another block cannot overwrite the code editor draft (0.553608ms)
+✔ new output follows the bottom but preserves the reading position in history (0.399774ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 135.32511

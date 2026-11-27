@@ -1,0 +1,8 @@
+{
+ "name": "python-api-check",
+ "description": "Review a Python public function for edge cases and contract violations.",
+ "version": "1",
+ "path": "python-api-check",
+ "sha256": "307a69170e23a75adc6b8f3a9c3341ccc8daab51bfbbfca96c4d80e9cf6413b4",
+ "source": "/home/mishmish/PycharmProjects/hw1AI/marketplace/v1"
+}

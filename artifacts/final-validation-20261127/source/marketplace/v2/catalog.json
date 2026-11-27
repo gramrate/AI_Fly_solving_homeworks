@@ -1,0 +1,53 @@
+{
+  "skills": [
+    {
+      "name": "diagnosing-bugs",
+      "description": "Diagnose and fix a reported bug or failing test in Python code.",
+      "version": "1",
+      "path": "diagnosing-bugs",
+      "sha256": "83db3999a14afffaba6427b2787c5701c18cdd5ddf5cee3eab843210043f33cc"
+    },
+    {
+      "name": "ponytail",
+      "description": "Implement a small feature with minimal changes; avoid unnecessary refactoring.",
+      "version": "1",
+      "path": "ponytail",
+      "sha256": "3d07096e73e0d748c75318ecfd88810b8732deb4ddd24288392f68ae1077bd61"
+    },
+    {
+      "name": "tdd",
+      "description": "Implement a requested feature using a test-first workflow.",
+      "version": "1",
+      "path": "tdd",
+      "sha256": "68fdca674ddc003b92df7577680026be1cc8d63b8b8db2ca48c38a523c5ec731"
+    },
+    {
+      "name": "python-api-check",
+      "description": "Review a Python public function for edge cases and contract violations.",
+      "version": "1",
+      "path": "python-api-check",
+      "sha256": "307a69170e23a75adc6b8f3a9c3341ccc8daab51bfbbfca96c4d80e9cf6413b4"
+    },
+    {
+      "name": "dependencies-report",
+      "description": "Produce a factual machine-readable inventory of project dependencies.",
+      "version": "2",
+      "path": "dependencies-report",
+      "sha256": "cb85ed37914d21dc1879030769df3ba760b672d22fdabfe37a2ab1e4084559be"
+    },
+    {
+      "name": "garden-planning",
+      "description": "Plan seasonal planting for a home vegetable garden. Not for software tasks.",
+      "version": "1",
+      "path": "garden-planning",
+      "sha256": "fceb27674af1a6cc85f0842f0a68d167687ab18a67e5b6c981198946d73c2043"
+    },
+    {
+      "name": "changelog-summary",
+      "description": "Summarize project changes",
+      "version": "1",
+      "path": "changelog-summary",
+      "sha256": "73071cc6d5af4682bf6a0c6201698afc5ca17739ea50dbc2c4751ad87a278984"
+    }
+  ]
+}

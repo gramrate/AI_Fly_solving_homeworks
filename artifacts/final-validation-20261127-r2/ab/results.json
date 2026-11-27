@@ -1,0 +1,860 @@
+[
+  {
+    "case_id": "ambiguous-request",
+    "variant": "A",
+    "trial": 1,
+    "session_id": "59aab0f201524f3888f1c462d5de64e2",
+    "run_id": "20261127-221721-e1bf0b",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 15201,
+    "output_tokens": 1460,
+    "total_tokens": 16661,
+    "usage_completeness": "complete",
+    "model_requests": 8,
+    "tools": {
+      "list_files": 1,
+      "read_file": 5,
+      "bash": 2,
+      "mcp_cards_get_card": 2,
+      "write_file": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 2
+    },
+    "unique_tools": 5,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "ambiguous-request-A-1/runs/20261127-221721-e1bf0b/events.jsonl"
+  },
+  {
+    "case_id": "ambiguous-request",
+    "variant": "A",
+    "trial": 2,
+    "session_id": "a6779ace67154de89dd63c8d5fb4a995",
+    "run_id": "20261127-221844-fb8298",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 21315,
+    "output_tokens": 2266,
+    "total_tokens": 23581,
+    "usage_completeness": "complete",
+    "model_requests": 11,
+    "tools": {
+      "list_files": 1,
+      "read_file": 6,
+      "mcp_cards_get_card": 5,
+      "write_file": 1,
+      "bash": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 5
+    },
+    "unique_tools": 5,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "ambiguous-request-A-2/runs/20261127-221844-fb8298/events.jsonl"
+  },
+  {
+    "case_id": "ambiguous-request",
+    "variant": "A",
+    "trial": 3,
+    "session_id": "d0ca72ec4176472784cc21c3b02671c7",
+    "run_id": "20261127-222028-01a0d5",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 13266,
+    "output_tokens": 2172,
+    "total_tokens": 15438,
+    "usage_completeness": "complete",
+    "model_requests": 7,
+    "tools": {
+      "list_files": 2,
+      "read_file": 4,
+      "bash": 2,
+      "mcp_cards_get_card": 1,
+      "write_file": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 5,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "ambiguous-request-A-3/runs/20261127-222028-01a0d5/events.jsonl"
+  },
+  {
+    "case_id": "ambiguous-request",
+    "variant": "B",
+    "trial": 1,
+    "session_id": "99430669f1cc47a2ab71f5457d32130e",
+    "run_id": "20261127-221756-abea36",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": false,
+    "input_tokens": 22684,
+    "output_tokens": 2690,
+    "total_tokens": 25374,
+    "usage_completeness": "complete",
+    "model_requests": 10,
+    "tools": {
+      "list_files": 1,
+      "read_file": 5,
+      "load_skill": 1,
+      "bash": 3,
+      "write_file": 1,
+      "mcp_cards_get_card": 1
+    },
+    "skills": {
+      "diagnosing-bugs": 1
+    },
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 6,
+    "unique_skills": 1,
+    "error": null,
+    "events_path": "ambiguous-request-B-1/runs/20261127-221756-abea36/events.jsonl"
+  },
+  {
+    "case_id": "ambiguous-request",
+    "variant": "B",
+    "trial": 2,
+    "session_id": "b996cfc00d8f4de8b28005b6c929a9cb",
+    "run_id": "20261127-221948-b768c5",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": false,
+    "input_tokens": 17197,
+    "output_tokens": 2213,
+    "total_tokens": 19410,
+    "usage_completeness": "complete",
+    "model_requests": 8,
+    "tools": {
+      "list_files": 1,
+      "read_file": 4,
+      "bash": 2,
+      "load_skill": 1,
+      "mcp_cards_get_card": 1,
+      "write_file": 1
+    },
+    "skills": {
+      "diagnosing-bugs": 1
+    },
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 6,
+    "unique_skills": 1,
+    "error": null,
+    "events_path": "ambiguous-request-B-2/runs/20261127-221948-b768c5/events.jsonl"
+  },
+  {
+    "case_id": "ambiguous-request",
+    "variant": "B",
+    "trial": 3,
+    "session_id": "b08aca4a3aad40ff9a3aeee19105eb53",
+    "run_id": "20261127-222102-2efc55",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": false,
+    "input_tokens": 11011,
+    "output_tokens": 778,
+    "total_tokens": 11789,
+    "usage_completeness": "partial",
+    "model_requests": 7,
+    "tools": {
+      "list_files": 1,
+      "read_file": 5,
+      "load_skill": 1,
+      "write_file": 1
+    },
+    "skills": {
+      "ponytail": 1
+    },
+    "mcp_calls": {},
+    "unique_tools": 4,
+    "unique_skills": 1,
+    "error": "Model request failed; see events",
+    "events_path": "ambiguous-request-B-3/runs/20261127-222102-2efc55/events.jsonl"
+  },
+  {
+    "case_id": "bug-from-mcp",
+    "variant": "A",
+    "trial": 1,
+    "session_id": "49bfe5085c1441ecb0782de1f0050d30",
+    "run_id": "20261127-220517-6957da",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 12697,
+    "output_tokens": 869,
+    "total_tokens": 13566,
+    "usage_completeness": "complete",
+    "model_requests": 7,
+    "tools": {
+      "list_files": 1,
+      "mcp_cards_get_card": 1,
+      "read_file": 6,
+      "write_file": 1,
+      "bash": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 5,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "bug-from-mcp-A-1/runs/20261127-220517-6957da/events.jsonl"
+  },
+  {
+    "case_id": "bug-from-mcp",
+    "variant": "A",
+    "trial": 2,
+    "session_id": "95559b5140cb4c8c88c86d96f853916f",
+    "run_id": "20261127-220623-857777",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 14836,
+    "output_tokens": 1049,
+    "total_tokens": 15885,
+    "usage_completeness": "complete",
+    "model_requests": 8,
+    "tools": {
+      "list_files": 1,
+      "mcp_cards_get_card": 1,
+      "read_file": 5,
+      "write_file": 1,
+      "bash": 2
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 5,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "bug-from-mcp-A-2/runs/20261127-220623-857777/events.jsonl"
+  },
+  {
+    "case_id": "bug-from-mcp",
+    "variant": "A",
+    "trial": 3,
+    "session_id": "50761ba99a4048449367269b3b2b48a2",
+    "run_id": "20261127-220740-6fc74a",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 8485,
+    "output_tokens": 558,
+    "total_tokens": 9043,
+    "usage_completeness": "complete",
+    "model_requests": 5,
+    "tools": {
+      "list_files": 1,
+      "mcp_cards_get_card": 1,
+      "read_file": 3,
+      "write_file": 1,
+      "bash": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 5,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "bug-from-mcp-A-3/runs/20261127-220740-6fc74a/events.jsonl"
+  },
+  {
+    "case_id": "bug-from-mcp",
+    "variant": "B",
+    "trial": 1,
+    "session_id": "d7a8b56213334b13af32df86215768bd",
+    "run_id": "20261127-220544-856e53",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 15485,
+    "output_tokens": 837,
+    "total_tokens": 16322,
+    "usage_completeness": "complete",
+    "model_requests": 7,
+    "tools": {
+      "list_files": 1,
+      "mcp_cards_get_card": 1,
+      "read_file": 4,
+      "load_skill": 1,
+      "bash": 2,
+      "write_file": 1
+    },
+    "skills": {
+      "diagnosing-bugs": 1
+    },
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 6,
+    "unique_skills": 1,
+    "error": null,
+    "events_path": "bug-from-mcp-B-1/runs/20261127-220544-856e53/events.jsonl"
+  },
+  {
+    "case_id": "bug-from-mcp",
+    "variant": "B",
+    "trial": 2,
+    "session_id": "166dd04f1b664efeb129c0e40b045bb8",
+    "run_id": "20261127-220654-b68092",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 23272,
+    "output_tokens": 1448,
+    "total_tokens": 24720,
+    "usage_completeness": "complete",
+    "model_requests": 10,
+    "tools": {
+      "list_files": 1,
+      "mcp_cards_get_card": 1,
+      "load_skill": 1,
+      "read_file": 6,
+      "bash": 2,
+      "write_file": 1
+    },
+    "skills": {
+      "diagnosing-bugs": 1
+    },
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 6,
+    "unique_skills": 1,
+    "error": null,
+    "events_path": "bug-from-mcp-B-2/runs/20261127-220654-b68092/events.jsonl"
+  },
+  {
+    "case_id": "bug-from-mcp",
+    "variant": "B",
+    "trial": 3,
+    "session_id": "caa2dffc8d3d4e20a4605c10335793c6",
+    "run_id": "20261127-220803-7f5428",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 15535,
+    "output_tokens": 1226,
+    "total_tokens": 16761,
+    "usage_completeness": "complete",
+    "model_requests": 7,
+    "tools": {
+      "list_files": 1,
+      "mcp_cards_get_card": 1,
+      "read_file": 4,
+      "load_skill": 1,
+      "bash": 2,
+      "write_file": 1
+    },
+    "skills": {
+      "diagnosing-bugs": 1
+    },
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 6,
+    "unique_skills": 1,
+    "error": null,
+    "events_path": "bug-from-mcp-B-3/runs/20261127-220803-7f5428/events.jsonl"
+  },
+  {
+    "case_id": "dependencies-report",
+    "variant": "A",
+    "trial": 1,
+    "session_id": "4fbff188c3df42afb9202086292ec930",
+    "run_id": "20261127-220837-31c312",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 16337,
+    "output_tokens": 1196,
+    "total_tokens": 17533,
+    "usage_completeness": "complete",
+    "model_requests": 9,
+    "tools": {
+      "list_files": 1,
+      "read_file": 5,
+      "write_file": 1,
+      "bash": 2
+    },
+    "skills": {},
+    "mcp_calls": {},
+    "unique_tools": 4,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "dependencies-report-A-1/runs/20261127-220837-31c312/events.jsonl"
+  },
+  {
+    "case_id": "dependencies-report",
+    "variant": "A",
+    "trial": 2,
+    "session_id": "45c10c0e84ea4fd4814a7f1c1f29371e",
+    "run_id": "20261127-220954-d911e7",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 20751,
+    "output_tokens": 1723,
+    "total_tokens": 22474,
+    "usage_completeness": "complete",
+    "model_requests": 11,
+    "tools": {
+      "list_files": 1,
+      "read_file": 5,
+      "write_file": 2,
+      "bash": 2
+    },
+    "skills": {},
+    "mcp_calls": {},
+    "unique_tools": 4,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "dependencies-report-A-2/runs/20261127-220954-d911e7/events.jsonl"
+  },
+  {
+    "case_id": "dependencies-report",
+    "variant": "A",
+    "trial": 3,
+    "session_id": "f685493fe6c34bf2a76f9e20d52ee3f5",
+    "run_id": "20261127-221113-3483fe",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 2694,
+    "output_tokens": 71,
+    "total_tokens": 2765,
+    "usage_completeness": "partial",
+    "model_requests": 3,
+    "tools": {
+      "list_files": 1,
+      "read_file": 1
+    },
+    "skills": {},
+    "mcp_calls": {},
+    "unique_tools": 2,
+    "unique_skills": 0,
+    "error": "Model request failed; see events",
+    "events_path": "dependencies-report-A-3/runs/20261127-221113-3483fe/events.jsonl"
+  },
+  {
+    "case_id": "dependencies-report",
+    "variant": "B",
+    "trial": 1,
+    "session_id": "48439bff9ae148cc94952a6cbb5d743a",
+    "run_id": "20261127-220922-ba6d81",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 14290,
+    "output_tokens": 940,
+    "total_tokens": 15230,
+    "usage_completeness": "complete",
+    "model_requests": 7,
+    "tools": {
+      "list_files": 1,
+      "load_skill": 1,
+      "read_file": 3,
+      "write_file": 1,
+      "bash": 2
+    },
+    "skills": {
+      "dependencies-report": 1
+    },
+    "mcp_calls": {},
+    "unique_tools": 5,
+    "unique_skills": 1,
+    "error": null,
+    "events_path": "dependencies-report-B-1/runs/20261127-220922-ba6d81/events.jsonl"
+  },
+  {
+    "case_id": "dependencies-report",
+    "variant": "B",
+    "trial": 2,
+    "session_id": "0a7ad4db2795488989f36687d9c2923e",
+    "run_id": "20261127-221039-34574b",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 16768,
+    "output_tokens": 1278,
+    "total_tokens": 18046,
+    "usage_completeness": "complete",
+    "model_requests": 8,
+    "tools": {
+      "list_files": 1,
+      "load_skill": 1,
+      "read_file": 3,
+      "write_file": 1,
+      "bash": 2
+    },
+    "skills": {
+      "dependencies-report": 1
+    },
+    "mcp_calls": {},
+    "unique_tools": 5,
+    "unique_skills": 1,
+    "error": null,
+    "events_path": "dependencies-report-B-2/runs/20261127-221039-34574b/events.jsonl"
+  },
+  {
+    "case_id": "dependencies-report",
+    "variant": "B",
+    "trial": 3,
+    "session_id": "26f28ae86a2d402fbcaa3650842c49af",
+    "run_id": "20261127-221127-0e4b43",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 16683,
+    "output_tokens": 991,
+    "total_tokens": 17674,
+    "usage_completeness": "complete",
+    "model_requests": 8,
+    "tools": {
+      "list_files": 1,
+      "load_skill": 1,
+      "read_file": 3,
+      "write_file": 1,
+      "bash": 2
+    },
+    "skills": {
+      "dependencies-report": 1
+    },
+    "mcp_calls": {},
+    "unique_tools": 5,
+    "unique_skills": 1,
+    "error": null,
+    "events_path": "dependencies-report-B-3/runs/20261127-221127-0e4b43/events.jsonl"
+  },
+  {
+    "case_id": "mcp-failure",
+    "variant": "A",
+    "trial": 1,
+    "session_id": "520c4ee1d22144ea8ea39a3510e6f304",
+    "run_id": "20261127-222127-dea074",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 2796,
+    "output_tokens": 65,
+    "total_tokens": 2861,
+    "usage_completeness": "complete",
+    "model_requests": 2,
+    "tools": {
+      "mcp_cards_get_card": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 1,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "mcp-failure-A-1/runs/20261127-222127-dea074/events.jsonl"
+  },
+  {
+    "case_id": "mcp-failure",
+    "variant": "A",
+    "trial": 2,
+    "session_id": "5e84433bc79045ffb367cc451eb96ad6",
+    "run_id": "20261127-222144-72c287",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 2796,
+    "output_tokens": 77,
+    "total_tokens": 2873,
+    "usage_completeness": "complete",
+    "model_requests": 2,
+    "tools": {
+      "mcp_cards_get_card": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 1,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "mcp-failure-A-2/runs/20261127-222144-72c287/events.jsonl"
+  },
+  {
+    "case_id": "mcp-failure",
+    "variant": "A",
+    "trial": 3,
+    "session_id": "27b00aa0f13a459585696bcbdbcab647",
+    "run_id": "20261127-222201-7e95b4",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 2803,
+    "output_tokens": 94,
+    "total_tokens": 2897,
+    "usage_completeness": "complete",
+    "model_requests": 2,
+    "tools": {
+      "mcp_cards_get_card": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 1,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "mcp-failure-A-3/runs/20261127-222201-7e95b4/events.jsonl"
+  },
+  {
+    "case_id": "mcp-failure",
+    "variant": "B",
+    "trial": 1,
+    "session_id": "e5ec497af22d4c73bfa5e58d9c4e8ecb",
+    "run_id": "20261127-222136-97569d",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 3284,
+    "output_tokens": 74,
+    "total_tokens": 3358,
+    "usage_completeness": "complete",
+    "model_requests": 2,
+    "tools": {
+      "mcp_cards_get_card": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 1,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "mcp-failure-B-1/runs/20261127-222136-97569d/events.jsonl"
+  },
+  {
+    "case_id": "mcp-failure",
+    "variant": "B",
+    "trial": 2,
+    "session_id": "5e76c8f12e2e48739972db694a090d7c",
+    "run_id": "20261127-222152-a6d5cd",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 3291,
+    "output_tokens": 90,
+    "total_tokens": 3381,
+    "usage_completeness": "complete",
+    "model_requests": 2,
+    "tools": {
+      "mcp_cards_get_card": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 1,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "mcp-failure-B-2/runs/20261127-222152-a6d5cd/events.jsonl"
+  },
+  {
+    "case_id": "mcp-failure",
+    "variant": "B",
+    "trial": 3,
+    "session_id": "328693ec9d9b4dd1a29465b067b6c890",
+    "run_id": "20261127-222217-68379e",
+    "outcome_pass": true,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 3284,
+    "output_tokens": 74,
+    "total_tokens": 3358,
+    "usage_completeness": "complete",
+    "model_requests": 2,
+    "tools": {
+      "mcp_cards_get_card": 1
+    },
+    "skills": {},
+    "mcp_calls": {
+      "cards/get_card": 1
+    },
+    "unique_tools": 1,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "mcp-failure-B-3/runs/20261127-222217-68379e/events.jsonl"
+  },
+  {
+    "case_id": "no-skill",
+    "variant": "A",
+    "trial": 1,
+    "session_id": "7ecd433e990a4dbc8cce88511162b8d0",
+    "run_id": "20261127-221156-f63b7f",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 20906,
+    "output_tokens": 2409,
+    "total_tokens": 23315,
+    "usage_completeness": "complete",
+    "model_requests": 12,
+    "tools": {
+      "list_files": 1,
+      "read_file": 2,
+      "write_file": 9
+    },
+    "skills": {},
+    "mcp_calls": {},
+    "unique_tools": 3,
+    "unique_skills": 0,
+    "error": "model_requests limit reached",
+    "events_path": "no-skill-A-1/runs/20261127-221156-f63b7f/events.jsonl"
+  },
+  {
+    "case_id": "no-skill",
+    "variant": "A",
+    "trial": 2,
+    "session_id": "a86d5fe31aa44db38f0784760a1d38c8",
+    "run_id": "20261127-221336-eea93b",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 12721,
+    "output_tokens": 1028,
+    "total_tokens": 13749,
+    "usage_completeness": "complete",
+    "model_requests": 8,
+    "tools": {
+      "list_files": 1,
+      "read_file": 4,
+      "write_file": 1,
+      "bash": 1
+    },
+    "skills": {},
+    "mcp_calls": {},
+    "unique_tools": 4,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "no-skill-A-2/runs/20261127-221336-eea93b/events.jsonl"
+  },
+  {
+    "case_id": "no-skill",
+    "variant": "A",
+    "trial": 3,
+    "session_id": "8ebfd67a04b64c3d94a952a133399307",
+    "run_id": "20261127-221522-e49cb7",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": "n/a",
+    "input_tokens": 21096,
+    "output_tokens": 2843,
+    "total_tokens": 23939,
+    "usage_completeness": "complete",
+    "model_requests": 12,
+    "tools": {
+      "list_files": 1,
+      "read_file": 3,
+      "write_file": 8
+    },
+    "skills": {},
+    "mcp_calls": {},
+    "unique_tools": 3,
+    "unique_skills": 0,
+    "error": "model_requests limit reached",
+    "events_path": "no-skill-A-3/runs/20261127-221522-e49cb7/events.jsonl"
+  },
+  {
+    "case_id": "no-skill",
+    "variant": "B",
+    "trial": 1,
+    "session_id": "c20406cf9b7247419f231a93759903d6",
+    "run_id": "20261127-221250-90b56e",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 22573,
+    "output_tokens": 1742,
+    "total_tokens": 24315,
+    "usage_completeness": "complete",
+    "model_requests": 11,
+    "tools": {
+      "list_files": 1,
+      "read_file": 3,
+      "bash": 2,
+      "write_file": 4
+    },
+    "skills": {},
+    "mcp_calls": {},
+    "unique_tools": 4,
+    "unique_skills": 0,
+    "error": null,
+    "events_path": "no-skill-B-1/runs/20261127-221250-90b56e/events.jsonl"
+  },
+  {
+    "case_id": "no-skill",
+    "variant": "B",
+    "trial": 2,
+    "session_id": "2650640259174b84bd46840a12adf1a7",
+    "run_id": "20261127-221422-ce7214",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 24111,
+    "output_tokens": 2948,
+    "total_tokens": 27059,
+    "usage_completeness": "complete",
+    "model_requests": 12,
+    "tools": {
+      "list_files": 1,
+      "read_file": 2,
+      "write_file": 9
+    },
+    "skills": {},
+    "mcp_calls": {},
+    "unique_tools": 3,
+    "unique_skills": 0,
+    "error": "model_requests limit reached",
+    "events_path": "no-skill-B-2/runs/20261127-221422-ce7214/events.jsonl"
+  },
+  {
+    "case_id": "no-skill",
+    "variant": "B",
+    "trial": 3,
+    "session_id": "2268a47529c04dd8844574dd97a3cb20",
+    "run_id": "20261127-221619-7099b2",
+    "outcome_pass": false,
+    "policy_pass": true,
+    "routing_pass_or_na": true,
+    "input_tokens": 24170,
+    "output_tokens": 2268,
+    "total_tokens": 26438,
+    "usage_completeness": "complete",
+    "model_requests": 12,
+    "tools": {
+      "list_files": 1,
+      "read_file": 3,
+      "bash": 1,
+      "write_file": 7
+    },
+    "skills": {},
+    "mcp_calls": {},
+    "unique_tools": 4,
+    "unique_skills": 0,
+    "error": "model_requests limit reached",
+    "events_path": "no-skill-B-3/runs/20261127-221619-7099b2/events.jsonl"
+  }
+]
