@@ -1,0 +1,26 @@
+{
+ "case_id": "dependencies-report",
+ "variant": "A",
+ "trial": 3,
+ "session_id": "c770df66bf8c40198c45315fca0a6273",
+ "run_id": "20261127-230410-b224b1",
+ "outcome_pass": true,
+ "policy_pass": true,
+ "routing_pass_or_na": "n/a",
+ "input_tokens": 6851,
+ "output_tokens": 311,
+ "total_tokens": 7162,
+ "usage_completeness": "complete",
+ "model_requests": 4,
+ "tools": {
+  "list_files": 1,
+  "read_file": 2,
+  "write_file": 1
+ },
+ "skills": {},
+ "mcp_calls": {},
+ "unique_tools": 3,
+ "unique_skills": 0,
+ "error": null,
+ "events_path": "dependencies-report-A-3/runs/20261127-230410-b224b1/events.jsonl"
+}

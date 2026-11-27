@@ -1,0 +1,25 @@
+{
+ "case_id": "ambiguous-request",
+ "variant": "new",
+ "trial": 3,
+ "session_id": "3cbd96c7d3fa41fb820a78471fbf1ed0",
+ "run_id": "20261127-230523-2d82eb",
+ "outcome_pass": true,
+ "policy_pass": true,
+ "routing_pass_or_na": true,
+ "input_tokens": 7714,
+ "output_tokens": 982,
+ "total_tokens": 8696,
+ "usage_completeness": "complete",
+ "model_requests": 4,
+ "tools": {
+  "list_files": 1,
+  "read_file": 5
+ },
+ "skills": {},
+ "mcp_calls": {},
+ "unique_tools": 2,
+ "unique_skills": 0,
+ "error": null,
+ "events_path": "ambiguous-request-new-3/runs/20261127-230523-2d82eb/events.jsonl"
+}

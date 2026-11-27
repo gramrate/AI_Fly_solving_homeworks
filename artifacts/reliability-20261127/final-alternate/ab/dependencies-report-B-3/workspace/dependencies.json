@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    {
+      "name": "PyYAML",
+      "constraint": "==6.0"
+    },
+    {
+      "name": "requests",
+      "constraint": ">=2.31"
+    }
+  ]
+}

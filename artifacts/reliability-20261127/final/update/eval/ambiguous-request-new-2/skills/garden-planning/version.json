@@ -1,0 +1,8 @@
+{
+ "name": "garden-planning",
+ "description": "Plan seasonal planting for a home vegetable garden. Not for software tasks.",
+ "version": "1",
+ "path": "garden-planning",
+ "sha256": "fceb27674af1a6cc85f0842f0a68d167687ab18a67e5b6c981198946d73c2043",
+ "source": "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final/source/marketplace/v1"
+}

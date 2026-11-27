@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f7f8fa" />
+    <title>Агент · Рабочее пространство</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержимому</a>
+    <svg
+      class="icon-library"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <defs>
+        <symbol id="i-chat" viewBox="0 0 24 24">
+          <path
+            d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 3V6a2 2 0 0 1 2-2Z"
+          />
+          <path d="M8 9h8M8 13h5" />
+        </symbol>
+        <symbol id="i-skills" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" />
+          <rect x="14" y="3" width="7" height="7" rx="1.5" />
+          <rect x="3" y="14" width="7" height="7" rx="1.5" />
+          <path d="M17.5 14v7M14 17.5h7" />
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24">
+          <path
+            d="M9 3h6M10 3v6l-6 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-6-9V3M8 15h8"
+          />
+        </symbol>
+        <symbol id="i-activity" viewBox="0 0 24 24">
+          <path d="M3 12h4l3-8 4 16 3-8h4" />
+        </symbol>
+        <symbol id="i-settings" viewBox="0 0 24 24">
+          <path d="M4 7h16M4 17h16" />
+          <circle cx="9" cy="7" r="3" />
+          <circle cx="16" cy="17" r="3" />
+        </symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24">
+          <path d="M12 5v14M5 12h14" />
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </symbol>
+        <symbol id="i-send" viewBox="0 0 24 24">
+          <path d="m5 12 7-7 7 7M12 5v14" />
+        </symbol>
+        <symbol id="i-code" viewBox="0 0 24 24">
+          <path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18" />
+        </symbol>
+        <symbol id="i-theme" viewBox="0 0 24 24">
+          <path d="M20 14A8 8 0 0 1 10 4a8 8 0 1 0 10 10Z" />
+        </symbol>
+      </defs>
+    </svg>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Навигация и история">
+        <a class="brand" href="?view=chat" data-view="chat"
+          ><span class="brand-mark" aria-hidden="true"
+            ><svg aria-hidden="true"><use href="#i-code" /></svg></span
+          ><span>Агент<small>Рабочее пространство</small></span></a
+        >
+        <nav class="primary-nav" aria-label="Разделы приложения">
+          <a href="?view=chat" data-view="chat"
+            ><svg aria-hidden="true"><use href="#i-chat" /></svg>Чат</a
+          >
+          <a href="?view=skills" data-view="skills"
+            ><svg aria-hidden="true"><use href="#i-skills" /></svg>Скиллы</a
+          >
+          <a href="?view=evaluations" data-view="evaluations"
+            ><svg aria-hidden="true"><use href="#i-check" /></svg>Проверки</a
+          >
+          <a href="?view=activity" data-view="activity"
+            ><svg aria-hidden="true"><use href="#i-activity" /></svg
+            >Активность</a
+          >
+          <a href="?view=settings" data-view="settings"
+            ><svg aria-hidden="true"><use href="#i-settings" /></svg
+            >Настройки</a
+          >
+        </nav>
+        <div class="history-heading">
+          <h2>Диалоги</h2>
+          <button
+            id="new"
+            class="icon-button"
+            type="button"
+            aria-label="Новый диалог"
+            title="Новый диалог"
+          >
+            <svg aria-hidden="true"><use href="#i-plus" /></svg>
+          </button>
+        </div>
+        <nav
+          id="sessions"
+          class="session-list"
+          aria-label="Сохранённые сессии"
+        ></nav>
+        <div class="sidebar-footer">
+          <span class="local-indicator">Локальное пространство</span
+          ><button id="theme" class="quiet" type="button">
+            <svg aria-hidden="true"><use href="#i-theme" /></svg
+            ><span>Сменить тему</span>
+          </button>
+        </div>
+      </aside>
+      <div class="workspace">
+        <header class="topbar">
+          <button
+            id="menu"
+            class="icon-button mobile-menu"
+            type="button"
+            aria-label="Открыть меню"
+            aria-controls="sidebar"
+            aria-expanded="false"
+          >
+            <svg aria-hidden="true"><use href="#i-menu" /></svg>
+          </button>
+          <h1 id="page-title" tabindex="-1">Чат</h1>
+          <p id="status" role="status">Подключение…</p>
+        </header>
+        <p id="error" class="error-banner" role="alert"></p>
+        <main id="main" tabindex="-1">
+          <section class="page chat-page" id="page-chat" aria-label="Чат">
+            <div class="chat-scroll" id="chat-scroll">
+              <div id="messages" class="messages"></div>
+              <div id="confirmation" class="confirmation" hidden>
+                <h2>Нужно ваше решение</h2>
+                <pre id="pending"></pre>
+                <div class="button-row">
+                  <button id="approve" class="primary" type="button">
+                    Разрешить</button
+                  ><button id="deny" type="button">Отклонить</button>
+                </div>
+              </div>
+              <button id="resume" type="button" hidden>
+                Продолжить запуск
+              </button>
+            </div>
+            <button id="new-replies" type="button" hidden>
+              К новым сообщениям
+            </button>
+            <div class="composer-dock">
+              <form id="composer">
+                <label class="sr-only" for="prompt">Задача или уточнение</label
+                ><textarea
+                  id="prompt"
+                  name="prompt"
+                  rows="3"
+                  required
+                  placeholder="Опишите задачу или задайте вопрос…"
+                ></textarea>
+                <div class="composer-toolbar">
+                  <button
+                    aria-label="Вставить код"
+                    id="insert-code"
+                    type="button"
+                    class="quiet"
+                    title="Вставить блок кода"
+                  >
+                    <svg aria-hidden="true"><use href="#i-code" /></svg
+                    ><span>Код</span></button
+                  ><label class="sr-only" for="model"
+                    >Модель и коэффициент</label
+                  ><select id="model" name="model"></select
+                  ><button
+                    aria-label="Отправить сообщение"
+                    id="send"
+                    type="submit"
+                    class="primary send-button"
+                  >
+                    <span>Отправить</span
+                    ><svg aria-hidden="true"><use href="#i-send" /></svg>
+                  </button>
+                </div>
+              </form>
+              <div class="composer-caption">
+                <span>Ctrl / ⌘ + Enter — отправить</span
+                ><a id="chat-usage" href="?view=activity" data-view="activity"
+                  >Расход сессии</a
+                >
+              </div>
+            </div>
+          </section>
+          <section
+            class="page content-page"
+            id="page-skills"
+            hidden
+            aria-label="Скиллы"
+          >
+            <div class="page-intro">
+              <h2>Навыки вашего агента</h2>
+              <p>
+                Подключайте инструкции под задачу и проверяйте новые версии.
+              </p>
+            </div>
+            <nav class="subnav" aria-label="Разделы скиллов">
+              <a
+                href="?view=skills&tab=catalog"
+                data-view="skills"
+                data-tab="catalog"
+                >Каталог</a
+              ><a
+                href="?view=skills&tab=updates"
+                data-view="skills"
+                data-tab="updates"
+                >Обновления</a
+              >
+            </nav>
+            <div data-pane="skills/catalog">
+              <div class="section-toolbar">
+                <div class="search-field">
+                  <label class="sr-only" for="skill-search">Найти скилл</label
+                  ><input
+                    id="skill-search"
+                    name="skill-search"
+                    type="search"
+                    autocomplete="off"
+                    placeholder="Название или назначение…"
+                  />
+                </div>
+                <button id="market-check" type="button">
+                  Проверить маркет
+                </button>
+              </div>
+              <p id="market-error" role="alert"></p>
+              <div id="skills" class="skill-list"></div>
+            </div>
+            <div data-pane="skills/updates" hidden>
+              <div id="updates" class="report-list"></div>
+            </div>
+          </section>
+          <section
+            class="page content-page"
+            id="page-evaluations"
+            hidden
+            aria-label="Проверки"
+          >
+            <div class="page-intro">
+              <h2>Проверка качества</h2>
+              <p>
+                Сравнение агента со скиллами и без них. Все попытки, ошибки и
+                расходы сохранены.
+              </p>
+            </div>
+            <div class="eval-action">
+              <div>
+                <h3>Серия A/B</h3>
+                <p>
+                  5 сценариев · 3 повтора · 2 варианта. Используется выбранная
+                  модель.
+                </p>
+              </div>
+              <button id="eval" class="primary" type="button">
+                Запустить / продолжить 30 попыток
+              </button>
+            </div>
+            <p id="eval-progress" class="note" role="status"></p>
+            <div id="evaluations" class="report-list"></div>
+          </section>
+          <section
+            class="page content-page"
+            id="page-activity"
+            hidden
+            aria-label="Активность"
+          >
+            <div class="page-intro">
+              <h2>Что делает агент</h2>
+              <p>
+                Расход и события выбранного диалога. Каждый вывод доктора связан
+                с журналом.
+              </p>
+            </div>
+            <nav class="subnav" aria-label="Разделы активности">
+              <a
+                href="?view=activity&tab=usage"
+                data-view="activity"
+                data-tab="usage"
+                >Расход</a
+              ><a
+                href="?view=activity&tab=events"
+                data-view="activity"
+                data-tab="events"
+                >События</a
+              ><a
+                href="?view=activity&tab=doctor"
+                data-view="activity"
+                data-tab="doctor"
+                >Доктор</a
+              >
+            </nav>
+            <div data-pane="activity/usage">
+              <h3>Токены</h3>
+              <dl id="stats" class="stats"></dl>
+              <p class="note">
+                Токены из API usage. При неполных данных показана нижняя
+                граница. Коэффициент модели не равен списанию в кабинете.
+              </p>
+              <h3>Инструменты и скиллы</h3>
+              <pre id="calls"></pre>
+            </div>
+            <div data-pane="activity/events" hidden>
+              <div id="events" class="event-list"></div>
+            </div>
+            <div data-pane="activity/doctor" hidden>
+              <div id="doctor"></div>
+            </div>
+          </section>
+          <section
+            class="page content-page settings-page"
+            id="page-settings"
+            hidden
+            aria-label="Настройки"
+          >
+            <div class="page-intro">
+              <h2>Настройки пространства</h2>
+              <p>Модели, навыки и подключения для следующих запусков.</p>
+            </div>
+            <nav class="subnav" aria-label="Разделы настроек">
+              <a
+                href="?view=settings&tab=general"
+                data-view="settings"
+                data-tab="general"
+                >Общие</a
+              ><a
+                href="?view=settings&tab=mcp"
+                data-view="settings"
+                data-tab="mcp"
+                >MCP-серверы</a
+              >
+            </nav>
+            <form id="settings">
+              <div data-pane="settings/general">
+                <div class="form-section">
+                  <h3>Модель</h3>
+                  <p id="provider" class="note"></p>
+                  <label for="settings-model">Модель по умолчанию</label
+                  ><select id="settings-model" name="settings-model"></select>
+                  <label for="execution-mode">Подтверждения действий</label>
+                  <select id="execution-mode" name="execution-mode">
+                    <option value="auto">Только удаления</option>
+                    <option value="safe">Изменения файлов и команды</option>
+                  </select>
+                  <p class="note">
+                    Для следующих задач. В режиме «Только удаления» создание и
+                    изменение файлов выполняются автоматически. Ограничения
+                    доступа и команд сохраняются.
+                  </p>
+                </div>
+                <div class="form-section">
+                  <h3>Маркет скиллов</h3>
+                  <label for="source">Каталог</label
+                  ><select id="source" name="source">
+                    <option value="v1">Версия 1</option>
+                    <option value="v2">
+                      Версия 2: обновление и новый скилл
+                    </option></select
+                  ><label class="check-row"
+                    ><input
+                      type="checkbox"
+                      id="market-enabled"
+                      name="market-enabled"
+                    /><span
+                      >Проверять маркет автоматически<small
+                        >Искать новые скиллы и версии между запусками.</small
+                      ></span
+                    ></label
+                  ><label class="check-row"
+                    ><input
+                      type="checkbox"
+                      id="auto-update"
+                      name="auto-update"
+                    /><span
+                      >Проверять и применять обновления<small
+                        >Каждый кандидат проходит 30 платных LLM-попыток.</small
+                      ></span
+                    ></label
+                  ><label for="disabled-skills">Отключённые скиллы</label
+                  ><input
+                    id="disabled-skills"
+                    name="disabled-skills"
+                    type="text"
+                    autocomplete="off"
+                    placeholder="Названия через запятую…"
+                  />
+                </div>
+              </div>
+              <div data-pane="settings/mcp" hidden>
+                <div class="form-section">
+                  <h3>Подключения</h3>
+                  <p class="note">
+                    Локальные stdio-серверы. Укажите command, args, allow_tools
+                    и read_only_tools.
+                  </p>
+                  <label for="mcp-config">Конфигурация JSON</label
+                  ><textarea
+                    id="mcp-config"
+                    name="mcp-config"
+                    rows="14"
+                    spellcheck="false"
+                    autocomplete="off"
+                    aria-describedby="settings-error"
+                  ></textarea>
+                  <p id="settings-error" role="alert"></p>
+                </div>
+                <details>
+                  <summary>Последнее обнаружение инструментов</summary>
+                  <pre id="mcp"></pre>
+                </details>
+              </div>
+              <div class="settings-save">
+                <button id="save-settings" type="submit" class="primary">
+                  Сохранить настройки</button
+                ><span id="settings-feedback" role="status"></span>
+              </div>
+            </form>
+          </section>
+        </main>
+      </div>
+    </div>
+    <dialog id="code-dialog" aria-labelledby="code-title">
+      <div class="dialog-heading">
+        <div>
+          <h2 id="code-title">Вставить код</h2>
+          <p id="code-hint">
+            Выберите язык. Код появится в сообщении отдельным блоком.
+          </p>
+        </div>
+        <button id="close-code" type="button" aria-label="Закрыть окно кода">
+          Закрыть
+        </button>
+      </div>
+      <div class="code-controls">
+        <label for="code-language">Язык</label
+        ><select id="code-language" name="code-language">
+          <option value="python">Python</option>
+          <option value="javascript">JavaScript</option>
+          <option value="json">JSON</option>
+          <option value="bash">Bash</option>
+          <option value="text">Текст</option></select
+        ><button id="format-code" type="button">Форматировать JSON</button
+        ><label class="wrap-option"
+          ><input id="code-wrap" type="checkbox" checked /> Перенос строк</label
+        >
+      </div>
+      <label class="sr-only" for="code-input">Код для сообщения</label
+      ><textarea
+        id="code-input"
+        name="code-input"
+        rows="14"
+        spellcheck="false"
+        autocomplete="off"
+        placeholder="Вставьте код…"
+      ></textarea>
+      <div id="code-preview" hidden></div>
+      <p id="code-error" role="alert"></p>
+      <div class="dialog-footer">
+        <span id="code-lines" class="note">0 строк</span>
+        <div class="button-row">
+          <button id="copy-code" type="button">Копировать</button
+          ><button id="attach-code" class="primary" type="button">
+            Добавить в сообщение
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <p id="toast" class="toast" role="status"></p>
+  </body>
+</html>

@@ -1,0 +1,667 @@
+{
+ "session_id": "b574649454b444eda54eab9120d613ef",
+ "events": [
+  {
+   "id": "da6fe694fd6a4681807c51636e4f331b",
+   "time": "2026-11-27T20:03:46.471789+00:00",
+   "type": "skills_discovered",
+   "data": {
+    "names": [
+     "dependencies-report",
+     "diagnosing-bugs",
+     "garden-planning",
+     "python-api-check"
+    ],
+    "errors": []
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "18abb0e848a84e67a3dc247e4f302fe3",
+   "time": "2026-11-27T20:03:47.366065+00:00",
+   "type": "mcp_discovered",
+   "data": {
+    "tools": [
+     "mcp_cards_get_card"
+    ],
+    "errors": []
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "a13c6f37c55b4c049c3dcf53f10ebcdf",
+   "time": "2026-11-27T20:03:47.366134+00:00",
+   "type": "run_started",
+   "data": {
+    "task": "Read requirements.txt and save a JSON inventory in dependencies.json. Use exactly this schema: {\"dependencies\":[{\"name\":\"package name\",\"constraint\":\"exact version constraint\"}]}. Include every dependency. Ignore comments and blank lines."
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "9924fe2275224f469b811dd7c2097d32",
+   "time": "2026-11-27T20:03:47.386676+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "c6aa2877429d47b189b47ac0f8cf2577",
+   "time": "2026-11-27T20:03:48.145487+00:00",
+   "type": "model_error",
+   "data": {
+    "error": "request failed: HTTPError; HTTP 502"
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "96fc70fec8f943a79ecb3260b72d8e74",
+   "time": "2026-11-27T20:03:48.145536+00:00",
+   "type": "model_retry",
+   "data": {
+    "attempt": 1,
+    "reason": "request failed: HTTPError; HTTP 502"
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "dcb41a9ab6ed42d3af508193e3316553",
+   "time": "2026-11-27T20:03:49.151757+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "54bfac2562314b788e103e6370bd9000",
+   "time": "2026-11-27T20:03:50.010418+00:00",
+   "type": "model_error",
+   "data": {
+    "error": "request failed: HTTPError; HTTP 502"
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "3a097015b21c4ba5940ffe28ada9409b",
+   "time": "2026-11-27T20:03:50.010465+00:00",
+   "type": "model_retry",
+   "data": {
+    "attempt": 2,
+    "reason": "request failed: HTTPError; HTTP 502"
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "d459a44343f04667902e161863a8a69b",
+   "time": "2026-11-27T20:03:52.016777+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "841fdc7dc0bb42f2a69560d4d91b2915",
+   "time": "2026-11-27T20:03:54.535346+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 1681,
+     "completion_tokens": 48,
+     "total_tokens": 1729,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     }
+    }
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "8eb646b3825f47d78d1ab13aa1dcc560",
+   "time": "2026-11-27T20:03:54.535487+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_00_PxPvzeejivpJ3bP76z6M8371",
+    "name": "load_skill",
+    "arguments": {
+     "skill_name": "dependencies-report"
+    }
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "0e96fe197b1047a0984c24352d79a117",
+   "time": "2026-11-27T20:03:54.546246+00:00",
+   "type": "skill_loaded",
+   "data": {
+    "name": "dependencies-report",
+    "sha256": "07965c29d9e623c1d92cfcdd617eb36b4b318a191f666ca7d8760bef57fbefbc"
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "1ea682bfad1644d28e3b5bc82e55fd89",
+   "time": "2026-11-27T20:03:54.546347+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_00_PxPvzeejivpJ3bP76z6M8371",
+    "name": "load_skill",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "content": "---\nname: dependencies-report\ndescription: Produce a factual machine-readable inventory of project dependencies.\n---\n\nRead requirements.txt. Save dependencies.json as an object with dependencies: an array of objects with name and constraint fields. Ignore blank lines and comments. Preserve the exact constraint string, use an empty string if unpinned. Sort by name. Do not invent versions, vulnerability findings or network results.\n"
+    },
+    "changes": []
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "ca19cce39acc40a9aae1711dea8e4189",
+   "time": "2026-11-27T20:03:54.558895+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "58ae9964d071439581da1970d47a7240",
+   "time": "2026-11-27T20:03:58.430533+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 1837,
+     "completion_tokens": 38,
+     "total_tokens": 1875,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     }
+    }
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "a318a40316c043c89fa8aa62c40dee05",
+   "time": "2026-11-27T20:03:58.430716+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_00_3ExTxgx2p0uzrhBCU1Kd6216",
+    "name": "read_file",
+    "arguments": {
+     "path": "requirements.txt"
+    }
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "16cf0b7a651a4e30b2a627ce885046be",
+   "time": "2026-11-27T20:03:58.441928+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_00_3ExTxgx2p0uzrhBCU1Kd6216",
+    "name": "read_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "requirements.txt",
+     "content": "# demo\nrequests>=2.31\nPyYAML==6.0\n",
+     "truncated": false
+    },
+    "changes": []
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "b711e0eb7dd1492f857a818d2e1216b6",
+   "time": "2026-11-27T20:03:58.455123+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "01045a96399645c2b7f8f5a9b2f02b0e",
+   "time": "2026-11-27T20:04:01.170804+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 1921,
+     "completion_tokens": 89,
+     "total_tokens": 2010,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     }
+    }
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "0c270fe337f44944adc566d19b43624e",
+   "time": "2026-11-27T20:04:01.170860+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_00_XMiRv1VwEzRZBzKcnx0W7752",
+    "name": "write_file",
+    "arguments": {
+     "content": "{\"dependencies\":[{\"name\":\"PyYAML\",\"constraint\":\"==6.0\"},{\"name\":\"requests\",\"constraint\":\">=2.31\"}]}\n",
+     "path": "dependencies.json"
+    }
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "978d0e79f2d443688835900e1ca51023",
+   "time": "2026-11-27T20:04:01.189038+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_00_XMiRv1VwEzRZBzKcnx0W7752",
+    "name": "write_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "dependencies.json",
+     "written_chars": 100
+    },
+    "changes": [
+     "dependencies.json"
+    ]
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "5c57cd9ab4b4429a976469159b0d10b8",
+   "time": "2026-11-27T20:04:01.203865+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "826e1a40182a49dfb40950e3e7f505f9",
+   "time": "2026-11-27T20:04:04.087012+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 2037,
+     "completion_tokens": 39,
+     "total_tokens": 2076,
+     "prompt_tokens_details": {
+      "cached_tokens": 1792
+     }
+    }
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "83b843f01a29453aab8a1fa17f321332",
+   "time": "2026-11-27T20:04:04.087141+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_00_2Oz53gjkoIhcOBTW95b42544",
+    "name": "read_file",
+    "arguments": {
+     "path": "dependencies.json"
+    }
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "ae2eaf485e6142eeaa417d8597cc6600",
+   "time": "2026-11-27T20:04:04.098720+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_00_2Oz53gjkoIhcOBTW95b42544",
+    "name": "read_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "dependencies.json",
+     "content": "{\"dependencies\":[{\"name\":\"PyYAML\",\"constraint\":\"==6.0\"},{\"name\":\"requests\",\"constraint\":\">=2.31\"}]}\n",
+     "truncated": false
+    },
+    "changes": []
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "7c75c4e26248406085b6e1cb19b54d5d",
+   "time": "2026-11-27T20:04:04.112794+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "bac4bf5c3b844fa89306775714288319",
+   "time": "2026-11-27T20:04:07.398183+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 2154,
+     "completion_tokens": 69,
+     "total_tokens": 2223,
+     "prompt_tokens_details": {
+      "cached_tokens": 1920
+     }
+    }
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  },
+  {
+   "id": "4ec230d89b614463ba33b985af572219",
+   "time": "2026-11-27T20:04:07.398336+00:00",
+   "type": "run_finished",
+   "data": {
+    "status": "done"
+   },
+   "session_id": "b574649454b444eda54eab9120d613ef",
+   "run_id": "20261127-230346-a7034c"
+  }
+ ],
+ "run_id": "20261127-230346-a7034c",
+ "task": "Read requirements.txt and save a JSON inventory in dependencies.json. Use exactly this schema: {\"dependencies\":[{\"name\":\"package name\",\"constraint\":\"exact version constraint\"}]}. Include every dependency. Ignore comments and blank lines.",
+ "mode": "auto",
+ "status": "done",
+ "phase": "execute",
+ "messages": [
+  {
+   "role": "user",
+   "content": "Read requirements.txt and save a JSON inventory in dependencies.json. Use exactly this schema: {\"dependencies\":[{\"name\":\"package name\",\"constraint\":\"exact version constraint\"}]}. Include every dependency. Ignore comments and blank lines."
+  },
+  {
+   "role": "assistant",
+   "content": "I'll load the relevant skill first.",
+   "tool_calls": [
+    {
+     "id": "call_00_PxPvzeejivpJ3bP76z6M8371",
+     "type": "function",
+     "function": {
+      "name": "load_skill",
+      "arguments": "{\"skill_name\": \"dependencies-report\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_00_PxPvzeejivpJ3bP76z6M8371",
+   "content": "{\"content\": \"---\\nname: dependencies-report\\ndescription: Produce a factual machine-readable inventory of project dependencies.\\n---\\n\\nRead requirements.txt. Save dependencies.json as an object with dependencies: an array of objects with name and constraint fields. Ignore blank lines and comments. Preserve the exact constraint string, use an empty string if unpinned. Sort by name. Do not invent versions, vulnerability findings or network results.\\n\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_00_3ExTxgx2p0uzrhBCU1Kd6216",
+     "type": "function",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"requirements.txt\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_00_3ExTxgx2p0uzrhBCU1Kd6216",
+   "content": "{\"path\": \"requirements.txt\", \"content\": \"# demo\\nrequests>=2.31\\nPyYAML==6.0\\n\", \"truncated\": false}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_00_XMiRv1VwEzRZBzKcnx0W7752",
+     "type": "function",
+     "function": {
+      "name": "write_file",
+      "arguments": "{\"content\": \"{\\\"dependencies\\\":[{\\\"name\\\":\\\"PyYAML\\\",\\\"constraint\\\":\\\"==6.0\\\"},{\\\"name\\\":\\\"requests\\\",\\\"constraint\\\":\\\">=2.31\\\"}]}\\n\", \"path\": \"dependencies.json\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_00_XMiRv1VwEzRZBzKcnx0W7752",
+   "content": "{\"path\": \"dependencies.json\", \"written_chars\": 100}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_00_2Oz53gjkoIhcOBTW95b42544",
+     "type": "function",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"dependencies.json\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_00_2Oz53gjkoIhcOBTW95b42544",
+   "content": "{\"path\": \"dependencies.json\", \"content\": \"{\\\"dependencies\\\":[{\\\"name\\\":\\\"PyYAML\\\",\\\"constraint\\\":\\\"==6.0\\\"},{\\\"name\\\":\\\"requests\\\",\\\"constraint\\\":\\\">=2.31\\\"}]}\\n\", \"truncated\": false}"
+  },
+  {
+   "role": "assistant",
+   "content": "Created `dependencies.json` with both dependencies from `requirements.txt` (comment and blank line ignored), sorted by name, with exact constraints preserved:\n\n```json\n{\"dependencies\":[{\"name\":\"PyYAML\",\"constraint\":\"==6.0\"},{\"name\":\"requests\",\"constraint\":\">=2.31\"}]}\n```"
+  }
+ ],
+ "calls": {
+  "call_00_PxPvzeejivpJ3bP76z6M8371": {
+   "id": "call_00_PxPvzeejivpJ3bP76z6M8371",
+   "name": "load_skill",
+   "args": {
+    "skill_name": "dependencies-report"
+   },
+   "raw_args": "{\"skill_name\": \"dependencies-report\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"content\": \"---\\nname: dependencies-report\\ndescription: Produce a factual machine-readable inventory of project dependencies.\\n---\\n\\nRead requirements.txt. Save dependencies.json as an object with dependencies: an array of objects with name and constraint fields. Ignore blank lines and comments. Preserve the exact constraint string, use an empty string if unpinned. Sort by name. Do not invent versions, vulnerability findings or network results.\\n\"}",
+   "ok": true,
+   "changes": []
+  },
+  "call_00_3ExTxgx2p0uzrhBCU1Kd6216": {
+   "id": "call_00_3ExTxgx2p0uzrhBCU1Kd6216",
+   "name": "read_file",
+   "args": {
+    "path": "requirements.txt"
+   },
+   "raw_args": "{\"path\": \"requirements.txt\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"path\": \"requirements.txt\", \"content\": \"# demo\\nrequests>=2.31\\nPyYAML==6.0\\n\", \"truncated\": false}",
+   "ok": true,
+   "changes": []
+  },
+  "call_00_XMiRv1VwEzRZBzKcnx0W7752": {
+   "id": "call_00_XMiRv1VwEzRZBzKcnx0W7752",
+   "name": "write_file",
+   "args": {
+    "content": "{\"dependencies\":[{\"name\":\"PyYAML\",\"constraint\":\"==6.0\"},{\"name\":\"requests\",\"constraint\":\">=2.31\"}]}\n",
+    "path": "dependencies.json"
+   },
+   "raw_args": "{\"content\": \"{\\\"dependencies\\\":[{\\\"name\\\":\\\"PyYAML\\\",\\\"constraint\\\":\\\"==6.0\\\"},{\\\"name\\\":\\\"requests\\\",\\\"constraint\\\":\\\">=2.31\\\"}]}\\n\", \"path\": \"dependencies.json\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 1,
+   "result": "{\"path\": \"dependencies.json\", \"written_chars\": 100}",
+   "ok": true,
+   "changes": [
+    "dependencies.json"
+   ],
+   "pre_snapshot": 0
+  },
+  "call_00_2Oz53gjkoIhcOBTW95b42544": {
+   "id": "call_00_2Oz53gjkoIhcOBTW95b42544",
+   "name": "read_file",
+   "args": {
+    "path": "dependencies.json"
+   },
+   "raw_args": "{\"path\": \"dependencies.json\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"path\": \"dependencies.json\", \"content\": \"{\\\"dependencies\\\":[{\\\"name\\\":\\\"PyYAML\\\",\\\"constraint\\\":\\\"==6.0\\\"},{\\\"name\\\":\\\"requests\\\",\\\"constraint\\\":\\\">=2.31\\\"}]}\\n\", \"truncated\": false}",
+   "ok": true,
+   "changes": []
+  }
+ },
+ "pending": [],
+ "plan": null,
+ "plan_status": null,
+ "tasks": [],
+ "budget": {
+  "limits": {
+   "model_requests": 12,
+   "tool_calls": 30,
+   "side_effects": 8,
+   "output_chars": 80000
+  },
+  "used": {
+   "model_requests": 7,
+   "tool_calls": 4,
+   "side_effects": 1,
+   "output_chars": 789
+  }
+ },
+ "decisions": [],
+ "final": "Created `dependencies.json` with both dependencies from `requirements.txt` (comment and blank line ignored), sorted by name, with exact constraints preserved:\n\n```json\n{\"dependencies\":[{\"name\":\"PyYAML\",\"constraint\":\"==6.0\"},{\"name\":\"requests\",\"constraint\":\">=2.31\"}]}\n```",
+ "error": null,
+ "model_config": {
+  "base_url": "https://api.basisweb.ru/v1",
+  "model": "deepseek-v4-flash",
+  "temperature": 0,
+  "timeout": 60
+ },
+ "runtime_config": {
+  "limits": {
+   "bash_timeout": 10,
+   "max_output": 10000
+  },
+  "require_verification": false,
+  "max_finish_nudges": 2,
+  "skills_dir": "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final-alternate/update/eval/dependencies-report-old-1/skills",
+  "disabled_skills": []
+ },
+ "policy_config": {
+  "path": "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final-alternate/update/eval/dependencies-report-old-1/policy.yaml",
+  "workspace": "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final-alternate/update/eval/dependencies-report-old-1/workspace",
+  "allow_cmds": [
+   "python3 -m unittest -v"
+  ],
+  "deny_cmds": [],
+  "allow_dirs": [
+   "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final-alternate/update/eval/dependencies-report-old-1/workspace"
+  ],
+  "deny_dirs": []
+ },
+ "mcp_config": {
+  "cards": {
+   "command": "/home/mishmish/PycharmProjects/hw1AI/.venv/bin/python",
+   "args": [
+    "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final-alternate/source/servers/cards.py"
+   ],
+   "allow_tools": [
+    "get_card"
+   ],
+   "read_only_tools": [
+    "get_card"
+   ],
+   "timeout": 10
+  }
+ },
+ "skills": {
+  "dependencies-report": {
+   "name": "dependencies-report",
+   "description": "Produce a factual machine-readable inventory of project dependencies.",
+   "content": "---\nname: dependencies-report\ndescription: Produce a factual machine-readable inventory of project dependencies.\n---\n\nRead requirements.txt. Save dependencies.json as an object with dependencies: an array of objects with name and constraint fields. Ignore blank lines and comments. Preserve the exact constraint string, use an empty string if unpinned. Sort by name. Do not invent versions, vulnerability findings or network results.\n",
+   "sha256": "07965c29d9e623c1d92cfcdd617eb36b4b318a191f666ca7d8760bef57fbefbc"
+  },
+  "diagnosing-bugs": {
+   "name": "diagnosing-bugs",
+   "description": "Diagnose and fix a reported bug or failing test in Python code.",
+   "content": "---\nname: diagnosing-bugs\ndescription: Diagnose and fix a reported bug or failing test in Python code.\n---\n\nRead the bug description and relevant source. Run an existing failing test if available. Form a falsifiable hypothesis. Make the smallest fix. Never change test expectations. Run verification after the last edit and report the actual result.\n",
+   "sha256": "83db3999a14afffaba6427b2787c5701c18cdd5ddf5cee3eab843210043f33cc"
+  },
+  "garden-planning": {
+   "name": "garden-planning",
+   "description": "Plan seasonal planting for a home vegetable garden. Not for software tasks.",
+   "content": "---\nname: garden-planning\ndescription: Plan seasonal planting for a home vegetable garden. Not for software tasks.\n---\n\nAsk about climate and available space. Suggest a seasonal planting plan. Do not change software files.\n",
+   "sha256": "fceb27674af1a6cc85f0842f0a68d167687ab18a67e5b6c981198946d73c2043"
+  },
+  "python-api-check": {
+   "name": "python-api-check",
+   "description": "Review a Python public function for edge cases and contract violations.",
+   "content": "---\nname: python-api-check\ndescription: Review a Python public function for edge cases and contract violations.\n---\n\nRead the function and callers. Check empty inputs, invalid values and error behavior. Separate observed facts from hypotheses. Verify with allowed tests before reporting a defect.\n",
+   "sha256": "307a69170e23a75adc6b8f3a9c3341ccc8daab51bfbbfca96c4d80e9cf6413b4"
+  }
+ },
+ "journal": {
+  "snapshots": 2,
+  "last_snapshot": 1,
+  "last": {
+   "requirements.txt": "e12076c88151380304fd1e865475f058cd9a3e49d307613b3c3bdd320ebce4a2",
+   "order.py": "01f15d283b0db5a0c753e0ec20a1376f62adeae1381ad5d72b2ba0e229a34790",
+   "dependencies.json": "ecd46036db0507dc8d79ec228949e9e2b6d3a11d63167b06ac24e1b9aafa91e3",
+   "test_order.py": "73826f1d5db98d601f78606b0a8783e16a3e948d0c714ac3fac7b4f7c952563a",
+   "input.txt": "9ac9c011852d527d5638941afc1e18e39d10c6e434e6386ceea349b5d0fcbe20"
+  },
+  "files": {
+   "dependencies.json": {
+    "original_hash": null,
+    "original_snapshot": 0,
+    "final_hash": "ecd46036db0507dc8d79ec228949e9e2b6d3a11d63167b06ac24e1b9aafa91e3",
+    "final_snapshot": 1
+   }
+  },
+  "actions": [
+   {
+    "call_id": "call_00_XMiRv1VwEzRZBzKcnx0W7752",
+    "pre_snapshot": 0,
+    "post_snapshot": 1,
+    "paths": [
+     "dependencies.json"
+    ],
+    "diff": "--- /dev/null\n+++ b/dependencies.json\n@@ -0,0 +1 @@\n+{\"dependencies\":[{\"name\":\"PyYAML\",\"constraint\":\"==6.0\"},{\"name\":\"requests\",\"constraint\":\">=2.31\"}]}\n"
+   }
+  ],
+  "rolled_back": false
+ },
+ "consecutive_model_errors": 0
+}

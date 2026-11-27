@@ -1,0 +1,5 @@
+{
+  "http": 502,
+  "error_body": "{\"error\":{\"code\":\"source_temporarily_unavailable\",\"type\":\"upstream_error\",\"message\":\"Источник модели временно недоступен. Запрос не подтверждён и токены не списаны. Повторите позже; автоматического повтора не было.\"},\"request_id\":\"2efc0212-272f-4bf7-9e5d-7e2a266ce4d5\"}",
+  "usage": null
+}

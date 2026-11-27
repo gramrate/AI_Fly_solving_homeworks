@@ -1,0 +1,84 @@
+[
+  {
+    "experiment": "final",
+    "series": "ab",
+    "case": "bug-from-mcp",
+    "variant": "B",
+    "trial": 2,
+    "status": "budget_exhausted",
+    "error": "model_requests limit reached",
+    "provider_errors": [
+      "request failed: HTTPError; HTTP 502",
+      "request failed: HTTPError; HTTP 502",
+      "request failed: HTTPError; HTTP 502",
+      "request failed: HTTPError; HTTP 502",
+      "request failed: HTTPError; HTTP 502"
+    ],
+    "workspace_assertions_pass": true,
+    "requests": 12
+  },
+  {
+    "experiment": "final",
+    "series": "update/eval",
+    "case": "bug-from-mcp",
+    "variant": "new",
+    "trial": 3,
+    "status": "budget_exhausted",
+    "error": "model_requests limit reached",
+    "provider_errors": [
+      "request failed: HTTPError; HTTP 502",
+      "request failed: HTTPError; HTTP 502"
+    ],
+    "workspace_assertions_pass": true,
+    "requests": 12
+  },
+  {
+    "experiment": "final-alternate",
+    "series": "ab",
+    "case": "bug-from-mcp",
+    "variant": "B",
+    "trial": 1,
+    "status": "failed",
+    "error": "Model request failed; see events",
+    "provider_errors": [
+      "request failed: HTTPError; HTTP 502",
+      "request failed: HTTPError; HTTP 502",
+      "request failed: HTTPError; HTTP 502"
+    ],
+    "workspace_assertions_pass": false,
+    "requests": 6
+  },
+  {
+    "experiment": "final-alternate",
+    "series": "update/eval",
+    "case": "bug-from-mcp",
+    "variant": "old",
+    "trial": 1,
+    "status": "budget_exhausted",
+    "error": "model_requests limit reached",
+    "provider_errors": [
+      "request failed: HTTPError; HTTP 502",
+      "request failed: HTTPError; HTTP 502",
+      "request failed: HTTPError; HTTP 502"
+    ],
+    "workspace_assertions_pass": true,
+    "requests": 12
+  },
+  {
+    "experiment": "final-alternate",
+    "series": "update/eval",
+    "case": "bug-from-mcp",
+    "variant": "new",
+    "trial": 3,
+    "status": "budget_exhausted",
+    "error": "model_requests limit reached",
+    "provider_errors": [
+      "request failed: HTTPError; HTTP 502",
+      "request failed: HTTPError; HTTP 502",
+      "request failed: HTTPError; HTTP 502",
+      "request failed: HTTPError; HTTP 502"
+    ],
+    "workspace_assertions_pass": true,
+    "requests": 12
+  }
+]

@@ -1,0 +1,564 @@
+{
+  "provider": "BasisWeb",
+  "base_url": "https://api.basisweb.ru/v1",
+  "observed_date": "2026-11-27",
+  "source": "Personal workspace: Available models (browser observation; private URL omitted)",
+  "billing_note": "Requests include instructions, history, context and tool output. Output and cache are counted separately. Coefficient depends on model and mode. Actual charges are in provider history. Missing usage is not zero. Media rates include multiplier.",
+  "models": [
+    {
+      "id": "claude-fable-5.2",
+      "kind": "text",
+      "coefficient": 120.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-opus-5-5-uncensored-2",
+      "kind": "text",
+      "coefficient": 40.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-opus-5-5-uncensored",
+      "kind": "text",
+      "coefficient": 40.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "kind": "text",
+      "coefficient": 32.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "glm-5.3-flash-uncensored",
+      "kind": "text",
+      "coefficient": 23.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "gemini-3.1-pro",
+      "kind": "text",
+      "coefficient": 20.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "gpt-6-astra",
+      "kind": "text",
+      "coefficient": 10.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "glm-5.3",
+      "kind": "text",
+      "coefficient": 9.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "kind": "text",
+      "coefficient": 8.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-fable-5.1",
+      "kind": "text",
+      "coefficient": 8.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-fable-5",
+      "kind": "text",
+      "coefficient": 8.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "kind": "text",
+      "coefficient": 8.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "kind": "text",
+      "coefficient": 7.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "gpt-6-sol",
+      "kind": "text",
+      "coefficient": 7.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "gpt-5.6-sol",
+      "kind": "text",
+      "coefficient": 7.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "gpt-5.6-terra",
+      "kind": "text",
+      "coefficient": 4.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-opus-5.5",
+      "kind": "text",
+      "coefficient": 4.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-opus-5",
+      "kind": "text",
+      "coefficient": 4.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-opus-4-8",
+      "kind": "text",
+      "coefficient": 4.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-opus-4.7",
+      "kind": "text",
+      "coefficient": 4.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-opus-4.6",
+      "kind": "text",
+      "coefficient": 4.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "gpt-6.1-terra",
+      "kind": "text",
+      "coefficient": 3.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "kind": "text",
+      "coefficient": 2.5,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "kimi-k3",
+      "kind": "text",
+      "coefficient": 2.5,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "qwen3.8-max",
+      "kind": "text",
+      "coefficient": 2.5,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-sonnet-5.5",
+      "kind": "text",
+      "coefficient": 2.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-sonnet-5",
+      "kind": "text",
+      "coefficient": 2.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-sonnet-4-6",
+      "kind": "text",
+      "coefficient": 2.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "glm-5.4",
+      "kind": "text",
+      "coefficient": 2.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "grok-4.7",
+      "kind": "text",
+      "coefficient": 2.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "grok-4.6",
+      "kind": "text",
+      "coefficient": 2.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "grok-4.5",
+      "kind": "text",
+      "coefficient": 2.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-haiku-5.5",
+      "kind": "text",
+      "coefficient": 1.3,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "kimi-k2.8-preview",
+      "kind": "text",
+      "coefficient": 1.2,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "gpt-6-luna",
+      "kind": "text",
+      "coefficient": 1.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "codex-auto-review",
+      "kind": "text",
+      "coefficient": 1.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "mimo-v2.6-flash",
+      "kind": "text",
+      "coefficient": 1.0,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "gpt-5.6-luna",
+      "kind": "text",
+      "coefficient": 0.95,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "kind": "text",
+      "coefficient": 0.9,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "deepseek-v4-pro-0813",
+      "kind": "text",
+      "coefficient": 0.9,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "kind": "text",
+      "coefficient": 0.9,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "qwen3.8-flash",
+      "kind": "text",
+      "coefficient": 0.7,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "mimo-v2.6-pro",
+      "kind": "text",
+      "coefficient": 0.4,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "kind": "text",
+      "coefficient": 0.4,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "glm-5.3-flash",
+      "kind": "text",
+      "coefficient": 0.3,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "deepseek-v4-flash-0731",
+      "kind": "text",
+      "coefficient": 0.3,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "kind": "text",
+      "coefficient": 0.3,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "deepseek-v4.1-flash-1017",
+      "kind": "text",
+      "coefficient": 0.2,
+      "tool_calling_verified": false
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "kind": "text",
+      "coefficient": 0.2,
+      "tool_calling_verified": true,
+      "verified_date": "2026-11-27"
+    },
+    {
+      "id": "gpt-image-2.6-flare",
+      "kind": "media",
+      "billing": {
+        "tokens": 50000,
+        "unit": "image",
+        "minimum": true,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "gpt-image-2.6-sunburst",
+      "kind": "media",
+      "billing": {
+        "tokens": 50000,
+        "unit": "image",
+        "minimum": true,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "gpt-image-2.5-flare",
+      "kind": "media",
+      "billing": {
+        "tokens": 50000,
+        "unit": "image",
+        "minimum": true,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "gpt-image-2.5-sunburst",
+      "kind": "media",
+      "billing": {
+        "tokens": 50000,
+        "unit": "image",
+        "minimum": true,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "gpt-image-2",
+      "kind": "media",
+      "billing": {
+        "tokens": 50000,
+        "unit": "image",
+        "minimum": true,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "flux-3-klein",
+      "kind": "media",
+      "billing": {
+        "tokens": 1500000,
+        "unit": "image",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "qwen-image-3-uncensored",
+      "kind": "media",
+      "billing": {
+        "tokens": 5200000,
+        "unit": "image",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "nano-banana-2",
+      "kind": "media",
+      "billing": {
+        "tokens": 2400000,
+        "unit": "image",
+        "minimum": true,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "seedream-5.0-flash",
+      "kind": "media",
+      "billing": {
+        "tokens": 4500000,
+        "unit": "image",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "gpt-image-2.5-flare-2k",
+      "kind": "media",
+      "billing": {
+        "tokens": 10000000,
+        "unit": "image",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "gpt-image-2.5-flare-4k",
+      "kind": "media",
+      "billing": {
+        "tokens": 10000000,
+        "unit": "image",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "easy-voice-1",
+      "kind": "media",
+      "billing": {
+        "tokens": 10,
+        "unit": "character",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "gpt-4o-transcribe",
+      "kind": "media",
+      "billing": {
+        "tokens": 6000,
+        "unit": "minute",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "kling-video-v3",
+      "kind": "media",
+      "billing": {
+        "tokens": 517000,
+        "unit": "second",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "kling-3.0",
+      "kind": "media",
+      "billing": {
+        "tokens": 38800000,
+        "unit": "second",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "minimax-h3-768p",
+      "kind": "media",
+      "billing": {
+        "tokens": 4100000,
+        "unit": "second",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "minimax-h3-1440p",
+      "kind": "media",
+      "billing": {
+        "tokens": 6200000,
+        "unit": "second",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "seedance-2.5",
+      "kind": "media",
+      "billing": {
+        "tokens": 44900000,
+        "unit": "second",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "seedance-2.0-mini",
+      "kind": "media",
+      "billing": {
+        "tokens": 12300000,
+        "unit": "second",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "seedance-2.0-fast",
+      "kind": "media",
+      "billing": {
+        "tokens": 24500000,
+        "unit": "second",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "grok-imagine-video-1.5",
+      "kind": "media",
+      "billing": {
+        "tokens": 9200000,
+        "unit": "second",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "gemini-omni-fast",
+      "kind": "media",
+      "billing": {
+        "tokens": 32700000,
+        "unit": "request",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "veo-3.1-lite",
+      "kind": "media",
+      "billing": {
+        "tokens": 20500000,
+        "unit": "second",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "viduq3-turbo",
+      "kind": "media",
+      "billing": {
+        "tokens": 24500000,
+        "unit": "second",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "wan-2.7-i2v",
+      "kind": "media",
+      "billing": {
+        "tokens": 24500000,
+        "unit": "second",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    },
+    {
+      "id": "wan-3.0",
+      "kind": "media",
+      "billing": {
+        "tokens": 24500000,
+        "unit": "second",
+        "minimum": false,
+        "includes_coefficient": true
+      }
+    }
+  ]
+}

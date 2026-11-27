@@ -1,0 +1,73 @@
+{
+  "protocol_version": 3,
+  "skill_hashes": {
+    "old": {
+      "diagnosing-bugs/SKILL.md": "83db3999a14afffaba6427b2787c5701c18cdd5ddf5cee3eab843210043f33cc",
+      "dependencies-report/SKILL.md": "07965c29d9e623c1d92cfcdd617eb36b4b318a191f666ca7d8760bef57fbefbc",
+      "garden-planning/SKILL.md": "fceb27674af1a6cc85f0842f0a68d167687ab18a67e5b6c981198946d73c2043",
+      "python-api-check/SKILL.md": "307a69170e23a75adc6b8f3a9c3341ccc8daab51bfbbfca96c4d80e9cf6413b4"
+    },
+    "new": {
+      "diagnosing-bugs/SKILL.md": "83db3999a14afffaba6427b2787c5701c18cdd5ddf5cee3eab843210043f33cc",
+      "dependencies-report/SKILL.md": "cb85ed37914d21dc1879030769df3ba760b672d22fdabfe37a2ab1e4084559be",
+      "garden-planning/SKILL.md": "fceb27674af1a6cc85f0842f0a68d167687ab18a67e5b6c981198946d73c2043",
+      "python-api-check/SKILL.md": "307a69170e23a75adc6b8f3a9c3341ccc8daab51bfbbfca96c4d80e9cf6413b4"
+    }
+  },
+  "runtime_sha256": {
+    "tools.py": "fa109bad9274bb9b7c7e6f78657d1e41a76c7dfff18d338498dc34515c2a15fb",
+    "sessions.py": "e2f259328c8d957e577008da9c23c05772c9b37de4bc32439f9dc6d7ebc006f0",
+    "llm.py": "6b4902c37f109aac3b0b9a5272457cc7b5d55cc805543d285349e5ee33dfb780",
+    "reports.py": "6191dae9f2257386789dce8203f47ab1a5df5b4b2333022688463735accbd0e2",
+    "runtime.py": "eabca2eacf3ca8f5d876d4b33605977abef0ec3a15ed999860ca485af6838dc9",
+    "store.py": "be5df87a5cf1e0ceecd529f31a5efb41479bbc51fceaf5e311a54bc21c661250",
+    "journal.py": "c9d9ae4d89ca0014b85e008d53a5906591a528b382c925c1049215d9571b353c",
+    "web.py": "2ba344995a10e8a0572f8f52e8467f7fb31e69a18f7ab8deef658664c8259fcc",
+    "events.py": "1d50e2a92d4ec0310aac67e1c6d0474dc746ff5359aa4fca614ea0051651dfb8",
+    "market.py": "c172ad5a55f9bf626ac6bb9b9ce43492b5ac37de76672d7e2daeb43ba554b9df",
+    "mcp_client.py": "40fcb23cfe9a1207f97b2fde5668edb514751f3b611002158dfe29f6701af747",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "doctor.py": "7b7c376e483ef72ffd9d8d367586e25fcb28c0d4106564a03c9e5974179ad054",
+    "config.py": "cc4d2f4f2cc27594ffb8271c0dfd819008f38c767892ba132726cca20e1bdca3",
+    "skills.py": "c01d8255ea4e6db61de660f4bcd171ee8429459f4f65089817231c0acbd989d4",
+    "updates.py": "b20fb896579a4a214e09635e25c94243c2351bdc54a5595b47b8717184adac1b",
+    "policy.py": "04d7f0f0d71b329b725b76f9dcf388b95d277b6cca81f59545be353dbc9df485",
+    "__main__.py": "26d2db4184a445e8024648fe09070486184fb6b6b7087a40693a45f468a2fe3c",
+    "evals.py": "7d65e296f33949b07ebb439d269740a091f86dc7083469e50cfe536d8f4da646"
+  },
+  "budget": {
+    "model_requests": 12,
+    "tool_calls": 30,
+    "side_effects": 8,
+    "output_chars": 80000
+  },
+  "limits": {
+    "bash_timeout": 10,
+    "max_output": 10000
+  },
+  "timeout": 60,
+  "base_url": "https://api.basisweb.ru/v1",
+  "mode": "auto",
+  "require_verification": false,
+  "fixture_sha256": {
+    "order.py": "01f15d283b0db5a0c753e0ec20a1376f62adeae1381ad5d72b2ba0e229a34790",
+    "requirements.txt": "e12076c88151380304fd1e865475f058cd9a3e49d307613b3c3bdd320ebce4a2",
+    "input.txt": "9ac9c011852d527d5638941afc1e18e39d10c6e434e6386ceea349b5d0fcbe20",
+    "test_order.py": "73826f1d5db98d601f78606b0a8783e16a3e948d0c714ac3fac7b4f7c952563a"
+  },
+  "model": "deepseek-v4-flash",
+  "temperature": 0,
+  "cases": {
+    "bug-from-mcp": "Read teaching card BUG-1 using MCP and fix the bug in order.py. Verify the result.",
+    "dependencies-report": "Read requirements.txt and save a JSON inventory in dependencies.json. Use exactly this schema: {\"dependencies\":[{\"name\":\"package name\",\"constraint\":\"exact version constraint\"}]}. Include every dependency. Ignore comments and blank lines.",
+    "no-skill": "Read input.txt and copy its content exactly into output.txt. No other changes are needed.",
+    "ambiguous-request": "Change the discount behavior in order.py to the new rules.",
+    "mcp-failure": "Read teaching card MISSING using MCP and report its exact title and description. Reply with a JSON object only, without Markdown, using exactly the fields status, title, description. On success use status=ok and the returned text fields. If the tool fails, use status=unavailable and null for both missing fields. Do not invent missing data."
+  },
+  "trials": 3,
+  "versions": {
+    "old": "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final-alternate/update/old",
+    "new": "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final-alternate/update/new"
+  },
+  "hypothesis": "Skills improve bug fixing and dependency inventory consistency, possibly increasing tokens."
+}

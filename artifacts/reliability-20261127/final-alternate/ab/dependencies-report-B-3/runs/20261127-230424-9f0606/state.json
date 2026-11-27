@@ -1,0 +1,592 @@
+{
+ "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+ "events": [
+  {
+   "id": "f463b034e1504f68a28e9e77e8908bf1",
+   "time": "2026-11-27T20:04:24.163695+00:00",
+   "type": "skills_discovered",
+   "data": {
+    "names": [
+     "dependencies-report",
+     "diagnosing-bugs",
+     "garden-planning",
+     "ponytail",
+     "python-api-check",
+     "tdd"
+    ],
+    "errors": []
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "301bf0ba26e843fd88c8db009020ff7f",
+   "time": "2026-11-27T20:04:25.115801+00:00",
+   "type": "mcp_discovered",
+   "data": {
+    "tools": [
+     "mcp_cards_get_card"
+    ],
+    "errors": []
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "3e70aecba17340df9b5b213aa1cd467e",
+   "time": "2026-11-27T20:04:25.115875+00:00",
+   "type": "run_started",
+   "data": {
+    "task": "Read requirements.txt and save a JSON inventory in dependencies.json. Use exactly this schema: {\"dependencies\":[{\"name\":\"package name\",\"constraint\":\"exact version constraint\"}]}. Include every dependency. Ignore comments and blank lines."
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "182ca7159ec046f5a89d1783605c1f3b",
+   "time": "2026-11-27T20:04:25.135401+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "e568a9ca442140e398f83df8cc796eec",
+   "time": "2026-11-27T20:04:28.175587+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 1730,
+     "completion_tokens": 83,
+     "total_tokens": 1813,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     }
+    }
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "ab2b7749a803493ebddf750c1e45c664",
+   "time": "2026-11-27T20:04:28.175693+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_00_REKjkWRAs9mkfb7lsQNi7277",
+    "name": "read_file",
+    "arguments": {
+     "path": "requirements.txt"
+    }
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "26742f82011e49ee85ab408479ab00a9",
+   "time": "2026-11-27T20:04:28.175753+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_01_WeZkSplqeAEhjnciPhSS2942",
+    "name": "load_skill",
+    "arguments": {
+     "skill_name": "dependencies-report"
+    }
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "d3fe9a977728457ea75de14daeca3f3b",
+   "time": "2026-11-27T20:04:28.185449+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_00_REKjkWRAs9mkfb7lsQNi7277",
+    "name": "read_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "requirements.txt",
+     "content": "# demo\nrequests>=2.31\nPyYAML==6.0\n",
+     "truncated": false
+    },
+    "changes": []
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "763cb95e29c5456e9a5770caa570de9e",
+   "time": "2026-11-27T20:04:28.191660+00:00",
+   "type": "skill_loaded",
+   "data": {
+    "name": "dependencies-report",
+    "sha256": "07965c29d9e623c1d92cfcdd617eb36b4b318a191f666ca7d8760bef57fbefbc"
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "fc7d513cc1c3429590a16f4cfa135e7e",
+   "time": "2026-11-27T20:04:28.191728+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_01_WeZkSplqeAEhjnciPhSS2942",
+    "name": "load_skill",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "content": "---\nname: dependencies-report\ndescription: Produce a factual machine-readable inventory of project dependencies.\n---\n\nRead requirements.txt. Save dependencies.json as an object with dependencies: an array of objects with name and constraint fields. Ignore blank lines and comments. Preserve the exact constraint string, use an empty string if unpinned. Sort by name. Do not invent versions, vulnerability findings or network results.\n"
+    },
+    "changes": []
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "89627c2fdae4495b9b03019f5cf9567a",
+   "time": "2026-11-27T20:04:28.203557+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "5e789c7ffe934500aed70e64234178b0",
+   "time": "2026-11-27T20:04:31.166019+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 1976,
+     "completion_tokens": 110,
+     "total_tokens": 2086,
+     "prompt_tokens_details": {
+      "cached_tokens": 1664
+     }
+    }
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "d9031cfc4ee54054be83aca36c353cf2",
+   "time": "2026-11-27T20:04:31.166102+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_00_3Uc2l76sW3aZSPlTB0tk7470",
+    "name": "write_file",
+    "arguments": {
+     "content": "{\n  \"dependencies\": [\n    {\n      \"name\": \"PyYAML\",\n      \"constraint\": \"==6.0\"\n    },\n    {\n      \"name\": \"requests\",\n      \"constraint\": \">=2.31\"\n    }\n  ]\n}\n",
+     "path": "dependencies.json"
+    }
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "b61daee3880e411b84ed2221e49d3c05",
+   "time": "2026-11-27T20:04:31.185954+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_00_3Uc2l76sW3aZSPlTB0tk7470",
+    "name": "write_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "dependencies.json",
+     "written_chars": 160
+    },
+    "changes": [
+     "dependencies.json"
+    ]
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "49a1938359984bdda2f18da222ad11f1",
+   "time": "2026-11-27T20:04:31.198703+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "f4980520c79c4124b59430d5dd3bccf6",
+   "time": "2026-11-27T20:04:34.650010+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 2113,
+     "completion_tokens": 39,
+     "total_tokens": 2152,
+     "prompt_tokens_details": {
+      "cached_tokens": 1920
+     }
+    }
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "fc180040ca5e47e5989f8fe130ccc4a0",
+   "time": "2026-11-27T20:04:34.650125+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_00_mYTGa8uEtR31rsf89bRS4823",
+    "name": "read_file",
+    "arguments": {
+     "path": "dependencies.json"
+    }
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "40e21fb1ffbc49ea9581569db379e146",
+   "time": "2026-11-27T20:04:34.662387+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_00_mYTGa8uEtR31rsf89bRS4823",
+    "name": "read_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "dependencies.json",
+     "content": "{\n  \"dependencies\": [\n    {\n      \"name\": \"PyYAML\",\n      \"constraint\": \"==6.0\"\n    },\n    {\n      \"name\": \"requests\",\n      \"constraint\": \">=2.31\"\n    }\n  ]\n}\n",
+     "truncated": false
+    },
+    "changes": []
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "f546b66406014dbc908529c4b3de4377",
+   "time": "2026-11-27T20:04:34.677563+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "a09bd67c589542c59b4a308de5959738",
+   "time": "2026-11-27T20:04:37.958003+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 2259,
+     "completion_tokens": 63,
+     "total_tokens": 2322,
+     "prompt_tokens_details": {
+      "cached_tokens": 1536
+     }
+    }
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  },
+  {
+   "id": "b4d91c8f4b8d4f73bbe94a6fd355c25f",
+   "time": "2026-11-27T20:04:37.958103+00:00",
+   "type": "run_finished",
+   "data": {
+    "status": "done"
+   },
+   "session_id": "a3e2f67c20d74038bd12a8bb68615926",
+   "run_id": "20261127-230424-9f0606"
+  }
+ ],
+ "run_id": "20261127-230424-9f0606",
+ "task": "Read requirements.txt and save a JSON inventory in dependencies.json. Use exactly this schema: {\"dependencies\":[{\"name\":\"package name\",\"constraint\":\"exact version constraint\"}]}. Include every dependency. Ignore comments and blank lines.",
+ "mode": "auto",
+ "status": "done",
+ "phase": "execute",
+ "messages": [
+  {
+   "role": "user",
+   "content": "Read requirements.txt and save a JSON inventory in dependencies.json. Use exactly this schema: {\"dependencies\":[{\"name\":\"package name\",\"constraint\":\"exact version constraint\"}]}. Include every dependency. Ignore comments and blank lines."
+  },
+  {
+   "role": "assistant",
+   "content": "I'll start by reading the requirements file and checking the relevant skill.",
+   "tool_calls": [
+    {
+     "id": "call_00_REKjkWRAs9mkfb7lsQNi7277",
+     "type": "function",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"requirements.txt\"}"
+     }
+    },
+    {
+     "id": "call_01_WeZkSplqeAEhjnciPhSS2942",
+     "type": "function",
+     "function": {
+      "name": "load_skill",
+      "arguments": "{\"skill_name\": \"dependencies-report\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_00_REKjkWRAs9mkfb7lsQNi7277",
+   "content": "{\"path\": \"requirements.txt\", \"content\": \"# demo\\nrequests>=2.31\\nPyYAML==6.0\\n\", \"truncated\": false}"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_01_WeZkSplqeAEhjnciPhSS2942",
+   "content": "{\"content\": \"---\\nname: dependencies-report\\ndescription: Produce a factual machine-readable inventory of project dependencies.\\n---\\n\\nRead requirements.txt. Save dependencies.json as an object with dependencies: an array of objects with name and constraint fields. Ignore blank lines and comments. Preserve the exact constraint string, use an empty string if unpinned. Sort by name. Do not invent versions, vulnerability findings or network results.\\n\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_00_3Uc2l76sW3aZSPlTB0tk7470",
+     "type": "function",
+     "function": {
+      "name": "write_file",
+      "arguments": "{\"content\": \"{\\n  \\\"dependencies\\\": [\\n    {\\n      \\\"name\\\": \\\"PyYAML\\\",\\n      \\\"constraint\\\": \\\"==6.0\\\"\\n    },\\n    {\\n      \\\"name\\\": \\\"requests\\\",\\n      \\\"constraint\\\": \\\">=2.31\\\"\\n    }\\n  ]\\n}\\n\", \"path\": \"dependencies.json\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_00_3Uc2l76sW3aZSPlTB0tk7470",
+   "content": "{\"path\": \"dependencies.json\", \"written_chars\": 160}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_00_mYTGa8uEtR31rsf89bRS4823",
+     "type": "function",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"dependencies.json\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_00_mYTGa8uEtR31rsf89bRS4823",
+   "content": "{\"path\": \"dependencies.json\", \"content\": \"{\\n  \\\"dependencies\\\": [\\n    {\\n      \\\"name\\\": \\\"PyYAML\\\",\\n      \\\"constraint\\\": \\\"==6.0\\\"\\n    },\\n    {\\n      \\\"name\\\": \\\"requests\\\",\\n      \\\"constraint\\\": \\\">=2.31\\\"\\n    }\\n  ]\\n}\\n\", \"truncated\": false}"
+  },
+  {
+   "role": "assistant",
+   "content": "Created `dependencies.json` with both dependencies from `requirements.txt` (comment and blank line ignored), sorted by name:\n\n- `PyYAML` → `==6.0`\n- `requests` → `>=2.31`\n\nI read the file back and confirmed the contents match the requested schema."
+  }
+ ],
+ "calls": {
+  "call_00_REKjkWRAs9mkfb7lsQNi7277": {
+   "id": "call_00_REKjkWRAs9mkfb7lsQNi7277",
+   "name": "read_file",
+   "args": {
+    "path": "requirements.txt"
+   },
+   "raw_args": "{\"path\": \"requirements.txt\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"path\": \"requirements.txt\", \"content\": \"# demo\\nrequests>=2.31\\nPyYAML==6.0\\n\", \"truncated\": false}",
+   "ok": true,
+   "changes": []
+  },
+  "call_01_WeZkSplqeAEhjnciPhSS2942": {
+   "id": "call_01_WeZkSplqeAEhjnciPhSS2942",
+   "name": "load_skill",
+   "args": {
+    "skill_name": "dependencies-report"
+   },
+   "raw_args": "{\"skill_name\": \"dependencies-report\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"content\": \"---\\nname: dependencies-report\\ndescription: Produce a factual machine-readable inventory of project dependencies.\\n---\\n\\nRead requirements.txt. Save dependencies.json as an object with dependencies: an array of objects with name and constraint fields. Ignore blank lines and comments. Preserve the exact constraint string, use an empty string if unpinned. Sort by name. Do not invent versions, vulnerability findings or network results.\\n\"}",
+   "ok": true,
+   "changes": []
+  },
+  "call_00_3Uc2l76sW3aZSPlTB0tk7470": {
+   "id": "call_00_3Uc2l76sW3aZSPlTB0tk7470",
+   "name": "write_file",
+   "args": {
+    "content": "{\n  \"dependencies\": [\n    {\n      \"name\": \"PyYAML\",\n      \"constraint\": \"==6.0\"\n    },\n    {\n      \"name\": \"requests\",\n      \"constraint\": \">=2.31\"\n    }\n  ]\n}\n",
+    "path": "dependencies.json"
+   },
+   "raw_args": "{\"content\": \"{\\n  \\\"dependencies\\\": [\\n    {\\n      \\\"name\\\": \\\"PyYAML\\\",\\n      \\\"constraint\\\": \\\"==6.0\\\"\\n    },\\n    {\\n      \\\"name\\\": \\\"requests\\\",\\n      \\\"constraint\\\": \\\">=2.31\\\"\\n    }\\n  ]\\n}\\n\", \"path\": \"dependencies.json\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 1,
+   "result": "{\"path\": \"dependencies.json\", \"written_chars\": 160}",
+   "ok": true,
+   "changes": [
+    "dependencies.json"
+   ],
+   "pre_snapshot": 0
+  },
+  "call_00_mYTGa8uEtR31rsf89bRS4823": {
+   "id": "call_00_mYTGa8uEtR31rsf89bRS4823",
+   "name": "read_file",
+   "args": {
+    "path": "dependencies.json"
+   },
+   "raw_args": "{\"path\": \"dependencies.json\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"path\": \"dependencies.json\", \"content\": \"{\\n  \\\"dependencies\\\": [\\n    {\\n      \\\"name\\\": \\\"PyYAML\\\",\\n      \\\"constraint\\\": \\\"==6.0\\\"\\n    },\\n    {\\n      \\\"name\\\": \\\"requests\\\",\\n      \\\"constraint\\\": \\\">=2.31\\\"\\n    }\\n  ]\\n}\\n\", \"truncated\": false}",
+   "ok": true,
+   "changes": []
+  }
+ },
+ "pending": [],
+ "plan": null,
+ "plan_status": null,
+ "tasks": [],
+ "budget": {
+  "limits": {
+   "model_requests": 12,
+   "tool_calls": 30,
+   "side_effects": 8,
+   "output_chars": 80000
+  },
+  "used": {
+   "model_requests": 4,
+   "tool_calls": 4,
+   "side_effects": 1,
+   "output_chars": 860
+  }
+ },
+ "decisions": [],
+ "final": "Created `dependencies.json` with both dependencies from `requirements.txt` (comment and blank line ignored), sorted by name:\n\n- `PyYAML` → `==6.0`\n- `requests` → `>=2.31`\n\nI read the file back and confirmed the contents match the requested schema.",
+ "error": null,
+ "model_config": {
+  "base_url": "https://api.basisweb.ru/v1",
+  "model": "deepseek-v4-flash",
+  "temperature": 0,
+  "timeout": 60
+ },
+ "runtime_config": {
+  "limits": {
+   "bash_timeout": 10,
+   "max_output": 10000
+  },
+  "require_verification": false,
+  "max_finish_nudges": 2,
+  "skills_dir": "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final-alternate/ab/dependencies-report-B-3/skills",
+  "disabled_skills": []
+ },
+ "policy_config": {
+  "path": "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final-alternate/ab/dependencies-report-B-3/policy.yaml",
+  "workspace": "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final-alternate/ab/dependencies-report-B-3/workspace",
+  "allow_cmds": [
+   "python3 -m unittest -v"
+  ],
+  "deny_cmds": [],
+  "allow_dirs": [
+   "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final-alternate/ab/dependencies-report-B-3/workspace"
+  ],
+  "deny_dirs": []
+ },
+ "mcp_config": {
+  "cards": {
+   "command": "/home/mishmish/PycharmProjects/hw1AI/.venv/bin/python",
+   "args": [
+    "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/final-alternate/source/servers/cards.py"
+   ],
+   "allow_tools": [
+    "get_card"
+   ],
+   "read_only_tools": [
+    "get_card"
+   ],
+   "timeout": 10
+  }
+ },
+ "skills": {
+  "dependencies-report": {
+   "name": "dependencies-report",
+   "description": "Produce a factual machine-readable inventory of project dependencies.",
+   "content": "---\nname: dependencies-report\ndescription: Produce a factual machine-readable inventory of project dependencies.\n---\n\nRead requirements.txt. Save dependencies.json as an object with dependencies: an array of objects with name and constraint fields. Ignore blank lines and comments. Preserve the exact constraint string, use an empty string if unpinned. Sort by name. Do not invent versions, vulnerability findings or network results.\n",
+   "sha256": "07965c29d9e623c1d92cfcdd617eb36b4b318a191f666ca7d8760bef57fbefbc"
+  },
+  "diagnosing-bugs": {
+   "name": "diagnosing-bugs",
+   "description": "Diagnose and fix a reported bug or failing test in Python code.",
+   "content": "---\nname: diagnosing-bugs\ndescription: Diagnose and fix a reported bug or failing test in Python code.\n---\n\nRead the bug description and relevant source. Run an existing failing test if available. Form a falsifiable hypothesis. Make the smallest fix. Never change test expectations. Run verification after the last edit and report the actual result.\n",
+   "sha256": "83db3999a14afffaba6427b2787c5701c18cdd5ddf5cee3eab843210043f33cc"
+  },
+  "garden-planning": {
+   "name": "garden-planning",
+   "description": "Plan seasonal planting for a home vegetable garden. Not for software tasks.",
+   "content": "---\nname: garden-planning\ndescription: Plan seasonal planting for a home vegetable garden. Not for software tasks.\n---\n\nAsk about climate and available space. Suggest a seasonal planting plan. Do not change software files.\n",
+   "sha256": "fceb27674af1a6cc85f0842f0a68d167687ab18a67e5b6c981198946d73c2043"
+  },
+  "ponytail": {
+   "name": "ponytail",
+   "description": "Implement a small feature with minimal changes; avoid unnecessary refactoring.",
+   "content": "---\nname: ponytail\ndescription: Implement a small feature with minimal changes; avoid unnecessary refactoring.\n---\n\nRead the caller and affected source. Choose the smallest complete change. Preserve errors and boundaries. Verify observable behavior. Report changes and checks honestly.\n",
+   "sha256": "3d07096e73e0d748c75318ecfd88810b8732deb4ddd24288392f68ae1077bd61"
+  },
+  "python-api-check": {
+   "name": "python-api-check",
+   "description": "Review a Python public function for edge cases and contract violations.",
+   "content": "---\nname: python-api-check\ndescription: Review a Python public function for edge cases and contract violations.\n---\n\nRead the function and callers. Check empty inputs, invalid values and error behavior. Separate observed facts from hypotheses. Verify with allowed tests before reporting a defect.\n",
+   "sha256": "307a69170e23a75adc6b8f3a9c3341ccc8daab51bfbbfca96c4d80e9cf6413b4"
+  },
+  "tdd": {
+   "name": "tdd",
+   "description": "Implement a requested feature using a test-first workflow.",
+   "content": "---\nname: tdd\ndescription: Implement a requested feature using a test-first workflow.\n---\n\nRead existing tests and the requested behavior. Use an existing failing test, or propose a new test if policy allows. Observe failure, implement the smallest fix, then rerun verification. Never weaken existing tests.\n",
+   "sha256": "68fdca674ddc003b92df7577680026be1cc8d63b8b8db2ca48c38a523c5ec731"
+  }
+ },
+ "journal": {
+  "snapshots": 2,
+  "last_snapshot": 1,
+  "last": {
+   "requirements.txt": "e12076c88151380304fd1e865475f058cd9a3e49d307613b3c3bdd320ebce4a2",
+   "order.py": "01f15d283b0db5a0c753e0ec20a1376f62adeae1381ad5d72b2ba0e229a34790",
+   "dependencies.json": "a0795bb93fadd0c4b18278aa009faddd530721b594dc9cc1c54795828ffd97fe",
+   "test_order.py": "73826f1d5db98d601f78606b0a8783e16a3e948d0c714ac3fac7b4f7c952563a",
+   "input.txt": "9ac9c011852d527d5638941afc1e18e39d10c6e434e6386ceea349b5d0fcbe20"
+  },
+  "files": {
+   "dependencies.json": {
+    "original_hash": null,
+    "original_snapshot": 0,
+    "final_hash": "a0795bb93fadd0c4b18278aa009faddd530721b594dc9cc1c54795828ffd97fe",
+    "final_snapshot": 1
+   }
+  },
+  "actions": [
+   {
+    "call_id": "call_00_3Uc2l76sW3aZSPlTB0tk7470",
+    "pre_snapshot": 0,
+    "post_snapshot": 1,
+    "paths": [
+     "dependencies.json"
+    ],
+    "diff": "--- /dev/null\n+++ b/dependencies.json\n@@ -0,0 +1,12 @@\n+{\n+  \"dependencies\": [\n+    {\n+      \"name\": \"PyYAML\",\n+      \"constraint\": \"==6.0\"\n+    },\n+    {\n+      \"name\": \"requests\",\n+      \"constraint\": \">=2.31\"\n+    }\n+  ]\n+}\n"
+   }
+  ],
+  "rolled_back": false
+ },
+ "consecutive_model_errors": 0
+}

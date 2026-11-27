@@ -1,0 +1,7 @@
+{
+ "requirements.txt": "IyBkZW1vCnJlcXVlc3RzPj0yLjMxClB5WUFNTD09Ni4wCg==",
+ "order.py": "ZGVmIGNhbGN1bGF0ZV90b3RhbChwcmljZXMsIGRpc2NvdW50X3BlcmNlbnQpOgogICAgcmV0dXJuIHN1bShwcmljZXMpIC0gZGlzY291bnRfcGVyY2VudAo=",
+ "dependencies.json": "eyJkZXBlbmRlbmNpZXMiOlt7Im5hbWUiOiJQeVlBTUwiLCJjb25zdHJhaW50IjoiPT02LjAifSx7Im5hbWUiOiJyZXF1ZXN0cyIsImNvbnN0cmFpbnQiOiI+PTIuMzEifV19",
+ "test_order.py": "aW1wb3J0IHVuaXR0ZXN0CmZyb20gb3JkZXIgaW1wb3J0IGNhbGN1bGF0ZV90b3RhbApjbGFzcyBUZXN0VG90YWwodW5pdHRlc3QuVGVzdENhc2UpOgogZGVmIHRlc3RfZGlzY291bnQoc2VsZik6CiAgc2VsZi5hc3NlcnRFcXVhbChjYWxjdWxhdGVfdG90YWwoWzEwMCwgMTAwXSwgMTApLCAxODApCg==",
+ "input.txt": "0KPRh9C10LHQvdGL0LUg0LTQsNC90L3Ri9C1CnNlY29uZCBsaW5lCg=="
+}

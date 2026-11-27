@@ -1,0 +1,46 @@
+{
+  "experiments": {
+    "final": {
+      "trials": 60,
+      "passed": 58,
+      "known_tokens": 641642,
+      "complete_usage": 31,
+      "routing_failures": 0
+    },
+    "final-alternate": {
+      "trials": 60,
+      "passed": 57,
+      "known_tokens": 537440,
+      "complete_usage": 45,
+      "routing_failures": 4
+    },
+    "probes-first": {
+      "trials": 12,
+      "passed": 12,
+      "known_tokens": 110976,
+      "complete_usage": 11,
+      "routing_failures": 0
+    },
+    "probe-alternate": {
+      "trials": 2,
+      "passed": 2,
+      "known_tokens": 39258,
+      "complete_usage": 1,
+      "routing_failures": 0
+    },
+    "probe-glm": {
+      "trials": 6,
+      "passed": 5,
+      "known_tokens": 76355,
+      "complete_usage": 5,
+      "routing_failures": 1
+    }
+  },
+  "trials": 140,
+  "passed": 134,
+  "known_tokens": 1405671,
+  "usage_is_lower_bound": true,
+  "additional_provider_probe_requests": 1,
+  "source_unchanged_during_full_trials": true,
+  "scores_rewritten": 0
+}

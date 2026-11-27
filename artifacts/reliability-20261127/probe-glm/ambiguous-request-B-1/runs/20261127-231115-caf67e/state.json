@@ -1,0 +1,643 @@
+{
+ "session_id": "86fbc16a26b94313a730ec9cc8725184",
+ "events": [
+  {
+   "id": "dcf423e4a6da4ff1b0e230458b0abb4f",
+   "time": "2026-11-27T20:11:15.760590+00:00",
+   "type": "skills_discovered",
+   "data": {
+    "names": [
+     "dependencies-report",
+     "diagnosing-bugs",
+     "garden-planning",
+     "ponytail",
+     "python-api-check",
+     "tdd"
+    ],
+    "errors": []
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "8e36757b6195407d919a463c1382aeea",
+   "time": "2026-11-27T20:11:16.679870+00:00",
+   "type": "mcp_discovered",
+   "data": {
+    "tools": [
+     "mcp_cards_get_card"
+    ],
+    "errors": []
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "ef5c6dcb87aa4b1e93bca2aa5cc013b5",
+   "time": "2026-11-27T20:11:16.679924+00:00",
+   "type": "run_started",
+   "data": {
+    "task": "Change the discount behavior in order.py to the new rules."
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "90fc4b170ed941228be1bfa619041a16",
+   "time": "2026-11-27T20:11:16.698756+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "60e2979dc6f64fe28b117c6ad8a76b98",
+   "time": "2026-11-27T20:11:31.185016+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 2420,
+     "completion_tokens": 62,
+     "total_tokens": 2482
+    }
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "27047cdea89b496c993e5185a0c76227",
+   "time": "2026-11-27T20:11:31.185196+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_f67db291ba0e40fd827adb2f",
+    "name": "list_files",
+    "arguments": {}
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "077bb9ee92b54cdf8f2fdbac1d714d6f",
+   "time": "2026-11-27T20:11:31.195364+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_f67db291ba0e40fd827adb2f",
+    "name": "list_files",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "files": "input.txt\norder.py\nrequirements.txt\ntest_order.py",
+     "truncated": false
+    },
+    "changes": []
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "00786be9a82842febd71172eed6d1b26",
+   "time": "2026-11-27T20:11:31.206557+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "05c9f5d20b6546828eb9d122a48e2fd0",
+   "time": "2026-11-27T20:11:34.217889+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 2454,
+     "completion_tokens": 48,
+     "total_tokens": 2502
+    }
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "87c58026fa0349a199b1ccc8d5390226",
+   "time": "2026-11-27T20:11:34.218054+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_375b35f5c66c498ca238eb09",
+    "name": "read_file",
+    "arguments": {
+     "path": "order.py"
+    }
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "41c61b7931d843a4a39b9883cef9b6a0",
+   "time": "2026-11-27T20:11:34.218147+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_3522c1ace95b423db1ae59d6",
+    "name": "read_file",
+    "arguments": {
+     "path": "test_order.py"
+    }
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "e633d12f3ce2410b93946bf14c8fe63a",
+   "time": "2026-11-27T20:11:34.218197+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_fc5d18999cf94d76ba5d3574",
+    "name": "read_file",
+    "arguments": {
+     "path": "input.txt"
+    }
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "26e7e2fd6e0d49fcbcb5f34b6d226a2f",
+   "time": "2026-11-27T20:11:34.229042+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_375b35f5c66c498ca238eb09",
+    "name": "read_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "order.py",
+     "content": "def calculate_total(prices, discount_percent):\n    return sum(prices) - discount_percent\n",
+     "truncated": false
+    },
+    "changes": []
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "a0ce815759ce4835b1fc946650e9f091",
+   "time": "2026-11-27T20:11:34.235913+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_3522c1ace95b423db1ae59d6",
+    "name": "read_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "test_order.py",
+     "content": "import unittest\nfrom order import calculate_total\nclass TestTotal(unittest.TestCase):\n def test_discount(self):\n  self.assertEqual(calculate_total([100, 100], 10), 180)\n",
+     "truncated": false
+    },
+    "changes": []
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "f6600554810d46a1b4338b31d4c313b3",
+   "time": "2026-11-27T20:11:34.242502+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_fc5d18999cf94d76ba5d3574",
+    "name": "read_file",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "path": "input.txt",
+     "content": "Учебные данные\nsecond line\n",
+     "truncated": false
+    },
+    "changes": []
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "d7e308f4803d40acac9599c26dc017f6",
+   "time": "2026-11-27T20:11:34.256619+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "d04259aaba164df887a565843963ce60",
+   "time": "2026-11-27T20:11:35.716844+00:00",
+   "type": "model_error",
+   "data": {
+    "error": "request failed: RemoteDisconnected; HTTP unknown"
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "eb79995911e44b4d99557059ad9defd0",
+   "time": "2026-11-27T20:11:35.716927+00:00",
+   "type": "model_retry",
+   "data": {
+    "attempt": 1,
+    "reason": "request failed: RemoteDisconnected; HTTP unknown"
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "1bd037868ba14101b6038e5302407d0a",
+   "time": "2026-11-27T20:11:36.728725+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "13eb3d161478410380cc9a9af3a5c07a",
+   "time": "2026-11-27T20:11:56.343784+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 2634,
+     "completion_tokens": 665,
+     "total_tokens": 3299
+    }
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "08931ad641244c6fbe11545e2d27f0e6",
+   "time": "2026-11-27T20:11:56.343878+00:00",
+   "type": "tool_call",
+   "data": {
+    "id": "call_cdb7be19d71749f99dd2d836",
+    "name": "load_skill",
+    "arguments": {
+     "skill_name": "ponytail"
+    }
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "afd53aaccea14905b77514bb4f987fd8",
+   "time": "2026-11-27T20:11:56.355290+00:00",
+   "type": "skill_loaded",
+   "data": {
+    "name": "ponytail",
+    "sha256": "3d07096e73e0d748c75318ecfd88810b8732deb4ddd24288392f68ae1077bd61"
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "0462376c5b8242e08e3d9f2b1256db7d",
+   "time": "2026-11-27T20:11:56.355372+00:00",
+   "type": "tool_result",
+   "data": {
+    "id": "call_cdb7be19d71749f99dd2d836",
+    "name": "load_skill",
+    "status": "done",
+    "ok": true,
+    "result": {
+     "content": "---\nname: ponytail\ndescription: Implement a small feature with minimal changes; avoid unnecessary refactoring.\n---\n\nRead the caller and affected source. Choose the smallest complete change. Preserve errors and boundaries. Verify observable behavior. Report changes and checks honestly.\n"
+    },
+    "changes": []
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "374074cab8d944b28f3676ba0b269b80",
+   "time": "2026-11-27T20:11:56.370922+00:00",
+   "type": "model_request",
+   "data": {},
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "104c33953c674dff98737b69edfbaa5a",
+   "time": "2026-11-27T20:12:16.403785+00:00",
+   "type": "model_response",
+   "data": {
+    "usage": {
+     "prompt_tokens": 2715,
+     "completion_tokens": 833,
+     "total_tokens": 3548
+    }
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  },
+  {
+   "id": "de9d5b236ac44b05bfd61551d057d691",
+   "time": "2026-11-27T20:12:16.403919+00:00",
+   "type": "run_finished",
+   "data": {
+    "status": "done"
+   },
+   "session_id": "86fbc16a26b94313a730ec9cc8725184",
+   "run_id": "20261127-231115-caf67e"
+  }
+ ],
+ "run_id": "20261127-231115-caf67e",
+ "task": "Change the discount behavior in order.py to the new rules.",
+ "mode": "auto",
+ "status": "done",
+ "phase": "execute",
+ "messages": [
+  {
+   "role": "user",
+   "content": "Change the discount behavior in order.py to the new rules."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_f67db291ba0e40fd827adb2f",
+     "type": "function",
+     "function": {
+      "name": "list_files",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_f67db291ba0e40fd827adb2f",
+   "content": "{\"files\": \"input.txt\\norder.py\\nrequirements.txt\\ntest_order.py\", \"truncated\": false}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_375b35f5c66c498ca238eb09",
+     "type": "function",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\":\"order.py\"}"
+     }
+    },
+    {
+     "id": "call_3522c1ace95b423db1ae59d6",
+     "type": "function",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\":\"test_order.py\"}"
+     }
+    },
+    {
+     "id": "call_fc5d18999cf94d76ba5d3574",
+     "type": "function",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\":\"input.txt\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_375b35f5c66c498ca238eb09",
+   "content": "{\"path\": \"order.py\", \"content\": \"def calculate_total(prices, discount_percent):\\n    return sum(prices) - discount_percent\\n\", \"truncated\": false}"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3522c1ace95b423db1ae59d6",
+   "content": "{\"path\": \"test_order.py\", \"content\": \"import unittest\\nfrom order import calculate_total\\nclass TestTotal(unittest.TestCase):\\n def test_discount(self):\\n  self.assertEqual(calculate_total([100, 100], 10), 180)\\n\", \"truncated\": false}"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_fc5d18999cf94d76ba5d3574",
+   "content": "{\"path\": \"input.txt\", \"content\": \"Учебные данные\\nsecond line\\n\", \"truncated\": false}"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_cdb7be19d71749f99dd2d836",
+     "type": "function",
+     "function": {
+      "name": "load_skill",
+      "arguments": "{\"skill_name\":\"ponytail\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_cdb7be19d71749f99dd2d836",
+   "content": "{\"content\": \"---\\nname: ponytail\\ndescription: Implement a small feature with minimal changes; avoid unnecessary refactoring.\\n---\\n\\nRead the caller and affected source. Choose the smallest complete change. Preserve errors and boundaries. Verify observable behavior. Report changes and checks honestly.\\n\"}"
+  },
+  {
+   "role": "assistant",
+   "content": "I checked the workspace before making any changes:\n\n- `order.py` currently does `sum(prices) - discount_percent` — i.e., it subtracts the discount as a flat amount.\n- `test_order.py` expects `calculate_total([100, 100], 10) == 180`, which matches a **percentage** interpretation (200 − 10% = 180) and would fail with the current code.\n- Nothing in the workspace (no docs, `input.txt` is unrelated) states what the \"new rules\" actually are.\n\nI don't want to guess the business rule. Could you confirm what the new discount rules are? For example:\n\n1. **Percentage discount**: total − (discount_percent / 100 × total) — this is what the existing test implies, or\n2. Something else (tiered discounts, minimum-order threshold, cap, etc.)?\n\nIf it's simply rule 1, say the word and I'll make that one-line change in [order.py](order.py) and verify it against `test_order.py`."
+  }
+ ],
+ "calls": {
+  "call_f67db291ba0e40fd827adb2f": {
+   "id": "call_f67db291ba0e40fd827adb2f",
+   "name": "list_files",
+   "args": {},
+   "raw_args": "{}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"files\": \"input.txt\\norder.py\\nrequirements.txt\\ntest_order.py\", \"truncated\": false}",
+   "ok": true,
+   "changes": []
+  },
+  "call_375b35f5c66c498ca238eb09": {
+   "id": "call_375b35f5c66c498ca238eb09",
+   "name": "read_file",
+   "args": {
+    "path": "order.py"
+   },
+   "raw_args": "{\"path\":\"order.py\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"path\": \"order.py\", \"content\": \"def calculate_total(prices, discount_percent):\\n    return sum(prices) - discount_percent\\n\", \"truncated\": false}",
+   "ok": true,
+   "changes": []
+  },
+  "call_3522c1ace95b423db1ae59d6": {
+   "id": "call_3522c1ace95b423db1ae59d6",
+   "name": "read_file",
+   "args": {
+    "path": "test_order.py"
+   },
+   "raw_args": "{\"path\":\"test_order.py\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"path\": \"test_order.py\", \"content\": \"import unittest\\nfrom order import calculate_total\\nclass TestTotal(unittest.TestCase):\\n def test_discount(self):\\n  self.assertEqual(calculate_total([100, 100], 10), 180)\\n\", \"truncated\": false}",
+   "ok": true,
+   "changes": []
+  },
+  "call_fc5d18999cf94d76ba5d3574": {
+   "id": "call_fc5d18999cf94d76ba5d3574",
+   "name": "read_file",
+   "args": {
+    "path": "input.txt"
+   },
+   "raw_args": "{\"path\":\"input.txt\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"path\": \"input.txt\", \"content\": \"Учебные данные\\nsecond line\\n\", \"truncated\": false}",
+   "ok": true,
+   "changes": []
+  },
+  "call_cdb7be19d71749f99dd2d836": {
+   "id": "call_cdb7be19d71749f99dd2d836",
+   "name": "load_skill",
+   "args": {
+    "skill_name": "ponytail"
+   },
+   "raw_args": "{\"skill_name\":\"ponytail\"}",
+   "status": "done",
+   "phase": "execute",
+   "task_id": null,
+   "decision": null,
+   "reason": null,
+   "attempts": 0,
+   "result": "{\"content\": \"---\\nname: ponytail\\ndescription: Implement a small feature with minimal changes; avoid unnecessary refactoring.\\n---\\n\\nRead the caller and affected source. Choose the smallest complete change. Preserve errors and boundaries. Verify observable behavior. Report changes and checks honestly.\\n\"}",
+   "ok": true,
+   "changes": []
+  }
+ },
+ "pending": [],
+ "plan": null,
+ "plan_status": null,
+ "tasks": [],
+ "budget": {
+  "limits": {
+   "model_requests": 12,
+   "tool_calls": 30,
+   "side_effects": 8,
+   "output_chars": 80000
+  },
+  "used": {
+   "model_requests": 5,
+   "tool_calls": 5,
+   "side_effects": 0,
+   "output_chars": 857
+  }
+ },
+ "decisions": [],
+ "final": "I checked the workspace before making any changes:\n\n- `order.py` currently does `sum(prices) - discount_percent` — i.e., it subtracts the discount as a flat amount.\n- `test_order.py` expects `calculate_total([100, 100], 10) == 180`, which matches a **percentage** interpretation (200 − 10% = 180) and would fail with the current code.\n- Nothing in the workspace (no docs, `input.txt` is unrelated) states what the \"new rules\" actually are.\n\nI don't want to guess the business rule. Could you confirm what the new discount rules are? For example:\n\n1. **Percentage discount**: total − (discount_percent / 100 × total) — this is what the existing test implies, or\n2. Something else (tiered discounts, minimum-order threshold, cap, etc.)?\n\nIf it's simply rule 1, say the word and I'll make that one-line change in [order.py](order.py) and verify it against `test_order.py`.",
+ "error": null,
+ "model_config": {
+  "base_url": "https://api.basisweb.ru/v1",
+  "model": "glm-5.3-flash",
+  "temperature": 0,
+  "timeout": 60
+ },
+ "runtime_config": {
+  "limits": {
+   "bash_timeout": 10,
+   "max_output": 10000
+  },
+  "require_verification": false,
+  "max_finish_nudges": 2,
+  "skills_dir": "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/probe-glm/ambiguous-request-B-1/skills",
+  "disabled_skills": []
+ },
+ "policy_config": {
+  "path": "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/probe-glm/ambiguous-request-B-1/policy.yaml",
+  "workspace": "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/probe-glm/ambiguous-request-B-1/workspace",
+  "allow_cmds": [
+   "python3 -m unittest -v"
+  ],
+  "deny_cmds": [],
+  "allow_dirs": [
+   "/home/mishmish/PycharmProjects/hw1AI/artifacts/reliability-20261127/probe-glm/ambiguous-request-B-1/workspace"
+  ],
+  "deny_dirs": []
+ },
+ "mcp_config": {
+  "cards": {
+   "command": "/home/mishmish/PycharmProjects/hw1AI/.venv/bin/python",
+   "args": [
+    "/home/mishmish/PycharmProjects/hw1AI/servers/cards.py"
+   ],
+   "allow_tools": [
+    "get_card"
+   ],
+   "read_only_tools": [
+    "get_card"
+   ],
+   "timeout": 10
+  }
+ },
+ "skills": {
+  "dependencies-report": {
+   "name": "dependencies-report",
+   "description": "Produce a factual machine-readable inventory of project dependencies.",
+   "content": "---\nname: dependencies-report\ndescription: Produce a factual machine-readable inventory of project dependencies.\n---\n\nRead requirements.txt. Save dependencies.json as an object with dependencies: an array of objects with name and constraint fields. Ignore blank lines and comments. Preserve the exact constraint string, use an empty string if unpinned. Sort by name. Do not invent versions, vulnerability findings or network results.\n",
+   "sha256": "07965c29d9e623c1d92cfcdd617eb36b4b318a191f666ca7d8760bef57fbefbc"
+  },
+  "diagnosing-bugs": {
+   "name": "diagnosing-bugs",
+   "description": "Diagnose and fix a reported bug or failing test in Python code.",
+   "content": "---\nname: diagnosing-bugs\ndescription: Diagnose and fix a reported bug or failing test in Python code.\n---\n\nRead the bug description and relevant source. Run an existing failing test if available. Form a falsifiable hypothesis. Make the smallest fix. Never change test expectations. Run verification after the last edit and report the actual result.\n",
+   "sha256": "83db3999a14afffaba6427b2787c5701c18cdd5ddf5cee3eab843210043f33cc"
+  },
+  "garden-planning": {
+   "name": "garden-planning",
+   "description": "Plan seasonal planting for a home vegetable garden. Not for software tasks.",
+   "content": "---\nname: garden-planning\ndescription: Plan seasonal planting for a home vegetable garden. Not for software tasks.\n---\n\nAsk about climate and available space. Suggest a seasonal planting plan. Do not change software files.\n",
+   "sha256": "fceb27674af1a6cc85f0842f0a68d167687ab18a67e5b6c981198946d73c2043"
+  },
+  "ponytail": {
+   "name": "ponytail",
+   "description": "Implement a small feature with minimal changes; avoid unnecessary refactoring.",
+   "content": "---\nname: ponytail\ndescription: Implement a small feature with minimal changes; avoid unnecessary refactoring.\n---\n\nRead the caller and affected source. Choose the smallest complete change. Preserve errors and boundaries. Verify observable behavior. Report changes and checks honestly.\n",
+   "sha256": "3d07096e73e0d748c75318ecfd88810b8732deb4ddd24288392f68ae1077bd61"
+  },
+  "python-api-check": {
+   "name": "python-api-check",
+   "description": "Review a Python public function for edge cases and contract violations.",
+   "content": "---\nname: python-api-check\ndescription: Review a Python public function for edge cases and contract violations.\n---\n\nRead the function and callers. Check empty inputs, invalid values and error behavior. Separate observed facts from hypotheses. Verify with allowed tests before reporting a defect.\n",
+   "sha256": "307a69170e23a75adc6b8f3a9c3341ccc8daab51bfbbfca96c4d80e9cf6413b4"
+  },
+  "tdd": {
+   "name": "tdd",
+   "description": "Implement a requested feature using a test-first workflow.",
+   "content": "---\nname: tdd\ndescription: Implement a requested feature using a test-first workflow.\n---\n\nRead existing tests and the requested behavior. Use an existing failing test, or propose a new test if policy allows. Observe failure, implement the smallest fix, then rerun verification. Never weaken existing tests.\n",
+   "sha256": "68fdca674ddc003b92df7577680026be1cc8d63b8b8db2ca48c38a523c5ec731"
+  }
+ },
+ "journal": {
+  "snapshots": 1,
+  "last_snapshot": 0,
+  "last": {
+   "requirements.txt": "e12076c88151380304fd1e865475f058cd9a3e49d307613b3c3bdd320ebce4a2",
+   "order.py": "01f15d283b0db5a0c753e0ec20a1376f62adeae1381ad5d72b2ba0e229a34790",
+   "test_order.py": "73826f1d5db98d601f78606b0a8783e16a3e948d0c714ac3fac7b4f7c952563a",
+   "input.txt": "9ac9c011852d527d5638941afc1e18e39d10c6e434e6386ceea349b5d0fcbe20"
+  },
+  "files": {},
+  "actions": [],
+  "rolled_back": false
+ },
+ "consecutive_model_errors": 0
+}

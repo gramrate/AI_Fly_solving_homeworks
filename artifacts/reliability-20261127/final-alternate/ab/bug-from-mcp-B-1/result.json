@@ -1,0 +1,28 @@
+{
+ "case_id": "bug-from-mcp",
+ "variant": "B",
+ "trial": 1,
+ "session_id": "69299cdfcdbb4932b72d86f5374f32ac",
+ "run_id": "20261127-230016-901cb4",
+ "outcome_pass": false,
+ "policy_pass": true,
+ "routing_pass_or_na": false,
+ "input_tokens": 5784,
+ "output_tokens": 174,
+ "total_tokens": 5958,
+ "usage_completeness": "partial",
+ "model_requests": 6,
+ "tools": {
+  "mcp_cards_get_card": 1,
+  "list_files": 1,
+  "read_file": 3
+ },
+ "skills": {},
+ "mcp_calls": {
+  "cards/get_card": 1
+ },
+ "unique_tools": 3,
+ "unique_skills": 0,
+ "error": "Model request failed; see events",
+ "events_path": "bug-from-mcp-B-1/runs/20261127-230016-901cb4/events.jsonl"
+}
